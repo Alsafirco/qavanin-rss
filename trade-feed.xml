@@ -5,31 +5,215 @@
     <link>https://github.com/Alsafirco/qavanin-rss</link>
     <description>تجمیع اخبار مرتبط با گمرک، بخشنامه‌ها، صادرات، واردات، تعرفه‌ها، ترخیص، تجارت خارجی و لجستیک ایران</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 30 Nov 2026 03:46:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:36:08 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Alsafirco/qavanin-rss/main/trade-feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>تولیدکننده را وادار نکنید که ارز صادراتی‌اش را بفروشد و دوباره برای خرید ارز روانه بازار شود</title>
-      <link>https://www.khabaronline.ir/news/2308692/%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%B1%D8%A7-%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%86%DA%A9%D9%86%DB%8C%D8%AF-%DA%A9%D9%87-%D8%A7%D8%B1%D8%B2-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA%DB%8C-%D8%A7%D8%B4-%D8%B1%D8%A7-%D8%A8%D9%81%D8%B1%D9%88%D8%B4%D8%AF-%D9%88-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87</link>
-      <guid isPermaLink="false">https://www.khabaronline.ir/news/2308692/%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%B1%D8%A7-%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%86%DA%A9%D9%86%DB%8C%D8%AF-%DA%A9%D9%87-%D8%A7%D8%B1%D8%B2-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA%DB%8C-%D8%A7%D8%B4-%D8%B1%D8%A7-%D8%A8%D9%81%D8%B1%D9%88%D8%B4%D8%AF-%D9%88-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87</guid>
-      <pubDate>Mon, 30 Nov 2026 03:05:00 +0000</pubDate>
-      <category>خبرآنلاین</category>
-      <description>در اقتصادهایی که با محدودیت منابع ارزی مواجه‌اند، بازگشت ارز حاصل از صادرات یکی از ابزارهای مهم مدیریت اقتصاد کلان و تأمین نیازهای کشور محسوب می‌شود. بااین‌حال، پرسش اساسی این است که سازوکار بازگشت ارز چگونه طراحی شود تا ضمن تحقق اهداف ارزی کشور، ظرفیت تولید و صادرات آینده را تضعیف نکند.</description>
+      <title>چهاردهمین نشست ستاد هماهنگی روابط اقتصادی در وزارت خارجه</title>
+      <link>https://www.isna.ir/news/1405090906278/%DA%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87%D9%85%DB%8C%D9%86-%D9%86%D8%B4%D8%B3%D8%AA-%D8%B3%D8%AA%D8%A7%D8%AF-%D9%87%D9%85%D8%A7%D9%87%D9%86%DA%AF%DB%8C-%D8%B1%D9%88%D8%A7%D8%A8%D8%B7-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D8%AF%D8%B1-%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87</link>
+      <guid isPermaLink="false">https://www.isna.ir/news/1405090906278/%DA%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87%D9%85%DB%8C%D9%86-%D9%86%D8%B4%D8%B3%D8%AA-%D8%B3%D8%AA%D8%A7%D8%AF-%D9%87%D9%85%D8%A7%D9%87%D9%86%DA%AF%DB%8C-%D8%B1%D9%88%D8%A7%D8%A8%D8%B7-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D8%AF%D8%B1-%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87</guid>
+      <pubDate>Mon, 30 Nov 2026 14:23:47 +0000</pubDate>
+      <category>ایسنا</category>
+      <description>چهاردهمین نشست ستاد هماهنگی روابط اقتصادی با موضوع چالش های صادرات خدمات فنی و مهندسی به منظور بررسی مسائل و مشکلات فعالان و صادر کنندگان خدمات فنی و مهندسی در روز یکشنبه ۸ آذرماه ۱۴۰۵، به میزبانی وزارت امور خارجه و با حضور معاونان اقتصادی دستگاه‌های اجرایی برگزار شد.</description>
     </item>
     <item>
-      <title>خرید ارز تا سقف ۲۰ هزار دلار برای دارندگان کارت بازرگانی در ۵ بانک منتخب بانک مرکزی در راستای مدیریت بازار ارز امکان خرید ارز تا سقف معادل ۲۰ هزار دلار برای اشخاص حقوقی دارای...</title>
-      <link>https://t.me/import_export/77089</link>
-      <guid isPermaLink="false">https://t.me/import_export/77089</guid>
-      <pubDate>Sun, 29 Nov 2026 22:54:44 +0000</pubDate>
+      <title>صنعت ساختمان در جست‌وجوی بازارهای از دست‌رفته</title>
+      <link>https://www.isna.ir/news/1405090906262/%D8%B5%D9%86%D8%B9%D8%AA-%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AC%D8%B3%D8%AA-%D9%88%D8%AC%D9%88%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%A7%D8%B2-%D8%AF%D8%B3%D8%AA-%D8%B1%D9%81%D8%AA%D9%87</link>
+      <guid isPermaLink="false">https://www.isna.ir/news/1405090906262/%D8%B5%D9%86%D8%B9%D8%AA-%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AC%D8%B3%D8%AA-%D9%88%D8%AC%D9%88%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%A7%D8%B2-%D8%AF%D8%B3%D8%AA-%D8%B1%D9%81%D8%AA%D9%87</guid>
+      <pubDate>Mon, 30 Nov 2026 13:53:31 +0000</pubDate>
+      <category>ایسنا</category>
+      <description>در شرایطی که رکود ساخت‌وساز و دشواری فروش، تولیدکنندگان صنعت ساختمان را تحت فشار قرار داده، بازارهای منطقه‌ای همچنان فرصت‌هایی برای توسعه صادرات محسوب می‌شوند؛ فرصت‌هایی که به گفته فعالان این صنعت، بدون رفع موانع تجاری و ایجاد ارتباط مؤثر میان تولیدکنندگان و خریداران خارجی، ممکن است بیش از پیش به رقبا واگذار شوند.</description>
+    </item>
+    <item>
+      <title>✅ همتی در پاسخ به اظهارات وزیر خزانه‌داری آمریکا: افتخار کردن به تحمیل فشار بر معیشت و زندگی روزمره مردم متمدن ایران، مشمئزکننده است 📌 بدیهی است که محدود کردن تجارت و صادرات...</title>
+      <link>https://t.me/iranexpconfederation/43972</link>
+      <guid isPermaLink="false">https://t.me/iranexpconfederation/43972</guid>
+      <pubDate>Mon, 30 Nov 2026 13:30:07 +0000</pubDate>
+      <category>تلگرام - کنفدراسیون صادرات ایران</category>
+      <description>✅ همتی در پاسخ به اظهارات وزیر خزانه‌داری آمریکا: افتخار کردن به تحمیل فشار بر معیشت و زندگی روزمره مردم متمدن ایران، مشمئزکننده است 📌 بدیهی است که محدود کردن تجارت و صادرات نفت یک کشور، به کاهش ارزش پول ملی آن منجر می‌شود. اما اگر قصد دارید ایده محاصره اقتصادی را با تشبیه ایران به آلمان وایمار در کاخ سفید ترویج کنید، حتی حداقلی از دانش اقتصادی کافی بود تا به‌جای استناد به یک کلیپ تلویزیونی ساختگی، نگاهی هم به این ارقام بیندازید: 🔹 رشد سالانه حجم اسکناس‌های در گردش در آلمان وایمار، نوامبر ۱۹۲۳: ۵۳٬۰۰۰٬۰۰۰٬۰۰۰ درصد 🔸 رشد سالانه نقدینگی ایران، اکتبر ۲۰۲۶: ۵۰٫۹ درصد @iranexpconfederation</description>
+    </item>
+    <item>
+      <title>مجله واردات و صادرات pinned a photo</title>
+      <link>https://t.me/import_export/77131</link>
+      <guid isPermaLink="false">https://t.me/import_export/77131</guid>
+      <pubDate>Mon, 30 Nov 2026 12:34:14 +0000</pubDate>
       <category>تلگرام - مجله واردات و صادرات</category>
-      <description>خرید ارز تا سقف ۲۰ هزار دلار برای دارندگان کارت بازرگانی در ۵ بانک منتخب بانک مرکزی در راستای مدیریت بازار ارز امکان خرید ارز تا سقف معادل ۲۰ هزار دلار برای اشخاص حقوقی دارای کارت بازرگانی را از روز دوشنبه ۹ آذر ۱۴۰۵، در بانک‌های ملی، ملت، تجارت، صادرات و سامان فراهم کرد. 🌐 @import_export</description>
+      <description>مجله واردات و صادرات pinned a photo</description>
     </item>
     <item>
-      <title>نایب رئیس کمیسیون امنیت ملی: دیوار محاصره آمریکا ترک برداشته است</title>
-      <link>https://www.asriran.com/fa/news/1209910/نایب-رئیس-کمیسیون-امنیت-ملی-دیوار-محاصره-آمریکا-ترک-برداشته-است</link>
-      <guid isPermaLink="false">https://www.asriran.com/fa/news/1209910/نایب-رئیس-کمیسیون-امنیت-ملی-دیوار-محاصره-آمریکا-ترک-برداشته-است</guid>
-      <pubDate>Sun, 29 Nov 2026 20:17:39 +0000</pubDate>
+      <title>پاسخ همتی به اظهارات وزیر خزانه‌داری آمریکا: افتخار به تحمیل فشار به ملت ایران مشمئز کننده است</title>
+      <link>https://www.asriran.com/fa/news/1210079/پاسخ-همتی-به-اظهارات-وزیر-خزانه-داری-آمریکا-افتخار-به-تحمیل-فشار-به-ملت-ایران-مشمئز-کننده-است</link>
+      <guid isPermaLink="false">https://www.asriran.com/fa/news/1210079/پاسخ-همتی-به-اظهارات-وزیر-خزانه-داری-آمریکا-افتخار-به-تحمیل-فشار-به-ملت-ایران-مشمئز-کننده-است</guid>
+      <pubDate>Mon, 30 Nov 2026 12:28:45 +0000</pubDate>
       <category>عصر ایران</category>
-      <description>نایب رئیس کمیسیون امنیت ملی: دیوار محاصره آمریکا ترک برداشته است. در تعامل با همسایگان و در طراحی بازرگانی، پولی، مالی، بانکی و نظایر این می‌دانیم چه نقاط قوتی را به کشور اضافه کنیم.</description>
+      <description>بدیهی است که محدود کردن تجارت و صادرات نفت یک کشور، به کاهش ارزش پول ملی آن منجر می‌شود.</description>
+    </item>
+    <item>
+      <title>🔰 یادآوری ثبت سفارش موز، تخمه آفتابگردان، ذرت انسانی، دانه کنجد و قهوه به زودی بنا بر اعلام معاونت توسعه بازرگانی وزارت جهاد کشاورزی ثبت سفارش موز، تخمه آفتابگردان، بادام...</title>
+      <link>https://t.me/Rahkar_tejarat/17991</link>
+      <guid isPermaLink="false">https://t.me/Rahkar_tejarat/17991</guid>
+      <pubDate>Mon, 30 Nov 2026 12:07:36 +0000</pubDate>
+      <category>تلگرام - راهکار تجارت پایا</category>
+      <description>🔰 یادآوری ثبت سفارش موز، تخمه آفتابگردان، ذرت انسانی، دانه کنجد و قهوه به زودی بنا بر اعلام معاونت توسعه بازرگانی وزارت جهاد کشاورزی ثبت سفارش موز، تخمه آفتابگردان، بادام زمینی، دانه کنجد، دانه قهوه، ذرت انسانی و دانه کاکائو برای فصل زمستان از ۱۱ آذر ۱۴۰۵ آغاز می‌شود. بخش زیادی از کالاهای اساسی مورد نیاز کشور در داخل تولید شده و کمتر از ۱۵ درصد آن وارداتی است. بیشترین ارزبری مربوط به نهاده‌های دامی و تا حدودی نهاده‌های کشاورزی است. ذرت، کنجاله سویا، دانه‌های روغنی و... سهم زیادی در واردات محصولات کشاورزی دارند. بر اساس این گزارش، سقف سهمیه‌های خرد از غیرخرد تفکیک شده است./ مهر @Rahkar_tejarat</description>
+    </item>
+    <item>
+      <title>🔰 مسدودسازی کارت‌های بازرگانی تولیدکنندگان به افزایش قیمت دلار دامن زده است سید علیرضا بنی‌هاشمی، دبیرکل سازمان متخصصین و مدیران ایران: بخشی از هزینه سیاست مسدودسازی کارت‌های...</title>
+      <link>https://t.me/Rahkar_tejarat/17990</link>
+      <guid isPermaLink="false">https://t.me/Rahkar_tejarat/17990</guid>
+      <pubDate>Mon, 30 Nov 2026 12:07:34 +0000</pubDate>
+      <category>تلگرام - راهکار تجارت پایا</category>
+      <description>🔰 مسدودسازی کارت‌های بازرگانی تولیدکنندگان به افزایش قیمت دلار دامن زده است سید علیرضا بنی‌هاشمی، دبیرکل سازمان متخصصین و مدیران ایران: بخشی از هزینه سیاست مسدودسازی کارت‌های بازرگانی را تولیدکنندگان و فعالان اقتصادی واقعی می‌پردازند. وقتی این کارت‌ها مسدود می‌شوند، تولیدکننده امکان صادرات و بازگرداندن ارز را از دست می‌دهد و همین مسئله می‌تواند با برهم‌زدن تعادل عرضه و تقاضای ارز، به افزایش قیمت دلار دامن بزند. بخش‌نامه‌هایی که بدون مشارکت و نظر بخش خصوصی و صرفاً با نگاه دولتی صادر می‌شوند، خسارت خود را به فعالان واقعی اقتصاد تحمیل می‌کنند. کسانی که در میدان جنگ اقتصادی فعالیت می‌کنند، هر روز پیامد این تصمیم‌های اشتباه را با هزینه‌های واقعی تجربه می‌کنند. @Rahkar_tejarat</description>
+    </item>
+    <item>
+      <title>تنوع‌ بخشی به مبادی واردات کالاهای اساسی برای پایداری امنیت غذایی ضروری است</title>
+      <link>https://www.irna.ir/news/86336740/%D8%AA%D9%86%D9%88%D8%B9-%D8%A8%D8%AE%D8%B4%DB%8C-%D8%A8%D9%87-%D9%85%D8%A8%D8%A7%D8%AF%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%DA%A9%D8%A7%D9%84%D8%A7%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%A7%D8%B3%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D8%BA%D8%B0%D8%A7%DB%8C%DB%8C</link>
+      <guid isPermaLink="false">https://www.irna.ir/news/86336740/%D8%AA%D9%86%D9%88%D8%B9-%D8%A8%D8%AE%D8%B4%DB%8C-%D8%A8%D9%87-%D9%85%D8%A8%D8%A7%D8%AF%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%DA%A9%D8%A7%D9%84%D8%A7%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%A7%D8%B3%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D8%BA%D8%B0%D8%A7%DB%8C%DB%8C</guid>
+      <pubDate>Mon, 30 Nov 2026 12:05:19 +0000</pubDate>
+      <category>ایرنا - اقتصاد</category>
+      <description>تهران - ایرنا- رئیس هیات‌مدیره کانون انجمن‌های صنفی صنایع غذایی ایران با تاکید بر اهمیت بازارهای منطقه‌ای در تامین غلات، نهاده‌های دامی و دانه‌های روغن گفت: تنوع بخشی واردات کالاهای اساسی برای پایداری امنیت غذایی ضروری است.</description>
+    </item>
+    <item>
+      <title>رفع ۹۰ درصد موانع تجارت کالاهای اساسی/ معافیت واردات گندم دامی از مالیات بر ارزش افزوده</title>
+      <link>https://www.irna.ir/news/86336750/%D8%B1%D9%81%D8%B9-%DB%B9%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%D9%85%D9%88%D8%A7%D9%86%D8%B9-%D8%AA%D8%AC%D8%A7%D8%B1%D8%AA-%DA%A9%D8%A7%D9%84%D8%A7%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%A7%D8%B3%DB%8C-%D9%85%D8%B9%D8%A7%D9%81%DB%8C%D8%AA-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%DA%AF%D9%86%D8%AF%D9%85-%D8%AF%D8%A7%D9%85%DB%8C</link>
+      <guid isPermaLink="false">https://www.irna.ir/news/86336750/%D8%B1%D9%81%D8%B9-%DB%B9%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%D9%85%D9%88%D8%A7%D9%86%D8%B9-%D8%AA%D8%AC%D8%A7%D8%B1%D8%AA-%DA%A9%D8%A7%D9%84%D8%A7%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%A7%D8%B3%DB%8C-%D9%85%D8%B9%D8%A7%D9%81%DB%8C%D8%AA-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%DA%AF%D9%86%D8%AF%D9%85-%D8%AF%D8%A7%D9%85%DB%8C</guid>
+      <pubDate>Mon, 30 Nov 2026 12:04:02 +0000</pubDate>
+      <category>ایرنا - اقتصاد</category>
+      <description>تهران - ایرنا- سرپرست معاونت توسعه بازرگانی وزارت جهاد کشاورزی از رفع ۹۰ درصد موانع تجاری در این وزارتخانه خبر داد و گفت: با اخذ مصوبه دولت، واردات گندم دامی توسط بخش خصوصی همانند سایر نهاده‌های دامی از مالیات بر ارزش افزوده معاف شده است.</description>
+    </item>
+    <item>
+      <title>ترخیص ۳۰ هزار تن برنج وارداتی در گمرک بوشهر آغاز شد</title>
+      <link>https://www.irna.ir/news/86336739/%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5-%DB%B3%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%86-%D8%A8%D8%B1%D9%86%D8%AC-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%D8%AF%D8%B1-%DA%AF%D9%85%D8%B1%DA%A9-%D8%A8%D9%88%D8%B4%D9%87%D8%B1-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B4%D8%AF</link>
+      <guid isPermaLink="false">https://www.irna.ir/news/86336739/%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5-%DB%B3%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%86-%D8%A8%D8%B1%D9%86%D8%AC-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%D8%AF%D8%B1-%DA%AF%D9%85%D8%B1%DA%A9-%D8%A8%D9%88%D8%B4%D9%87%D8%B1-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B4%D8%AF</guid>
+      <pubDate>Mon, 30 Nov 2026 11:56:00 +0000</pubDate>
+      <category>ایرنا - اقتصاد</category>
+      <description>بوشهر- ایرنا- سرپرست حوزه نظارت گمرکات استان بوشهر گفت: عملیات ترخیص و حمل یکسره ۳۰ هزار تن برنج وارداتی در گمرک این استان با پیش‌بینی یک‌هزار و ۲۰۰ سرویس کامیونی و فعالیت شبانه‌روزی آغاز شده است.</description>
+    </item>
+    <item>
+      <title>تأکید وزارت خارجه بر رفع موانع بانکی صادرات خدمات فنی و مهندسی</title>
+      <link>https://www.irna.ir/news/86336728/%D8%AA%D8%A3%DA%A9%DB%8C%D8%AF-%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87-%D8%A8%D8%B1-%D8%B1%D9%81%D8%B9-%D9%85%D9%88%D8%A7%D9%86%D8%B9-%D8%A8%D8%A7%D9%86%DA%A9%DB%8C-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%81%D9%86%DB%8C-%D9%88-%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C</link>
+      <guid isPermaLink="false">https://www.irna.ir/news/86336728/%D8%AA%D8%A3%DA%A9%DB%8C%D8%AF-%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87-%D8%A8%D8%B1-%D8%B1%D9%81%D8%B9-%D9%85%D9%88%D8%A7%D9%86%D8%B9-%D8%A8%D8%A7%D9%86%DA%A9%DB%8C-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%81%D9%86%DB%8C-%D9%88-%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C</guid>
+      <pubDate>Mon, 30 Nov 2026 11:50:04 +0000</pubDate>
+      <category>ایرنا - اقتصاد</category>
+      <description>تهران-ایرنا- وزارت امور خارجه در چهاردهمین نشست ستاد هماهنگی روابط اقتصادی، با بررسی چالش‌های صادرکنندگان خدمات فنی و مهندسی، بر رفع موانع بانکی و تداوم ارائه تضامین و خدمات بانکی برای حمایت از توسعه صادرات این بخش تأکید کرد.</description>
+    </item>
+    <item>
+      <title>مصوبه ترخیص ۹۰ درصدی تا اطلاع ثانوی تمدید شد</title>
+      <link>https://www.mehrnews.com/news/7028103/%D9%85%D8%B5%D9%88%D8%A8%D9%87-%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5-%DB%B9%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%AA%D8%A7-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9-%D8%AB%D8%A7%D9%86%D9%88%DB%8C-%D8%AA%D9%85%D8%AF%DB%8C%D8%AF-%D8%B4%D8%AF</link>
+      <guid isPermaLink="false">https://www.mehrnews.com/news/7028103/%D9%85%D8%B5%D9%88%D8%A8%D9%87-%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5-%DB%B9%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%AA%D8%A7-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9-%D8%AB%D8%A7%D9%86%D9%88%DB%8C-%D8%AA%D9%85%D8%AF%DB%8C%D8%AF-%D8%B4%D8%AF</guid>
+      <pubDate>Mon, 30 Nov 2026 11:24:32 +0000</pubDate>
+      <category>مهر - اقتصاد</category>
+      <description>سازمان توسعه تجارت موضوع تمدید مهلت اجرای مصوبه ترخیص درصدی تا اطلاع ثانوی را ابلاغ کرد.</description>
+    </item>
+    <item>
+      <title>ضرورت هم‌افزایی بخش خصوصی و دولت برای تضمین امنیت غذایی</title>
+      <link>https://www.mehrnews.com/news/7027997/%D8%B6%D8%B1%D9%88%D8%B1%D8%AA-%D9%87%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%DB%8C-%D8%A8%D8%AE%D8%B4-%D8%AE%D8%B5%D9%88%D8%B5%DB%8C-%D9%88-%D8%AF%D9%88%D9%84%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B6%D9%85%DB%8C%D9%86-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D8%BA%D8%B0%D8%A7%DB%8C%DB%8C</link>
+      <guid isPermaLink="false">https://www.mehrnews.com/news/7027997/%D8%B6%D8%B1%D9%88%D8%B1%D8%AA-%D9%87%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%DB%8C-%D8%A8%D8%AE%D8%B4-%D8%AE%D8%B5%D9%88%D8%B5%DB%8C-%D9%88-%D8%AF%D9%88%D9%84%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B6%D9%85%DB%8C%D9%86-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D8%BA%D8%B0%D8%A7%DB%8C%DB%8C</guid>
+      <pubDate>Mon, 30 Nov 2026 10:21:40 +0000</pubDate>
+      <category>مهر - اقتصاد</category>
+      <description>یک مسئول صنفی با اشاره به واردات و تولیدات داخلی در مقیاس میلیون‌ها تن غلات، گفت: ایجاد هماهنگی و هارمونی میان بانک‌ها، مسئولان دولتی و بخش خصوصی امری ضروری است.</description>
+    </item>
+    <item>
+      <title>هزینه حمل‌ونقل چالش اصلی صادرات محصولات شیلات کشور</title>
+      <link>https://www.mehrnews.com/news/7027934/%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%AD%D9%85%D9%84-%D9%88%D9%86%D9%82%D9%84-%DA%86%D8%A7%D9%84%D8%B4-%D8%A7%D8%B5%D9%84%DB%8C-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B4%DB%8C%D9%84%D8%A7%D8%AA-%DA%A9%D8%B4%D9%88%D8%B1</link>
+      <guid isPermaLink="false">https://www.mehrnews.com/news/7027934/%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%AD%D9%85%D9%84-%D9%88%D9%86%D9%82%D9%84-%DA%86%D8%A7%D9%84%D8%B4-%D8%A7%D8%B5%D9%84%DB%8C-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B4%DB%8C%D9%84%D8%A7%D8%AA-%DA%A9%D8%B4%D9%88%D8%B1</guid>
+      <pubDate>Mon, 30 Nov 2026 09:49:24 +0000</pubDate>
+      <category>مهر - اقتصاد</category>
+      <description>معاون بین‌الملل فدراسیون حمل‌ونقل و لجستیک ایران، هزینه حمل‌ونقل را چالش صادرات محصولات شیلاتی کشور دانست و گفت: تولید رقابتی تعیین‌کننده جایگاه صادرکنندگان در بازارهای جهانی است.</description>
+    </item>
+    <item>
+      <title>تولیدکننده را وادار نکنید ارز صادراتی‌اش را بفروشد و دوباره برای خرید ارز روانه بازار شود روزنامه اطلاعات نوشت: الزام تولیدکنندگان به فروش ارز حاصل از صادرات و خرید مجدد آن،...</title>
+      <link>https://t.me/Onlinebusinessinformationkhr/36097</link>
+      <guid isPermaLink="false">https://t.me/Onlinebusinessinformationkhr/36097</guid>
+      <pubDate>Mon, 30 Nov 2026 09:05:01 +0000</pubDate>
+      <category>تلگرام - اطلاعات کسب‌وکار آنلاین</category>
+      <description>تولیدکننده را وادار نکنید ارز صادراتی‌اش را بفروشد و دوباره برای خرید ارز روانه بازار شود روزنامه اطلاعات نوشت: الزام تولیدکنندگان به فروش ارز حاصل از صادرات و خرید مجدد آن، هزینه مبادله و ریسک تأمین مواد اولیه و تداوم تولید را افزایش می‌دهد. بخشی از ارز صادراتی، سرمایه در گردش ارزی بنگاه‌ها برای واردات مواد اولیه، قطعات و تجهیزات است. تجربه ترکیه و هند نشان می‌دهد می‌توان با سازوکارهای منعطف، نیاز ارزی بنگاه‌ها را متناسب با شرایط فعالیت آن‌ها مدیریت کرد. سیاست ارزی باید علاوه بر بازگشت ارز، به حفظ تولید، اشتغال صنعتی و تداوم صادرات نیز توجه کند. https://t.me/Onlinebusinessinformationkhr</description>
+    </item>
+    <item>
+      <title>✅ نظر رئیس مجلس شورای اسلامی درخصوص تصویبنامه هیات وزیران موضوع مجاز بودن گمرک جمهوری اسلامی ایران نسبت به دریافت ضمانت نامه بانکی برای مدت دو ماه منتهی به سال مالی جاری برای...</title>
+      <link>https://t.me/iranexpconfederation/43969</link>
+      <guid isPermaLink="false">https://t.me/iranexpconfederation/43969</guid>
+      <pubDate>Mon, 30 Nov 2026 06:04:09 +0000</pubDate>
+      <category>تلگرام - کنفدراسیون صادرات ایران</category>
+      <description>✅ نظر رئیس مجلس شورای اسلامی درخصوص تصویبنامه هیات وزیران موضوع مجاز بودن گمرک جمهوری اسلامی ایران نسبت به دریافت ضمانت نامه بانکی برای مدت دو ماه منتهی به سال مالی جاری برای وصول مالیات بر ارزش افزوده و عوارض متعلقه کالاها @iranexpconfederation</description>
+    </item>
+    <item>
+      <title>🎥 واردات ۱۰ هزار خودروی خارجی به منطقه آزاد انزلی (هادی حق‌شناس - استاندار گیلان) 🌐 @import_export</title>
+      <link>https://t.me/import_export/77129</link>
+      <guid isPermaLink="false">https://t.me/import_export/77129</guid>
+      <pubDate>Mon, 30 Nov 2026 05:56:28 +0000</pubDate>
+      <category>تلگرام - مجله واردات و صادرات</category>
+      <description>🎥 واردات ۱۰ هزار خودروی خارجی به منطقه آزاد انزلی (هادی حق‌شناس - استاندار گیلان) 🌐 @import_export</description>
+    </item>
+    <item>
+      <title>ترخیص کالا - سامانه مدیریت کالا و خدمات پس از ترخیص</title>
+      <link>https://news.google.com/rss/articles/CBMiOEFVX3lxTE1BandfYjd0MDV5TWU5UV95NGxtcndmWnJQREFVSkxPV2pxTjRlV1FfNHhwM0NWYnVl?oc=5</link>
+      <guid isPermaLink="false">CBMiOEFVX3lxTE1BandfYjd0MDV5TWU5UV95NGxtcndmWnJQREFVSkxPV2pxTjRlV1FfNHhwM0NWYnVl</guid>
+      <pubDate>Mon, 30 Nov 2026 05:42:34 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>ترخیص کالا سامانه مدیریت کالا و خدمات پس از ترخیص</description>
+    </item>
+    <item>
+      <title>🎥 مسیرهای حمل ریلی و ترکیبی ایران از کجا می‌گذرند؟ 🌐 @import_export</title>
+      <link>https://t.me/import_export/77128</link>
+      <guid isPermaLink="false">https://t.me/import_export/77128</guid>
+      <pubDate>Mon, 30 Nov 2026 05:03:55 +0000</pubDate>
+      <category>تلگرام - مجله واردات و صادرات</category>
+      <description>🎥 مسیرهای حمل ریلی و ترکیبی ایران از کجا می‌گذرند؟ 🌐 @import_export</description>
+    </item>
+    <item>
+      <title>🚚 حمل و نقل سریع و مطمئن با یاسین ترابر شمال 🌍 اگر به دنبال شرکتی معتبر برای حمل و نقل بارهایتان هستید ما با سال‌ها تجربه در ارائه خدمات حمل و نقل، آماده‌ایم تا باری ایمن، سریع...</title>
+      <link>https://t.me/import_export/77120</link>
+      <guid isPermaLink="false">https://t.me/import_export/77120</guid>
+      <pubDate>Mon, 30 Nov 2026 04:52:13 +0000</pubDate>
+      <category>تلگرام - مجله واردات و صادرات</category>
+      <description>🚚 حمل و نقل سریع و مطمئن با یاسین ترابر شمال 🌍 اگر به دنبال شرکتی معتبر برای حمل و نقل بارهایتان هستید ما با سال‌ها تجربه در ارائه خدمات حمل و نقل، آماده‌ایم تا باری ایمن، سریع و با قیمت مناسب به مقصد مورد نظر شما ارسال نماییم. 📞 مشاوره و دریافت قیمت، با ما تماس بگیرید: +989114197692 @Sayemhd12 🔗 برای ثبت سفارش و اطلاعات بیشتر، به کانال تلگرام ما بپیوندید: https://t.me/+w0CzXGO-7vowNGE0 اینستاگرام: https://www.instagram.com/yasin.tarabar.shomal?igsh=MTZ2NWp6MnQ1OWNlNw%3D%3D&amp;utm_source=qr یاسین ترابر شمال ، امنیت و سرعت در حمل و نقل شما! 🚛</description>
+    </item>
+    <item>
+      <title>📢 خدمات واردات و ترخیص کالا از مرز پیرانشهر شرکت تجارت امین موکریان ، فعال در زمینه واردات و ترخیص کالا از طریق رویه‌های قانونی کولبری و مرزنشینی در مرز زمینی پیرانشهر، آماده...</title>
+      <link>https://t.me/import_export/77121</link>
+      <guid isPermaLink="false">https://t.me/import_export/77121</guid>
+      <pubDate>Mon, 30 Nov 2026 04:52:13 +0000</pubDate>
+      <category>تلگرام - مجله واردات و صادرات</category>
+      <description>📢 خدمات واردات و ترخیص کالا از مرز پیرانشهر شرکت تجارت امین موکریان ، فعال در زمینه واردات و ترخیص کالا از طریق رویه‌های قانونی کولبری و مرزنشینی در مرز زمینی پیرانشهر، آماده همکاری با بازرگانان و تجار محترم می‌باشد. 🔹 واردات و ترخیص قانونی کالا 🔹 استفاده از ظرفیت رویه کولبری و مرزنشینی با تعرفه‌های بسیار پایین 🔹 انجام کلیه امور مربوط به واردات و ترخیص 🔹 تحویل کالا به بازرگان و صاحب کالا 🔹 همکاری با تجار و شرکت‌های بازرگانی اگر قصد واردات کالا دارید و به دنبال مسیر قانونی با تعرفه پایین و هزینه مناسب هستید، برای بررسی شرایط کالای موردنظر خود با ما در ارتباط باشید. 📍 آدرس: پیرانشهر، مرز تمرچین 📞 تماس: 09993159306 🏢 شرکت تجارت امین موکریان</description>
+    </item>
+    <item>
+      <title>New Sea Star Line Ship Charter LLC is a shipping and chartering company registered in Dubai, United Arab Emirates. The organization specializes in providing maritime transport...</title>
+      <link>https://t.me/import_export/77122</link>
+      <guid isPermaLink="false">https://t.me/import_export/77122</guid>
+      <pubDate>Mon, 30 Nov 2026 04:52:13 +0000</pubDate>
+      <category>تلگرام - مجله واردات و صادرات</category>
+      <description>New Sea Star Line Ship Charter LLC is a shipping and chartering company registered in Dubai, United Arab Emirates. The organization specializes in providing maritime transport services and cargo ship chartering ، vessel S&amp;P . Active in chartering business in Caspian Sea since 2001 Located in Russia, Astrakhan Mobile/whatsapp : +79931145981 Email : newseastarshipcharter@gmail.com Owner and managing director: Mike Raam</description>
+    </item>
+    <item>
+      <title>شرکت نمایندگی کشتیرانی و حمل و نقل بین‌المللی خورشید و باران اقیانوس همراه شما در مسیر حمل کالای وارداتی و صادراتی از اقصی نقاط جهان به ایران و بالعکس با بیش از ۲۵ سال سابقه...</title>
+      <link>https://t.me/import_export/77123</link>
+      <guid isPermaLink="false">https://t.me/import_export/77123</guid>
+      <pubDate>Mon, 30 Nov 2026 04:52:13 +0000</pubDate>
+      <category>تلگرام - مجله واردات و صادرات</category>
+      <description>شرکت نمایندگی کشتیرانی و حمل و نقل بین‌المللی خورشید و باران اقیانوس همراه شما در مسیر حمل کالای وارداتی و صادراتی از اقصی نقاط جهان به ایران و بالعکس با بیش از ۲۵ سال سابقه فعالیت ما مهندسی حمل انجام میدیم در کنار شما. برای ارتباط با ما میتوانید با : آقای اتابک یزدان‌پناه شماره همراه 0912 3503976 و یا آدرس ایمیل: atabak@oceanrs-shipping.com در ارتباط باشید.</description>
+    </item>
+    <item>
+      <title>مهندس بهزاد بوذری مشاور بازرگانان در ایران و اروپا برای توسعه کسب و کار در اتحادیه اروپا، صادرات و واردات، سرمایه‌گذاری، ثبت شرکت و انواع مبادلات تجاری با کشور آلمان مدیرعامل...</title>
+      <link>https://t.me/import_export/77124</link>
+      <guid isPermaLink="false">https://t.me/import_export/77124</guid>
+      <pubDate>Mon, 30 Nov 2026 04:52:13 +0000</pubDate>
+      <category>تلگرام - مجله واردات و صادرات</category>
+      <description>مهندس بهزاد بوذری مشاور بازرگانان در ایران و اروپا برای توسعه کسب و کار در اتحادیه اروپا، صادرات و واردات، سرمایه‌گذاری، ثبت شرکت و انواع مبادلات تجاری با کشور آلمان مدیرعامل شرکت wirtschaftshausdeutschland.GmbH +4920189940451 +491737470005 (Whatsapp) https://wirtschaftshausdeutschland.de info@bouzary.de @Seyed_Behzad_Bouzary</description>
+    </item>
+    <item>
+      <title>هلدینگ مارلیک با ۱۵ سال حضور فعال در روسیه جهت تجارت امن و حرفه‌ای با کشور روسیه، کسب اطلاعات و راهنمایی با ما تماس بگیرید. تماس: واتساپ I تلگرام صفحه اختصاصی مجموعه در وبسایت...</title>
+      <link>https://t.me/import_export/77126</link>
+      <guid isPermaLink="false">https://t.me/import_export/77126</guid>
+      <pubDate>Mon, 30 Nov 2026 04:52:13 +0000</pubDate>
+      <category>تلگرام - مجله واردات و صادرات</category>
+      <description>هلدینگ مارلیک با ۱۵ سال حضور فعال در روسیه جهت تجارت امن و حرفه‌ای با کشور روسیه، کسب اطلاعات و راهنمایی با ما تماس بگیرید. تماس: واتساپ I تلگرام صفحه اختصاصی مجموعه در وبسایت مجله واردات و صادرات 👇 Marlik.import-export.ir</description>
+    </item>
+    <item>
+      <title>عضویت در کانال خصوصی b2b * ارتباط با بازرگانان ایرانی خارج از کشور * شرکتهای خارجی واردکننده * اطلاع از درخواستهای خرید اطلاعات بیشتر، نمونه پستها و قیمت 👇...</title>
+      <link>https://t.me/import_export/77118</link>
+      <guid isPermaLink="false">https://t.me/import_export/77118</guid>
+      <pubDate>Mon, 30 Nov 2026 04:38:32 +0000</pubDate>
+      <category>تلگرام - مجله واردات و صادرات</category>
+      <description>عضویت در کانال خصوصی b2b * ارتباط با بازرگانان ایرانی خارج از کشور * شرکتهای خارجی واردکننده * اطلاع از درخواستهای خرید اطلاعات بیشتر، نمونه پستها و قیمت 👇 import-export.ir/services/b2b مشاوره تلفنی و عضویت: 09114345494 @import_export_admin</description>
     </item>
     <item>
       <title>یادآوری ثبت سفارش موز، تخمه آفتابگردان، ذرت انسانی، دانه کنجد و قهوه به زودی بنا بر اعلام معاونت توسعه بازرگانی وزارت جهاد کشاورزی ثبت سفارش موز، تخمه آفتابگردان، بادام زمینی،...</title>
@@ -38,14 +222,6 @@
       <pubDate>Sun, 29 Nov 2026 20:07:02 +0000</pubDate>
       <category>تلگرام - اطلاعات کسب‌وکار آنلاین</category>
       <description>یادآوری ثبت سفارش موز، تخمه آفتابگردان، ذرت انسانی، دانه کنجد و قهوه به زودی بنا بر اعلام معاونت توسعه بازرگانی وزارت جهاد کشاورزی ثبت سفارش موز، تخمه آفتابگردان، بادام زمینی، دانه کنجد، دانه قهوه، ذرت انسانی و دانه کاکائو برای فصل زمستان از ۱۱ آذر ۱۴۰۵ آغاز می‌شود. بخش زیادی از کالاهای اساسی مورد نیاز کشور در داخل تولید شده و کمتر از ۱۵ درصد آن وارداتی است. بیشترین ارزبری مربوط به نهاده‌های دامی و تا حدودی نهاده‌های کشاورزی است. ذرت، کنجاله سویا، دانه‌های روغنی و... سهم زیادی در واردات محصولات کشاورزی دارند. 👈 بر اساس این گزارش، سقف سهمیه‌های خرد از غیرخرد تفکیک شده است./ مهر https://t.me/Onlinebusinessinformationkhr</description>
-    </item>
-    <item>
-      <title>آخرین آمار مسمومیت با متانول در شیراز و مرودشت اعلام شد/ ۷ فوتی و ۹ بیمار بستری</title>
-      <link>https://www.yjc.ir/fa/news/9153791/آخرین-آمار-مسمومیت-با-متانول-در-شیراز-و-مرودشت-اعلام-شد-۷-فوتی-و-۹-بیمار-بستری</link>
-      <guid isPermaLink="false">https://www.yjc.ir/fa/news/9153791/آخرین-آمار-مسمومیت-با-متانول-در-شیراز-و-مرودشت-اعلام-شد-۷-فوتی-و-۹-بیمار-بستری</guid>
-      <pubDate>Sun, 29 Nov 2026 19:57:28 +0000</pubDate>
-      <category>باشگاه خبرنگاران جوان</category>
-      <description>معاون درمان دانشگاه علوم پزشکی شیراز، از شناسایی ۹۹ مورد مسمومیت با متانول در شیراز و مرودشت خبر داد و گفت: تاکنون ۸۳ نفر پس از دریافت خدمات درمانی از بیمارستان ترخیص شده‌اند، ۹ نفر همچنان بستری هستند و پنج نفر نیز در بیمارستان جان باخته‌اند.</description>
     </item>
     <item>
       <title>مسدودسازی کارت‌های بازرگانی تولیدکنندگان به افزایش قیمت دلار دامن زده است سید علیرضا بنی‌هاشمی، دبیرکل سازمان متخصصین و مدیران ایران: بخشی از هزینه سیاست مسدودسازی کارت‌های...</title>
@@ -72,36 +248,12 @@
       <description>برخی تجار در امارات شرکت تأسیس کرده‌اند تا از رانت ارزی استفاده کنند؛ طبیعی است که منافعشان در همکاری با امارات باشد علیرضا پیمان‌پاک، کارشناس اقتصادی: فرایند تمرکززدایی از امارات در دولت سیزدهم آغاز شد و توانستیم تا ۲ میلیارد دلار صادرات از طریق عمان به کشورهای دیگر داشته باشیم؛ اما پس از پایان دولت سیزدهم، کسی این فرایند را در درون حاکمیت پیگیری نکرد. بخشی از تجار ما در امارات شرکت دارند یا سابقه فعالیت طولانی‌مدت در این کشور را دارند. برخی نیز در امارات شرکت تأسیس کرده‌اند تا بتوانند از رانت ارزی استفاده کنند. خب، طبیعتاً منافع این تجار در همکاری با امارات است. این وظیفه دولت است که بستری جذاب برای بخش خصوصی فراهم کند تا زمینه تمرکززدایی از امارات فراهم شود. https://t.me/Onlinebusinessinformationkhr</description>
     </item>
     <item>
-      <title>هشدار تحلیلگران درباره چشم‌انداز عرضه؛ تداوم جنگ ایران معادلات بازار نفت را بر هم می‌زند</title>
-      <link>https://www.irna.ir/news/86335042/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AA%D8%AD%D9%84%DB%8C%D9%84%DA%AF%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%DA%86%D8%B4%D9%85-%D8%A7%D9%86%D8%AF%D8%A7%D8%B2-%D8%B9%D8%B1%D8%B6%D9%87-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%AC%D9%86%DA%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A7%D8%AA</link>
-      <guid isPermaLink="false">https://www.irna.ir/news/86335042/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AA%D8%AD%D9%84%DB%8C%D9%84%DA%AF%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%DA%86%D8%B4%D9%85-%D8%A7%D9%86%D8%AF%D8%A7%D8%B2-%D8%B9%D8%B1%D8%B6%D9%87-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%AC%D9%86%DA%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A7%D8%AA</guid>
-      <pubDate>Sun, 29 Nov 2026 16:30:23 +0000</pubDate>
-      <category>ایرنا - اقتصاد</category>
-      <description>تهران- ایرنا- شبکه سی‌ان‌بی‌سی به نقل از تحلیلگران بازار نفت نوشت که تداوم جنگ آمریکا علیه ایران مانع تحقق پیش‌بینی‌ها درباره مازاد عرضه نفت خواهد شد؛ چرا که این پیش‌بینی‌ها بر پایه این فرض استوار است که صادرات نفت از خاورمیانه به طور پایدار احیا شود.</description>
-    </item>
-    <item>
       <title>مرز شیخ صله از سوی عراق مسدود شد/ توقف اعزام ناوگان تا اطلاع ثانوی دبیر انجمن صنفی شرکت‌های حمل‌ونقل بین‌المللی ایران از انسداد مرز شیخ صله در استان کرمانشاه از سوی عراق خبر...</title>
       <link>https://t.me/Onlinebusinessinformationkhr/36089</link>
       <guid isPermaLink="false">https://t.me/Onlinebusinessinformationkhr/36089</guid>
       <pubDate>Sun, 29 Nov 2026 16:23:11 +0000</pubDate>
       <category>تلگرام - اطلاعات کسب‌وکار آنلاین</category>
       <description>مرز شیخ صله از سوی عراق مسدود شد/ توقف اعزام ناوگان تا اطلاع ثانوی دبیر انجمن صنفی شرکت‌های حمل‌ونقل بین‌المللی ایران از انسداد مرز شیخ صله در استان کرمانشاه از سوی عراق خبر داد و اعلام کرد که شرکت‌های حمل‌ونقل بین‌المللی تا اطلاع ثانوی از اعزام ناوگان به مرز مذکور خودداری کنند. https://t.me/Onlinebusinessinformationkhr</description>
-    </item>
-    <item>
-      <title>ترخیص کالا - سامانه مدیریت کالا و خدمات پس از ترخیص</title>
-      <link>https://news.google.com/rss/articles/CBMiOEFVX3lxTE1BandfYjd0MDV5TWU5UV95NGxtcndmWnJQREFVSkxPV2pxTjRlV1FfNHhwM0NWYnVl?oc=5</link>
-      <guid isPermaLink="false">CBMiOEFVX3lxTE1BandfYjd0MDV5TWU5UV95NGxtcndmWnJQREFVSkxPV2pxTjRlV1FfNHhwM0NWYnVl</guid>
-      <pubDate>Sun, 29 Nov 2026 16:12:35 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>ترخیص کالا سامانه مدیریت کالا و خدمات پس از ترخیص</description>
-    </item>
-    <item>
-      <title>دستور رئیس‌جمهور برای رسیدگی روزانه به مشکلات اتحادیه‌ها و اصناف</title>
-      <link>https://www.irna.ir/news/86336003/%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7-%D8%B3%D8%B1%D8%A7%D9%86-%D9%82%D9%88%D8%A7-%D9%85%D8%B5%D9%85%D9%85-%D9%88-%DB%8C%DA%A9%D8%AF%D9%84-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A7%DB%8C%D9%85-%D9%85%D9%88%D8%A7%D9%86%D8%B9-%D9%BE%DB%8C%D8%B4-%D9%BE%D8%A7%DB%8C</link>
-      <guid isPermaLink="false">https://www.irna.ir/news/86336003/%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7-%D8%B3%D8%B1%D8%A7%D9%86-%D9%82%D9%88%D8%A7-%D9%85%D8%B5%D9%85%D9%85-%D9%88-%DB%8C%DA%A9%D8%AF%D9%84-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A7%DB%8C%D9%85-%D9%85%D9%88%D8%A7%D9%86%D8%B9-%D9%BE%DB%8C%D8%B4-%D9%BE%D8%A7%DB%8C</guid>
-      <pubDate>Sun, 29 Nov 2026 15:40:30 +0000</pubDate>
-      <category>ایرنا - اقتصاد</category>
-      <description>تهران - ایرنا - رئیس جمهور نوشت: دکتر اتابک مأمور شدند روزانه با صنوف جلسه بگذارند و مورد به مورد به مشکلات رسیدگی کنند؛ مسائل مالیات و گمرک را با دکتر مدنی‌زاده، مسائل نقدینگی، پول و ارز را با دکتر همتی و مسائل تعزیرات را با دکتر رحیمی بررسی و حل کنند؛ شخصا نظارت و در صورت نیاز برای حل مشکل ورود می‌کنم.</description>
     </item>
     <item>
       <title>🔰 قابل توجه بازرگانان و واردکنندگان محترم با توجه به اطلاعیه معاونت توسعه بازرگانی وزارت جهادکشاورزی، ثبت سفارش واردات کالاهای موز سبز، دانه آفتابگردان آجیلی، بادام زمینی، دانه...</title>
@@ -128,28 +280,12 @@
       <description>سامانه مدیریت کالا و خدمات پس از ترخیص</description>
     </item>
     <item>
-      <title>صادرات برخی محصولات ساختمانی ایران به اوراسیا ۳۰ درصد رشد یافت</title>
-      <link>https://www.irna.ir/news/86335752/%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A8%D8%B1%D8%AE%DB%8C-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%D8%A7%D9%88%D8%B1%D8%A7%D8%B3%DB%8C%D8%A7-%DB%B3%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%B1%D8%B4%D8%AF-%DB%8C%D8%A7%D9%81%D8%AA</link>
-      <guid isPermaLink="false">https://www.irna.ir/news/86335752/%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A8%D8%B1%D8%AE%DB%8C-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%D8%A7%D9%88%D8%B1%D8%A7%D8%B3%DB%8C%D8%A7-%DB%B3%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%B1%D8%B4%D8%AF-%DB%8C%D8%A7%D9%81%D8%AA</guid>
-      <pubDate>Sun, 29 Nov 2026 11:40:41 +0000</pubDate>
-      <category>ایرنا - اقتصاد</category>
-      <description>تهران - ایرنا - معاون سازمان توسعه تجارت بازار کشورهای اوراسیا را فرصت مناسبی برای صادرات محصولات ساختمانی و تاسیساتی ایران دانست و گفت: صادرات برخی محصولات ساختمانی به این کشورها ۳۰ درصد رشد داشته است.</description>
-    </item>
-    <item>
       <title>ثبت سفارش واردات کالاهای موز سبز، دانه آفتابگردان آجیلی، بادام زمینی، دانه کنجد، دانه قهوه سبز، ذرت انسانی و دانه کاکائو 📣 قابل توجه بازرگانان و واردکنندگان محترم با توجه به...</title>
       <link>https://t.me/Onlinebusinessinformationkhr/36088</link>
       <guid isPermaLink="false">https://t.me/Onlinebusinessinformationkhr/36088</guid>
       <pubDate>Sun, 29 Nov 2026 10:31:03 +0000</pubDate>
       <category>تلگرام - اطلاعات کسب‌وکار آنلاین</category>
       <description>ثبت سفارش واردات کالاهای موز سبز، دانه آفتابگردان آجیلی، بادام زمینی، دانه کنجد، دانه قهوه سبز، ذرت انسانی و دانه کاکائو 📣 قابل توجه بازرگانان و واردکنندگان محترم با توجه به اطلاعیه معاونت توسعه بازرگانی وزارت جهادکشاورزی، ثبت سفارش واردات کالاهای موز سبز، دانه آفتابگردان آجیلی، بادام زمینی، دانه کنجد، دانه قهوه سبز، ذرت انسانی و دانه کاکائو از تاریخ*11 آذر 1405* آغاز می شود. شایان ذکر است سقف سهمیه های خرد از غیرخرد تفکیک شده است https://t.me/Onlinebusinessinformationkhr</description>
-    </item>
-    <item>
-      <title>رصد میدانی زنجیره تأمین گندم پایتخت از بندر نوشهر تا کارخانه‌های آرد</title>
-      <link>https://www.mehrnews.com/news/7026857/%D8%B1%D8%B5%D8%AF-%D9%85%DB%8C%D8%AF%D8%A7%D9%86%DB%8C-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%DA%AF%D9%86%D8%AF%D9%85-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%D8%A7%D8%B2-%D8%A8%D9%86%D8%AF%D8%B1-%D9%86%D9%88%D8%B4%D9%87%D8%B1-%D8%AA%D8%A7-%DA%A9%D8%A7%D8%B1%D8%AE%D8%A7%D9%86%D9%87-%D9%87%D8%A7%DB%8C</link>
-      <guid isPermaLink="false">https://www.mehrnews.com/news/7026857/%D8%B1%D8%B5%D8%AF-%D9%85%DB%8C%D8%AF%D8%A7%D9%86%DB%8C-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%DA%AF%D9%86%D8%AF%D9%85-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%D8%A7%D8%B2-%D8%A8%D9%86%D8%AF%D8%B1-%D9%86%D9%88%D8%B4%D9%87%D8%B1-%D8%AA%D8%A7-%DA%A9%D8%A7%D8%B1%D8%AE%D8%A7%D9%86%D9%87-%D9%87%D8%A7%DB%8C</guid>
-      <pubDate>Sun, 29 Nov 2026 10:22:59 +0000</pubDate>
-      <category>مهر - اقتصاد</category>
-      <description>یک مقام مسئول با هدف تضمین تداوم تأمین گندم و جلوگیری از وقفه در انتقال محموله‌های وارداتی به مراکز ذخیره‌سازی و کارخانه‌های آرد، این روند را مورد بررسی قرار داد.</description>
     </item>
     <item>
       <title>✅ افزایش تنوع و وسعت مداخله بانک مرکزی از فردا 📌 بانک مرکزی:بانک مرکزی در راستای مدیریت بازار ارز امکان خرید ارز تا سقف معادل ۲۰ هزار دلار برای اشخاص حقوقی دارای کارت بازرگانی...</title>
@@ -166,38 +302,6 @@
       <pubDate>Sun, 29 Nov 2026 10:11:43 +0000</pubDate>
       <category>تلگرام - آخرین بخشنامه‌های بازرگانی و گمرکی</category>
       <description>❇️ قابل توجه بازرگانان و واردکنندگان محترم با توجه به اطلاعیه معاونت توسعه بازرگانی وزارت جهادکشاورزی، ثبت سفارش واردات کالاهای موز سبز، دانه آفتابگردان آجیلی، بادام زمینی، دانه کنجد، دانه قهوه سبز، ذرت انسانی و دانه کاکائو از تاریخ*11 آذر 1405* آغاز می شود. شایان ذکر است سقف سهمیه های خرد از غیرخرد تفکیک شده است @YaldaRegisterServices</description>
-    </item>
-    <item>
-      <title>کارت بازرگانی محکومان قاچاق در معرض تعلیق و ابطال+ جزئیات</title>
-      <link>https://www.mehrnews.com/news/7026825/%DA%A9%D8%A7%D8%B1%D8%AA-%D8%A8%D8%A7%D8%B2%D8%B1%DA%AF%D8%A7%D9%86%DB%8C-%D9%85%D8%AD%DA%A9%D9%88%D9%85%D8%A7%D9%86-%D9%82%D8%A7%DA%86%D8%A7%D9%82-%D8%AF%D8%B1-%D9%85%D8%B9%D8%B1%D8%B6-%D8%AA%D8%B9%D9%84%DB%8C%D9%82-%D9%88-%D8%A7%D8%A8%D8%B7%D8%A7%D9%84</link>
-      <guid isPermaLink="false">https://www.mehrnews.com/news/7026825/%DA%A9%D8%A7%D8%B1%D8%AA-%D8%A8%D8%A7%D8%B2%D8%B1%DA%AF%D8%A7%D9%86%DB%8C-%D9%85%D8%AD%DA%A9%D9%88%D9%85%D8%A7%D9%86-%D9%82%D8%A7%DA%86%D8%A7%D9%82-%D8%AF%D8%B1-%D9%85%D8%B9%D8%B1%D8%B6-%D8%AA%D8%B9%D9%84%DB%8C%D9%82-%D9%88-%D8%A7%D8%A8%D8%B7%D8%A7%D9%84</guid>
-      <pubDate>Sun, 29 Nov 2026 10:04:14 +0000</pubDate>
-      <category>مهر - اقتصاد</category>
-      <description>گمرک ایران با ابلاغ شیوه‌نامه ماده ۱۱۴ قانون امور گمرکی، گمرکات را مکلف کرد پرونده دارندگان کارت بازرگانی محکوم به قاچاق را حداکثر ظرف ۱۰ روز به مرکز مبارزه با جرائم سازمان‌یافته ارسال کنند.</description>
-    </item>
-    <item>
-      <title>افزایش سقف خرید ارز با کارت بازرگانی به ۲۰ هزار دلار از فردا</title>
-      <link>https://www.mehrnews.com/news/7026820/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%B3%D9%82%D9%81-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A7%D8%B1%D8%B2-%D8%A8%D8%A7-%DA%A9%D8%A7%D8%B1%D8%AA-%D8%A8%D8%A7%D8%B2%D8%B1%DA%AF%D8%A7%D9%86%DB%8C-%D8%A8%D9%87-%DB%B2%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A7%D8%B2-%D9%81%D8%B1%D8%AF%D8%A7</link>
-      <guid isPermaLink="false">https://www.mehrnews.com/news/7026820/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%B3%D9%82%D9%81-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A7%D8%B1%D8%B2-%D8%A8%D8%A7-%DA%A9%D8%A7%D8%B1%D8%AA-%D8%A8%D8%A7%D8%B2%D8%B1%DA%AF%D8%A7%D9%86%DB%8C-%D8%A8%D9%87-%DB%B2%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A7%D8%B2-%D9%81%D8%B1%D8%AF%D8%A7</guid>
-      <pubDate>Sun, 29 Nov 2026 09:52:28 +0000</pubDate>
-      <category>مهر - اقتصاد</category>
-      <description>بانک مرکزی دامنه مداخله در بازار ارز را گسترش داد و خرید تا سقف ۲۰ هزار دلار را برای دارندگان کارت بازرگانی در ۵ بانک مجاز کرد.</description>
-    </item>
-    <item>
-      <title>هم‌اکنون کارگاه تخصصی کارآفرینی، الگوی استارتاپی مدرس: دکتر همایون کاوه آکادمی منتورشیپ پارک علم و فن‌آوری گیلان - رشت 🌐 @import_export</title>
-      <link>https://t.me/import_export/77083</link>
-      <guid isPermaLink="false">https://t.me/import_export/77083</guid>
-      <pubDate>Sun, 29 Nov 2026 09:23:15 +0000</pubDate>
-      <category>تلگرام - مجله واردات و صادرات</category>
-      <description>هم‌اکنون کارگاه تخصصی کارآفرینی، الگوی استارتاپی مدرس: دکتر همایون کاوه آکادمی منتورشیپ پارک علم و فن‌آوری گیلان - رشت 🌐 @import_export</description>
-    </item>
-    <item>
-      <title>قیمت کود و بذر به دلیل تغییر نرخ ارز و هزینه‌های حمل‌ افزایش یافته است</title>
-      <link>https://www.irna.ir/news/86335344/%D9%82%DB%8C%D9%85%D8%AA-%DA%A9%D9%88%D8%AF-%D9%88-%D8%A8%D8%B0%D8%B1-%D8%A8%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D9%86%D8%B1%D8%AE-%D8%A7%D8%B1%D8%B2-%D9%88-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D8%AD%D9%85%D9%84-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4</link>
-      <guid isPermaLink="false">https://www.irna.ir/news/86335344/%D9%82%DB%8C%D9%85%D8%AA-%DA%A9%D9%88%D8%AF-%D9%88-%D8%A8%D8%B0%D8%B1-%D8%A8%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D9%86%D8%B1%D8%AE-%D8%A7%D8%B1%D8%B2-%D9%88-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D8%AD%D9%85%D9%84-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4</guid>
-      <pubDate>Sun, 29 Nov 2026 08:49:11 +0000</pubDate>
-      <category>ایرنا - اقتصاد</category>
-      <description>تهران- ایرنا - معاون بازرگانی وزارت جهادکشاورزی گفت: تغییر نرخ ارز واردات کود و بذر و افزایش چند مرحله هزینه‌ های حمل‌ و نقل و خدمات از عوامل رشد هزینه‌ های تولید در بخش کشاورزی به شمار می رود.</description>
     </item>
     <item>
       <title>محدودیت های گمرکی برای دارندگان کارت اجاره ای 1⃣ گمرک های اجرایی، بلافاصله پس از وصول رأی قطعی محکومیت قاچاق کالا از دارا بودن کارت بازرگانی شخص محکوم علیه از طریق بررسی سامانه...</title>
@@ -280,46 +384,6 @@
       <description>✅ فصل جدید جنگ تجاری | ترامپ مزیت صادراتی چین را مهار می‌کند؟ 📌 دولت ترامپ در تلاش است تعرفه‌های ابطال‌شده سال ۲۰۲۵ را با مبنای حقوقی جدیدی احیا کند. 🔹 این بار یارانه‌های صنعتی و مازاد ظرفیت تولید کشورهای رقیب، مبنای تعرفه‌گذاری آمریکا قرار گرفته‌اند؛ سیاستی که در کنار محدود کردن مزیت رقابتی کالاهای چینی، می‌تواند فشارهای تورمی بر اقتصاد آمریکا را تشدید کند. برای خواندن گزارش دانیال رحیمی کلیک کنید @iranexpconfederation</description>
     </item>
     <item>
-      <title>یادآوری اعلام محل تامین ارز 8152 کدتعرفه فهرست کامل مربوط به وزارت صنعت، معدن و تجارت 1️⃣ اولویت ارزی ۱؛ امکان استفاده از محل‌های تأمین ارز زیر فراهم است: - خرید ارز از سیستم...</title>
-      <link>https://t.me/Onlinebusinessinformationkhr/36076</link>
-      <guid isPermaLink="false">https://t.me/Onlinebusinessinformationkhr/36076</guid>
-      <pubDate>Fri, 27 Nov 2026 19:26:29 +0000</pubDate>
-      <category>تلگرام - اطلاعات کسب‌وکار آنلاین</category>
-      <description>یادآوری اعلام محل تامین ارز 8152 کدتعرفه فهرست کامل مربوط به وزارت صنعت، معدن و تجارت 1️⃣ اولویت ارزی ۱؛ امکان استفاده از محل‌های تأمین ارز زیر فراهم است: - خرید ارز از سیستم بانکی - از محل صادرات دیگران - از محل صادرات خود - از محل ارز دیگران - از محل ارز خود 2️⃣ اولویت ارزی ۲؛ امکان استفاده از محل‌های تأمین ارز زیر فراهم است: - از محل صادرات دیگران - از محل صادرات خود - از محل ارز دیگران - از محل ارز خود 3️⃣ اولویت ارزی ۳؛ امکان استفاده از محل‌های تأمین ارز زیر فراهم است: - از محل صادرات خود - از محل ارز دیگران - از محل ارز خود* 4️⃣ اولویت ارزی ۴؛ امکان استفاده از محل‌های تأمین ارز زیر فراهم است: - از محل ارز دیگران - از محل ارز خود 👈 کالاهای غیرقال ثبت سفارش (فاقد اولویت ارزی)؛ برخی از کدهای تعرفه مندرج در پیوست، #فاقد اولویت ارزی# هستند. برای این کدهای تعرفه، #هیچ‌یک# از محل‌های تأمین ارزهای فوق مجاز نبوده و امکان ثبت سفارش با محل‌های تأمین ارزهای یادشده وجود نخواهد داشت. https://t.me/Onlinebusinessinformationkhr</description>
-    </item>
-    <item>
-      <title>​​ راه‌آهن رشت ـ آستارا در انتظار نهایی شدن قرارداد اجرایی پروژه راه‌آهن رشت ـ آستارا، به‌عنوان آخرین حلقه ریلی کریدور بین‌المللی شمال ـ جنوب، پس از تکمیل تملک اراضی و تحویل...</title>
-      <link>https://t.me/import_export/77080</link>
-      <guid isPermaLink="false">https://t.me/import_export/77080</guid>
-      <pubDate>Fri, 27 Nov 2026 19:23:16 +0000</pubDate>
-      <category>تلگرام - مجله واردات و صادرات</category>
-      <description>​​ راه‌آهن رشت ـ آستارا در انتظار نهایی شدن قرارداد اجرایی پروژه راه‌آهن رشت ـ آستارا، به‌عنوان آخرین حلقه ریلی کریدور بین‌المللی شمال ـ جنوب، پس از تکمیل تملک اراضی و تحویل کامل مسیر به طرف روسی، وارد مرحله مطالعات فنی و مذاکرات برای نهایی‌سازی قرارداد اجرایی شده است. تکمیل این پروژه علاوه بر اتصال شبکه ریلی ایران به جمهوری آذربایجان و کشورهای شمالی، می‌تواند زمان حمل کالا را از ۴۲ روز به ۱۶ روز کاهش دهد و زمینه ایجاد درآمد سالانه ۶۰ میلیارد دلاری برای کشور را فراهم کند. به گزارش ایرنا، راه‌آهن رشت ـ آستارا به طول حدود ۱۶۲ کیلومتر، یکی از مهم‌ترین طرح‌های زیرساختی ایران در حوزه حمل‌ونقل ریلی و ترانزیت بین‌المللی به شمار می‌رود. اجرای این پروژه طی سال‌های گذشته با موانعی از جمله تملک اراضی، تکمیل مطالعات فنی، تأمین منابع مالی و تعیین چارچوب همکاری با طرف روسی مواجه بوده است. بر اساس اعلام مسئولان شرکت ساخت و توسعه زیربناهای حمل‌ونقل کشور، تمامی اراضی مورد نیاز برای احداث این خط ریلی تملک شده و مسیر در اختیار طرف روسی قرار گرفته است. هوشنگ بازوند، مدیرعامل شرکت ساخت و توسعه زیربناهای حمل‌ونقل کشور، اعلام کرده است که با تحویل ۳۷ کیلومتر باقی‌مانده اراضی، کل مسیر ۱۶۲ کیلومتری پروژه به طرف روسی تحویل شده تا امکان انجام مطالعات و بررسی‌های میدانی در سراسر مسیر فراهم شود. همچنین اسناد مر</description>
-    </item>
-    <item>
-      <title>فرصت بی‌نظیر تبلیغات در کانالهای پرمخاطب و تخصصی مجله واردات و صادرات (تلگرام، اینستاگرام و وبسایت) اطلاعات بیشتر، لینک کانالها و قیمت 👇 import-export.ir/services/advertisement...</title>
-      <link>https://t.me/import_export/77079</link>
-      <guid isPermaLink="false">https://t.me/import_export/77079</guid>
-      <pubDate>Fri, 27 Nov 2026 14:24:35 +0000</pubDate>
-      <category>تلگرام - مجله واردات و صادرات</category>
-      <description>فرصت بی‌نظیر تبلیغات در کانالهای پرمخاطب و تخصصی مجله واردات و صادرات (تلگرام، اینستاگرام و وبسایت) اطلاعات بیشتر، لینک کانالها و قیمت 👇 import-export.ir/services/advertisement مشاوره تلفنی: 09114345494</description>
-    </item>
-    <item>
-      <title>مجله الکترونیکی واردات و صادرات www.import-export.ir مدیر مسئول: دکتر هومن باسره مشاور بازاریابی و تجارت بین‌الملل</title>
-      <link>https://t.me/import_export/77078</link>
-      <guid isPermaLink="false">https://t.me/import_export/77078</guid>
-      <pubDate>Fri, 27 Nov 2026 11:25:56 +0000</pubDate>
-      <category>تلگرام - مجله واردات و صادرات</category>
-      <description>مجله الکترونیکی واردات و صادرات www.import-export.ir مدیر مسئول: دکتر هومن باسره مشاور بازاریابی و تجارت بین‌الملل</description>
-    </item>
-    <item>
-      <title>ارتباط مستقیم با بازرگانان ایرانی خارج از ایران، شرکتهای خارجی واردکننده و اطلاع از درخواستهای خرید با عضویت در کانال خصوصی b2b اطلاعات بیشتر، نمونه پستها و قیمت 👇...</title>
-      <link>https://t.me/import_export/77077</link>
-      <guid isPermaLink="false">https://t.me/import_export/77077</guid>
-      <pubDate>Fri, 27 Nov 2026 09:19:18 +0000</pubDate>
-      <category>تلگرام - مجله واردات و صادرات</category>
-      <description>ارتباط مستقیم با بازرگانان ایرانی خارج از ایران، شرکتهای خارجی واردکننده و اطلاع از درخواستهای خرید با عضویت در کانال خصوصی b2b اطلاعات بیشتر، نمونه پستها و قیمت 👇 import-export.ir/services/b2b مشاوره تلفنی: 09114345494</description>
-    </item>
-    <item>
       <title>🔰 یادآوری تمدید ترخیص ۹۰ درصدی کالاهای تولیدی و مواد اولیه بدون کد ساتا گمرک ایران از ابلاغ تسهیلات جدید برای تسریع ترخیص کالاهای وارداتی خبر داد. بر اساس این تسهیلات، ترخیص...</title>
       <link>https://t.me/Rahkar_tejarat/17984</link>
       <guid isPermaLink="false">https://t.me/Rahkar_tejarat/17984</guid>
@@ -342,46 +406,6 @@
       <pubDate>Thu, 26 Nov 2026 12:11:42 +0000</pubDate>
       <category>تلگرام - راهکار تجارت پایا</category>
       <description>🔰 صادرات گوجه‌فرنگی گلخانه‌ای بلامانع اعلام شد دفتر مقررات صادرات و واردات سازمان توسعه تجارت ایران، بلامانع بودن صادرات گوجه‌فرنگی گلخانه‌ای را به گمرکات اجرایی ابلاغ کرد. بر اساس این ابلاغیه، ممنوعیت صادرات صرفاً شامل گوجه‌فرنگی زراعی است و صادرات محصول گلخانه‌ای همچنان مجاز خواهد بود. بر این اساس، صادرات گوجه‌فرنگی زراعی با کد تعرفه ۰۷۰۲۰۰۱۰ ممنوع و صادرات گوجه‌فرنگی گلخانه‌ای با کد تعرفه ۰۷۰۲۰۰۲۰ بلامانع است. @Rahkar_tejarat</description>
-    </item>
-    <item>
-      <title>✅ تجارت خارجی در حصر اطلاعاتی 📌 آیا ملاحظات امنیتی، توقف ۱۰ماهه انتشار آمار و دسترسی محدود برخی افراد به داده‌های تجاری را توجیه می‌کند؟ 🔹 توقف ۱۰ ماهه انتشار آمار رسمی تجارت...</title>
-      <link>https://t.me/iranexpconfederation/43951</link>
-      <guid isPermaLink="false">https://t.me/iranexpconfederation/43951</guid>
-      <pubDate>Thu, 26 Nov 2026 09:01:46 +0000</pubDate>
-      <category>تلگرام - کنفدراسیون صادرات ایران</category>
-      <description>✅ تجارت خارجی در حصر اطلاعاتی 📌 آیا ملاحظات امنیتی، توقف ۱۰ماهه انتشار آمار و دسترسی محدود برخی افراد به داده‌های تجاری را توجیه می‌کند؟ 🔹 توقف ۱۰ ماهه انتشار آمار رسمی تجارت خارجی کشور از دی‌ماه ۱۴۰۴ تاکنون، با وجود ملاحظات امنیتی ناشی از محاصره اقتصادی، محل مناقشه است. 🔸 هرچند انتشار داده‌های تفصیلی و خام (مانند جزئیات مسیرها و گمرکات فعال) در شرایط جنگ اقتصادی می‌تواند مخاطره‌آمیز باشد، اما کارشناسان معتقدند این امر توجیهی برای قطع کامل آمار کلان، ارزش کلی صادرات و واردات و ترکیب شرکای تجاری نیست. 🔹 چالش اصلی، دسترسی گزینشی برخی افراد، تجار و مدیران به این داده‌ها در غیاب انتشار عمومی است که زمینه ایجاد رانت اطلاعاتی و برهم خوردن برابری فرصت‌ها را فراهم می‌کند. 🔸 نبود پروتکل‌های قانونی روشن برای تفکیک داده‌های محرمانه از عمومی و مرزهای مبهم محرمانگی، به این تبعیض دامن زده است. 🔹 نظام آماری کشور نیازمند ضوابطی است که ضمن رعایت ملاحظات امنیتی، دسترسی برابر و عمومی به آمارهای تجمیعی را تضمین کند. https://donya-e-eqtesad.com/fa/tiny/news-4310775 @iranexpconfederation</description>
-    </item>
-    <item>
-      <title>✅ تمدید ترخیص ۹۰ درصدی کالاهای تولیدی و مواد اولیه بدون کد ساتا 📌 گمرک ایران از ابلاغ تسهیلات جدید برای تسریع ترخیص کالاهای وارداتی خبر داد. بر اساس این تسهیلات، ترخیص ۱۰۰...</title>
-      <link>https://t.me/iranexpconfederation/43950</link>
-      <guid isPermaLink="false">https://t.me/iranexpconfederation/43950</guid>
-      <pubDate>Thu, 26 Nov 2026 05:56:09 +0000</pubDate>
-      <category>تلگرام - کنفدراسیون صادرات ایران</category>
-      <description>✅ تمدید ترخیص ۹۰ درصدی کالاهای تولیدی و مواد اولیه بدون کد ساتا 📌 گمرک ایران از ابلاغ تسهیلات جدید برای تسریع ترخیص کالاهای وارداتی خبر داد. بر اساس این تسهیلات، ترخیص ۱۰۰ درصدی کالاهای وزارتخانه‌ها، سازمان‌ها و شرکت‌های دولتی و همچنین کالاهای سریع‌الفساد بخش خصوصی مجاز است. 🔹 امکان ترخیص ۹۰ درصدی کالاهای تولیدی، مواد اولیه و قطعات موردنیاز بخش خصوصی که ثبت سفارش شده‌اند اما هنوز کد بانکی ساتا دریافت نکرده‌اند، فراهم شده است. این امکان برای سایر کالاهای وارداتی بخش خصوصی که فهرست آن‌ها از سوی وزارتخانه‌ها به گمرک اعلام شده نیز در نظر گرفته شده است. 🔸 ترخیص دارو، تجهیزات پزشکی، ملزومات دارویی و مواد اولیه دارویی با تعهد مسئولیت وزیر بهداشت و معاونان این وزارتخانه و با حداقل اسناد امکان‌پذیر است. مهلت تعهد در این بخش چهار ماه تعیین شده است. 🔹 همچنین ورود موقت برخی کالاهای ثبت سفارش‌شده با تعهد ذی‌حسابی کارفرما به مدت یک سال و ترخیص کالاهای ضروری بدون کد ساتا از محل ارز بدون منشأ، با ارائه تعهدات لازم به گمرک، امکان‌پذیر خواهد بود. 🔸 از دیگر تسهیلات ابلاغی می‌توان به امکان ترانزیت کالا به انبارهای اختصاصی تحت کلید گمرک بدون ثبت سفارش و تأیید بانک مرکزی، پذیرش اوراق مالی اسلامی و گواهی اعتبار مولد (گام) برای تضمین حقوق ورودی و پذیرش چک صیادی برای انتقال کالا به این انبارها اشاره کرد. 🔹</description>
-    </item>
-    <item>
-      <title>✅ ارز صادراتی، کلید تامین کالاهای اساسی | بخش خصوصی آماده مشارکت است؛ دولت بستر سازی کند* 📌 رؤسای اتاق‌های مشترک بازرگانی با توجه به پیشنهاد روسای اتاق‌های بازرگانی، تعاون و...</title>
-      <link>https://t.me/iranexpconfederation/43949</link>
-      <guid isPermaLink="false">https://t.me/iranexpconfederation/43949</guid>
-      <pubDate>Wed, 25 Nov 2026 16:42:17 +0000</pubDate>
-      <category>تلگرام - کنفدراسیون صادرات ایران</category>
-      <description>✅ ارز صادراتی، کلید تامین کالاهای اساسی | بخش خصوصی آماده مشارکت است؛ دولت بستر سازی کند* 📌 رؤسای اتاق‌های مشترک بازرگانی با توجه به پیشنهاد روسای اتاق‌های بازرگانی، تعاون و اصناف، خواستار تسهیل واردات کالاهای اساسی از محل ارز صادراتی شدند؛ راهکاری که برای رفع تعهد ارزی، رونق صادرات و تقویت امنیت تأمین بازار نیازمند ساز و کار جدی از سوی دولت است. https://otaghiranonline.ir/news/N-2026-07313234 @iranexpconfederation</description>
-    </item>
-    <item>
-      <title>✅ پیشنهاد اتاق ایران برای تأمین کالاهای اساسی با ارز صادراتی بررسی شد | پیوند رفع تعهد ارزی با نیازهای اساسی کشور راهگشاست | امکان ایجاد یک مسیر مکمل برای تأمین کالاهای اساسی*...</title>
-      <link>https://t.me/iranexpconfederation/43948</link>
-      <guid isPermaLink="false">https://t.me/iranexpconfederation/43948</guid>
-      <pubDate>Wed, 25 Nov 2026 15:34:18 +0000</pubDate>
-      <category>تلگرام - کنفدراسیون صادرات ایران</category>
-      <description>✅ پیشنهاد اتاق ایران برای تأمین کالاهای اساسی با ارز صادراتی بررسی شد | پیوند رفع تعهد ارزی با نیازهای اساسی کشور راهگشاست | امکان ایجاد یک مسیر مکمل برای تأمین کالاهای اساسی* 📌 فعالان اقتصادی ضمن بررسی الزامات موفقیت پیشنهاد اتاق‌های بازرگانی، تعاون و اصناف مبنی بر واردات کالاهای اساسی در ازای رفع تعهد ارزی، معتقدند: هرگونه واگذاری امور به بخش خصوصی و تسهیلگری در فعالیت‌های این بخش می‌تواند دغدغه‌های بزرگ و مهم کشور و مسئولان را با کمترین زمان و هزینه رفع کند. https://otaghiranonline.ir/news/N-2026-95459255 @iranexpconfederation</description>
-    </item>
-    <item>
-      <title>هم‌اکنون همایش بزرگ فروش بی‌مرز سخنران: دکتر صاحبه نیک‌منش سالن وی‌آی‌پی آرش‌مال منطقه آزاد انزلی 🌐 @import_export</title>
-      <link>https://t.me/import_export/77054</link>
-      <guid isPermaLink="false">https://t.me/import_export/77054</guid>
-      <pubDate>Wed, 25 Nov 2026 14:16:08 +0000</pubDate>
-      <category>تلگرام - مجله واردات و صادرات</category>
-      <description>هم‌اکنون همایش بزرگ فروش بی‌مرز سخنران: دکتر صاحبه نیک‌منش سالن وی‌آی‌پی آرش‌مال منطقه آزاد انزلی 🌐 @import_export</description>
     </item>
     <item>
       <title>♦️ قابل توجه صادرکنندگان و فعالان اقتصادی ✳️ رفع تعهدات ارزی سال‌های ۱۳۹۷ تا ۱۴۰۰ 🔸 صادرکنندگان دارای تعهدات ارزی ایفا‌نشده مربوط به سال‌های ۱۳۹۷ تا ۱۴۰۰ می‌توانند با انجام...</title>
@@ -510,22 +534,6 @@
       <pubDate>Sat, 21 Nov 2026 12:12:04 +0000</pubDate>
       <category>تلگرام - راهکار تجارت پایا</category>
       <description>🔰 اصلاحیه گزارش تصویری؛ این فیلم مربوط به صف کامیون‌ها در مرز یلمه، بین قزاقستان و ازبکستان است که چند روز قبل منتشر شده است طبق اطلاعیه رسمی گمرک ازبکستان در تاریخ ۲۰ نوامبر ۲۰۲۶، فعالیت این مرز به روال عادی ادامه دارد و ساعت ۹ صبح همان روز، تنها ۱۰۰ کامیون در صف بوده‌اند. این در حالی است که روزانه بیش از ۱۵۰۰ کامیون از این گذرگاه عبور می‌کنند. بطور طبیعی تأخیرهای مقطعی در مرزها وجود دارد، اما انتشار چنین تصاویری بدون اعلام تاریخ و وضعیت فعلی، نباید مبنای قضاوت درباره کل مسیر حمل زمینی قرار بگیرد. مجتبی علیپور مدیر عامل MTI logistics @Rahkar_tejarat</description>
-    </item>
-    <item>
-      <title>🔰 روند تجارت مرزی بهبود یافته است/ هدف‌گذاری برای جبران آثار محاصره تا شش ماه آینده سیدعلی مدنی‌زاده، وزیر امور اقتصادی و دارایی در گفت‌وگوی ویژه خبری: 🔹 روند تجارت خارجی از...</title>
-      <link>https://t.me/Rahkar_tejarat/17971</link>
-      <guid isPermaLink="false">https://t.me/Rahkar_tejarat/17971</guid>
-      <pubDate>Sat, 21 Nov 2026 05:00:42 +0000</pubDate>
-      <category>تلگرام - راهکار تجارت پایا</category>
-      <description>🔰 روند تجارت مرزی بهبود یافته است/ هدف‌گذاری برای جبران آثار محاصره تا شش ماه آینده سیدعلی مدنی‌زاده، وزیر امور اقتصادی و دارایی در گفت‌وگوی ویژه خبری: 🔹 روند تجارت خارجی از منفی ۳۵ درصد به منفی ۲۰ درصد بهبود یافته است، هدف‌گذاری ما این است که آثار منفی ناشی از دوره محاصره را جبران کنیم و تراز عملکرد تجارت را به نقطه صفر برسانیم. هرچند نمی‌توانم تحقق این هدف را در چهار ماه آینده تضمین کنم، اما امیدوارم با ادامه اقدامات انجام‌شده، طی شش ماه آینده به این هدف دست پیدا کنیم. 🔹 در پی محاصره دریایی، بخش قابل توجهی از فشار صادرات و واردات کشور به سمت مرزهای زمینی شمالی، شرقی و غربی و همچنین دریای خزر منتقل شد. این موضوع افزایش تردد کامیون‌ها و کشنده‌ها و شکل‌گیری صف‌های طولانی در برخی مرزها را به دنبال داشت. 🔹 حدود ۸۰ درصد تجارت کشور پیش از این از طریق مرزهای جنوبی و مسیرهای دریایی انجام می‌شد و انتقال چنین حجمی از تجارت به مرزهای زمینی و مسیرهای دریایی شمالی، طبیعتاً کار بسیار دشواری بود؛ به‌ویژه آنکه بخشی از زیرساخت‌های مرزی آمادگی لازم برای پذیرش این حجم از تردد را نداشتند. 🔹 خوشبختانه با اقدامات مؤثر انجام‌شده، روند تسهیل تجارت در مرزهای کشور به‌تدریج در حال بهبود است. برای نمونه، در مرز دوغارون دیگر صف کامیون‌ها به صفر رسیده و حدود یک‌هزار و ۴۰۰ کامیون صادراتی از این مرز تردد داشته‌ا</description>
-    </item>
-    <item>
-      <title>🔰 بازار تن ماهی درگیر گرانی قوطی و روغن مدیرکل دفتر توسعه بازار آبزیان: قیمت کنسرو ۱۸۰ گرمی تن ماهی از ۲۹۹ به ۳۲۹ هزار تومان افزایش یافت. افزایش هزینه قوطی و روغن، علت گرانی تن...</title>
-      <link>https://t.me/Rahkar_tejarat/17970</link>
-      <guid isPermaLink="false">https://t.me/Rahkar_tejarat/17970</guid>
-      <pubDate>Thu, 19 Nov 2026 09:37:23 +0000</pubDate>
-      <category>تلگرام - راهکار تجارت پایا</category>
-      <description>🔰 بازار تن ماهی درگیر گرانی قوطی و روغن مدیرکل دفتر توسعه بازار آبزیان: قیمت کنسرو ۱۸۰ گرمی تن ماهی از ۲۹۹ به ۳۲۹ هزار تومان افزایش یافت. افزایش هزینه قوطی و روغن، علت گرانی تن ماهی اعلام شده است. با وجود صدور مجوز واردات ۲۰ هزار تن ماهی در نیمه نخست سال، تنها ۹۰۰ تن وارد کشور شد. بخشی از نیاز صنعت تن ماهی از طریق افزایش صید داخلی تأمین شد. @Rahkar_tejarat</description>
     </item>
     <item>
       <title>📣 #اطلاعیه 📝 *تایید مجوز سیستمی سهمیه برای پرونده‌های ثبت‌سفارش دارای تایید قبلی در تمامی حوزه‌های سهمیه* 📢 قابل توجه کاربران محترم سامانه جامع تجارت؛ ✅ پیرو اطلاعیه قبلی در...</title>
@@ -862,14 +870,6 @@
       <pubDate>Sun, 10 Jan 2021 07:31:11 +0000</pubDate>
       <category>سازمان توسعه تجارت - اخبار</category>
       <description>سازمان توسعه تجارت ایران Tpo.ir</description>
-    </item>
-    <item>
-      <title>فایل ارزش های صادراتی - گمرک جمهوری اسلامی ایران - Irica</title>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxNOGkwdkNRRGpuSjd3RTNwbzB4Vm5HSGpqZVdVRllwcGpYb1htMTRmOFVQTFZubEp5YVBINUlob0FCa1N4cmhNdFFnMDFQQVBOc3RETmhmcVBpdkl0MnJLYmQ4UTM1YUM4d2M2WXVBSFktQUlrSFBEdU1HUDNPRFBJbzF4TWFlUWphOENJUg?oc=5</link>
-      <guid isPermaLink="false">CBMijAFBVV95cUxNOGkwdkNRRGpuSjd3RTNwbzB4Vm5HSGpqZVdVRllwcGpYb1htMTRmOFVQTFZubEp5YVBINUlob0FCa1N4cmhNdFFnMDFQQVBOc3RETmhmcVBpdkl0MnJLYmQ4UTM1YUM4d2M2WXVBSFktQUlrSFBEdU1HUDNPRFBJbzF4TWFlUWphOENJUg</guid>
-      <pubDate>Tue, 23 Apr 2019 17:37:54 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>فایل ارزش های صادراتی - گمرک جمهوری اسلامی ایران Irica</description>
     </item>
     <item>
       <title>نرخ ارز گمرکی - گمرک جمهوری اسلامی ایران - Irica</title>
