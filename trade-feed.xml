@@ -5,8 +5,16 @@
     <link>https://github.com/Alsafirco/qavanin-rss</link>
     <description>تجمیع اخبار مرتبط با گمرک، بخشنامه‌ها، صادرات، واردات، تعرفه‌ها، ترخیص، تجارت خارجی و لجستیک ایران</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 06 Dec 2026 17:01:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:14:51 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Alsafirco/qavanin-rss/main/trade-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ترخیص کالا - سامانه مدیریت کالا و خدمات پس از ترخیص</title>
+      <link>https://news.google.com/rss/articles/CBMiOEFVX3lxTE1BandfYjd0MDV5TWU5UV95NGxtcndmWnJQREFVSkxPV2pxTjRlV1FfNHhwM0NWYnVl?oc=5</link>
+      <guid isPermaLink="false">CBMiOEFVX3lxTE1BandfYjd0MDV5TWU5UV95NGxtcndmWnJQREFVSkxPV2pxTjRlV1FfNHhwM0NWYnVl</guid>
+      <pubDate>Sun, 06 Dec 2026 17:19:50 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>ترخیص کالا سامانه مدیریت کالا و خدمات پس از ترخیص</description>
+    </item>
     <item>
       <title>عربستان قیمت نفت صادراتی به آسیا را کاهش داد</title>
       <link>https://www.mehrnews.com/news/7034595/%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%86%D9%81%D8%AA-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA%DB%8C-%D8%A8%D9%87-%D8%A2%D8%B3%DB%8C%D8%A7-%D8%B1%D8%A7-%DA%A9%D8%A7%D9%87%D8%B4-%D8%AF%D8%A7%D8%AF</link>
@@ -14,22 +22,6 @@
       <pubDate>Sun, 06 Dec 2026 16:56:14 +0000</pubDate>
       <category>مهر - اقتصاد</category>
       <description>عربستان قیمت رسمی فروش نفت خام را برای عرضه به مشتریان آسیایی در ژانویه برای سومین ماه پیاپی کاهش داد.</description>
-    </item>
-    <item>
-      <title>حضور فعال فرش همدان در نمایشگاه‌های کشور با حمایت بخش خصوصی و دستگاه‌های اجرایی</title>
-      <link>https://www.isna.ir/news/1405091510701/%D8%AD%D8%B6%D9%88%D8%B1-%D9%81%D8%B9%D8%A7%D9%84-%D9%81%D8%B1%D8%B4-%D9%87%D9%85%D8%AF%D8%A7%D9%86-%D8%AF%D8%B1-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D8%A7-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A8%D8%AE%D8%B4-%D8%AE%D8%B5%D9%88%D8%B5%DB%8C-%D9%88</link>
-      <guid isPermaLink="false">https://www.isna.ir/news/1405091510701/%D8%AD%D8%B6%D9%88%D8%B1-%D9%81%D8%B9%D8%A7%D9%84-%D9%81%D8%B1%D8%B4-%D9%87%D9%85%D8%AF%D8%A7%D9%86-%D8%AF%D8%B1-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D8%A7-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A8%D8%AE%D8%B4-%D8%AE%D8%B5%D9%88%D8%B5%DB%8C-%D9%88</guid>
-      <pubDate>Sun, 06 Dec 2026 15:51:38 +0000</pubDate>
-      <category>ایسنا</category>
-      <description>مدیرکل صنعت، معدن و تجارت استان همدان از برنامه‌ریزی برای حمایت از حضور فعال تولیدکنندگان و فعالان فرش دستباف استان در نمایشگاه‌های ملی خبر داد و گفت: با همکاری شرکت شهرک‌های صنعتی، اتاق بازرگانی و تشکل‌های بخش خصوصی، زمینه حضور و معرفی ظرفیت‌های فرش همدان در نمایشگاه‌های مختلف کشور فراهم می‌شود.</description>
-    </item>
-    <item>
-      <title>راز افزایش هزینه رجیستری موبایل/ پای نرخ ارز آزاد در میان است</title>
-      <link>https://www.khabaronline.ir/news/2311357/%D8%B1%D8%A7%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%B1%D8%AC%DB%8C%D8%B3%D8%AA%D8%B1%DB%8C-%D9%85%D9%88%D8%A8%D8%A7%DB%8C%D9%84-%D9%BE%D8%A7%DB%8C-%D9%86%D8%B1%D8%AE-%D8%A7%D8%B1%D8%B2-%D8%A2%D8%B2%D8%A7%D8%AF-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA</link>
-      <guid isPermaLink="false">https://www.khabaronline.ir/news/2311357/%D8%B1%D8%A7%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%B1%D8%AC%DB%8C%D8%B3%D8%AA%D8%B1%DB%8C-%D9%85%D9%88%D8%A8%D8%A7%DB%8C%D9%84-%D9%BE%D8%A7%DB%8C-%D9%86%D8%B1%D8%AE-%D8%A7%D8%B1%D8%B2-%D8%A2%D8%B2%D8%A7%D8%AF-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA</guid>
-      <pubDate>Sun, 06 Dec 2026 15:44:00 +0000</pubDate>
-      <category>خبرآنلاین</category>
-      <description>افزایش مداوم هزینه رجیستری تلفن همراه در رویه مسافری درحالی ادامه دارد که نرخ ارز محاسباتی گمرک برای واردات تجاری تغییر نکرده است.</description>
     </item>
     <item>
       <title>سه محور کلیدی برای تعمیق روابط اقتصادی ایران و ترکیه</title>
@@ -70,6 +62,14 @@
       <pubDate>Sun, 06 Dec 2026 12:15:29 +0000</pubDate>
       <category>مهر - اقتصاد</category>
       <description>یک مقام صنفی گفت: نرخ حمل بار به روسیه طی دو هفته گذشته ۳۰ درصد افزایش یافته، و در مقابل خواب طولانی ناوگان در مرزها، با افزایش هزینه‌های حمل‌ونقل، قدرت رقابت صادراتی ایران را کاهش داده است.</description>
+    </item>
+    <item>
+      <title>- سامانه مدیریت کالا و خدمات پس از ترخیص</title>
+      <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxPb0gyYmh5TVE0UUtkRUhWdnZJMWFDaXpoS3dTVTcxdmJ1YUx1Mmx3ZFhMUHR0dGdJN2ZLRzNzSnBiZkUySWR3QXlvTzZra05OcGlHdmU3Um9ZRHB2X254ZDllb1F2RkxpVlgyMk9lZDBSRDRnTmJTUGRzLTNsVGo0S3pidFRoRGJnd1Y2THQ2bzQxMDBIQkxSR0hPWTZVNUd1YVJmOVZqNmp6RXpf?oc=5</link>
+      <guid isPermaLink="false">CBMirAFBVV95cUxPb0gyYmh5TVE0UUtkRUhWdnZJMWFDaXpoS3dTVTcxdmJ1YUx1Mmx3ZFhMUHR0dGdJN2ZLRzNzSnBiZkUySWR3QXlvTzZra05OcGlHdmU3Um9ZRHB2X254ZDllb1F2RkxpVlgyMk9lZDBSRDRnTmJTUGRzLTNsVGo0S3pidFRoRGJnd1Y2THQ2bzQxMDBIQkxSR0hPWTZVNUd1YVJmOVZqNmp6RXpf</guid>
+      <pubDate>Sun, 06 Dec 2026 11:49:42 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>سامانه مدیریت کالا و خدمات پس از ترخیص</description>
     </item>
     <item>
       <title>هشدار درباره شکل‌گیری ساختارهای موازی در مدیریت اصناف</title>
@@ -958,6 +958,102 @@
       <pubDate>Sun, 10 Jan 2021 07:31:11 +0000</pubDate>
       <category>سازمان توسعه تجارت - اخبار</category>
       <description>سازمان توسعه تجارت ایران Tpo.ir</description>
+    </item>
+    <item>
+      <title>نرخ ارز گمرکی - گمرک جمهوری اسلامی ایران - Irica</title>
+      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmw0ZTFGUm9ZZExKbTNjMkJrYUxYRzV0Z19jS0o1Qmpna3oyZloybDhETjhDZ1hJRUN0SUlURHdOZXl1SVJhejlURExpX3pyVnBaM2JzQmxYTkUyN3hCQm1RVnU1N183dlVmVFA2VWxWNE9ONU9jV0c1RjdnUG9QaDRhRktsdw?oc=5</link>
+      <guid isPermaLink="false">CBMihgFBVV95cUxQdmw0ZTFGUm9ZZExKbTNjMkJrYUxYRzV0Z19jS0o1Qmpna3oyZloybDhETjhDZ1hJRUN0SUlURHdOZXl1SVJhejlURExpX3pyVnBaM2JzQmxYTkUyN3hCQm1RVnU1N183dlVmVFA2VWxWNE9ONU9jV0c1RjdnUG9QaDRhRktsdw</guid>
+      <pubDate>Sat, 20 Apr 2019 13:49:46 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>نرخ ارز گمرکی - گمرک جمهوری اسلامی ایران Irica</description>
+    </item>
+    <item>
+      <title>D - گمرک جمهوری اسلامی ایران - Irica</title>
+      <link>https://news.google.com/rss/articles/CBMiekFVX3lxTFBRMm90b1VyU1Zfd09YNWFiNkJBbE5lczBxYm1XeWtZTGpTVHBIblJrbFBnQS1ZYjRQRlAyREgxV0JwUFhqTWhINGpYRTAxdWU3MnViNWkteG1iVElyS2ZBQlFFdEFyYVZRQmVxTkl0SFhRZDZ6aDd5bWFn?oc=5</link>
+      <guid isPermaLink="false">CBMiekFVX3lxTFBRMm90b1VyU1Zfd09YNWFiNkJBbE5lczBxYm1XeWtZTGpTVHBIblJrbFBnQS1ZYjRQRlAyREgxV0JwUFhqTWhINGpYRTAxdWU3MnViNWkteG1iVElyS2ZBQlFFdEFyYVZRQmVxTkl0SFhRZDZ6aDd5bWFn</guid>
+      <pubDate>Sat, 20 Apr 2019 04:54:04 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>D - گمرک جمهوری اسلامی ایران Irica</description>
+    </item>
+    <item>
+      <title>The Islamic Republic of Iran Customs Administration (IRICA) - گمرک جمهوری اسلامی ایران - Irica</title>
+      <link>https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fRjRCcnFxdmlIc29ENnNuVzRiUVNhd1hHVzMyc1c2dG9YcElyVVVPd3JiT0VYYkNQc25IUTdJSUdZOFdOd1Q1Q0F6SVVndXRBVGtIRg?oc=5</link>
+      <guid isPermaLink="false">CBMiVEFVX3lxTE5fRjRCcnFxdmlIc29ENnNuVzRiUVNhd1hHVzMyc1c2dG9YcElyVVVPd3JiT0VYYkNQc25IUTdJSUdZOFdOd1Q1Q0F6SVVndXRBVGtIRg</guid>
+      <pubDate>Fri, 19 Apr 2019 20:20:22 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>The Islamic Republic of Iran Customs Administration (IRICA) - گمرک جمهوری اسلامی ایران Irica</description>
+    </item>
+    <item>
+      <title>گمرک جمهوری اسلامی ایران - Irica</title>
+      <link>https://news.google.com/rss/articles/CBMiM0FVX3lxTFBBXzdYNmdxbnZsVlp5TDdpTGZ2aU9pZVZwN2Z4cS1kb2owdVd5b0I0bVNnSQ?oc=5</link>
+      <guid isPermaLink="false">CBMiM0FVX3lxTFBBXzdYNmdxbnZsVlp5TDdpTGZ2aU9pZVZwN2Z4cS1kb2owdVd5b0I0bVNnSQ</guid>
+      <pubDate>Wed, 17 Apr 2019 20:24:57 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>گمرک جمهوری اسلامی ایران Irica</description>
+    </item>
+    <item>
+      <title>EPL - سامانه EPL - گمرک جمهوری اسلامی ایران - سامانه EPL</title>
+      <link>https://news.google.com/rss/articles/CBMiQkFVX3lxTFBZOHhGbDlMcWw2aERJNU1QNUw2a2k0YW44VEFDTDRlYVotazItOERUUkdNMEthSURySUZrMGJicDN2Zw?oc=5</link>
+      <guid isPermaLink="false">CBMiQkFVX3lxTFBZOHhGbDlMcWw2aERJNU1QNUw2a2k0YW44VEFDTDRlYVotazItOERUUkdNMEthSURySUZrMGJicDN2Zw</guid>
+      <pubDate>Mon, 24 Sep 2018 06:47:31 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>EPL - سامانه EPL - گمرک جمهوری اسلامی ایران سامانه EPL</description>
+    </item>
+    <item>
+      <title>TSC Panel - سامانه EPL - گمرک جمهوری اسلامی ایران - سامانه EPL</title>
+      <link>https://news.google.com/rss/articles/CBMiSkFVX3lxTE1NbE90aGh3LXFWQUZGVkpOWUFkRk1jM1AyeWt4d2VOdW92cjVMUmxzOHRXcV9ZMU44LUNXS2c1ak5iNWZKa2pTV2FR?oc=5</link>
+      <guid isPermaLink="false">CBMiSkFVX3lxTE1NbE90aGh3LXFWQUZGVkpOWUFkRk1jM1AyeWt4d2VOdW92cjVMUmxzOHRXcV9ZMU44LUNXS2c1ak5iNWZKa2pTV2FR</guid>
+      <pubDate>Mon, 18 Jun 2018 06:13:55 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>TSC Panel - سامانه EPL - گمرک جمهوری اسلامی ایران سامانه EPL</description>
+    </item>
+    <item>
+      <title>گمرکی - سامانه EPL - گمرک جمهوری اسلامی ایران - سامانه EPL</title>
+      <link>https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KUU5CbXRmdUtfMjcweUlMM1MxenVySDBvbUx6RmFyYmJmRHBRazRxdk9BREE0dDNPNzVudHRUTGN2Wko5allWQw?oc=5</link>
+      <guid isPermaLink="false">CBMiSEFVX3lxTE1KUU5CbXRmdUtfMjcweUlMM1MxenVySDBvbUx6RmFyYmJmRHBRazRxdk9BREE0dDNPNzVudHRUTGN2Wko5allWQw</guid>
+      <pubDate>Wed, 13 Jun 2018 14:51:40 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>گمرکی - سامانه EPL - گمرک جمهوری اسلامی ایران سامانه EPL</description>
+    </item>
+    <item>
+      <title>پنجره فرامرزی - سامانه EPL - گمرک جمهوری اسلامی ایران - سامانه EPL</title>
+      <link>https://news.google.com/rss/articles/CBMiQkFVX3lxTFBYRElzX0J2OEp2dUtuNmNFQVI1dkE3cWZQTW1oVEJxRVhyWldvMHZUMWVYZGNtdkhEdUx2Y0ZwLXFLdw?oc=5</link>
+      <guid isPermaLink="false">CBMiQkFVX3lxTFBYRElzX0J2OEp2dUtuNmNFQVI1dkE3cWZQTW1oVEJxRVhyWldvMHZUMWVYZGNtdkhEdUx2Y0ZwLXFLdw</guid>
+      <pubDate>Sun, 10 Jun 2018 11:51:40 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>پنجره فرامرزی - سامانه EPL - گمرک جمهوری اسلامی ایران سامانه EPL</description>
+    </item>
+    <item>
+      <title>ثبت اظهارنامه گمرکی - سامانه EPL - سامانه EPL</title>
+      <link>https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QdmVLdDh2bGpHbk16eGpEX3JyRGpoTV92eURBdUgwbVZ0MU1WN0VKUHdlbDFNX3h0a19VNFZRTS1XOVBiQ2dhS3B6bw?oc=5</link>
+      <guid isPermaLink="false">CBMiS0FVX3lxTE1QdmVLdDh2bGpHbk16eGpEX3JyRGpoTV92eURBdUgwbVZ0MU1WN0VKUHdlbDFNX3h0a19VNFZRTS1XOVBiQ2dhS3B6bw</guid>
+      <pubDate>Wed, 10 May 2017 13:41:38 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>ثبت اظهارنامه گمرکی - سامانه EPL سامانه EPL</description>
+    </item>
+    <item>
+      <title>پرداخت عوارض گمرکی - Irica</title>
+      <link>https://news.google.com/rss/articles/CBMiPkFVX3lxTE1vaXNnTWxLWFQ5RlZnWHlJOVFqQnRldV9oVEp3blMzZG85QmpZTmNQSWNCVURuR2hCcEdNaTlR?oc=5</link>
+      <guid isPermaLink="false">CBMiPkFVX3lxTE1vaXNnTWxLWFQ5RlZnWHlJOVFqQnRldV9oVEp3blMzZG85QmpZTmNQSWNCVURuR2hCcEdNaTlR</guid>
+      <pubDate>Fri, 08 Apr 2016 13:11:09 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>پرداخت عوارض گمرکی Irica</description>
+    </item>
+    <item>
+      <title>استعلام پروانه الکترونیکی - سامانه EPL - گمرک جمهوری اسلامی ایران - سامانه EPL</title>
+      <link>https://news.google.com/rss/articles/CBMiP0FVX3lxTFBNbkxzZUpQVlJ2ZW5sYzJ4anZJVEIzR0NXeTBIcjg3NjcxaWRVQmpvZExWR0cxSDJMZkl2UVlNSQ?oc=5</link>
+      <guid isPermaLink="false">CBMiP0FVX3lxTFBNbkxzZUpQVlJ2ZW5sYzJ4anZJVEIzR0NXeTBIcjg3NjcxaWRVQmpvZExWR0cxSDJMZkl2UVlNSQ</guid>
+      <pubDate>Sat, 08 Aug 2015 21:34:53 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>استعلام پروانه الکترونیکی - سامانه EPL - گمرک جمهوری اسلامی ایران سامانه EPL</description>
+    </item>
+    <item>
+      <title>صدور پروانه گمرکی - سامانه EPL - سامانه EPL</title>
+      <link>https://news.google.com/rss/articles/CBMiPEFVX3lxTE8zaF9oWHlUTnpEZWU3UmpFXzZRR1RNX1UwZjFsV1JtWHZfd0szNVhYX25Fc3ZUZll1Wk9GVA?oc=5</link>
+      <guid isPermaLink="false">CBMiPEFVX3lxTE8zaF9oWHlUTnpEZWU3UmpFXzZRR1RNX1UwZjFsV1JtWHZfd0szNVhYX25Fc3ZUZll1Wk9GVA</guid>
+      <pubDate>Mon, 03 Aug 2015 20:23:57 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>صدور پروانه گمرکی - سامانه EPL سامانه EPL</description>
     </item>
   </channel>
 </rss>
