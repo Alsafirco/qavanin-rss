@@ -5,87 +5,119 @@
     <link>https://github.com/Alsafirco/qavanin-rss</link>
     <description>تجمیع اخبار مرتبط با گمرک، بخشنامه‌ها، صادرات، واردات، تعرفه‌ها، ترخیص، تجارت خارجی و لجستیک ایران</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 06 Dec 2026 08:04:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:01:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Alsafirco/qavanin-rss/main/trade-feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>تشریفات ترخیص خودرو در گمرکات کشور بلامانع شد</title>
-      <link>https://www.isna.ir/news/1405091510280/%D8%AA%D8%B4%D8%B1%DB%8C%D9%81%D8%A7%D8%AA-%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AF%D8%B1-%DA%AF%D9%85%D8%B1%DA%A9%D8%A7%D8%AA-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D9%84%D8%A7%D9%85%D8%A7%D9%86%D8%B9-%D8%B4%D8%AF</link>
-      <guid isPermaLink="false">https://www.isna.ir/news/1405091510280/%D8%AA%D8%B4%D8%B1%DB%8C%D9%81%D8%A7%D8%AA-%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AF%D8%B1-%DA%AF%D9%85%D8%B1%DA%A9%D8%A7%D8%AA-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D9%84%D8%A7%D9%85%D8%A7%D9%86%D8%B9-%D8%B4%D8%AF</guid>
-      <pubDate>Sun, 06 Dec 2026 07:58:52 +0000</pubDate>
-      <category>ایسنا</category>
-      <description>گمرک جمهوری اسلامی ایران در بخشنامه‌ای به گمرکات اجرایی کشور اعلام کرد که تشریفات ترخیص خودروهای موجود در گمرکات کشور که دارای ثبت سفارش بوده و تا ۳۰ آذر قبض انبار شده باشند، با رعایت کامل ضوابط و مقررات بلامانع است.</description>
-    </item>
-    <item>
-      <title>واردات از چین به ایران؛ راهنمای انتخاب کالا، تأمین‌کننده و ترخیص</title>
-      <link>https://www.isna.ir/news/1405091510273/%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%D8%A7%D8%B2-%DA%86%DB%8C%D9%86-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%DA%A9%D8%A7%D9%84%D8%A7-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D9%88-%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5</link>
-      <guid isPermaLink="false">https://www.isna.ir/news/1405091510273/%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%D8%A7%D8%B2-%DA%86%DB%8C%D9%86-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%DA%A9%D8%A7%D9%84%D8%A7-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D9%88-%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5</guid>
-      <pubDate>Sun, 06 Dec 2026 07:54:15 +0000</pubDate>
-      <category>ایسنا</category>
-      <description>خرید از چین در ظاهر به سادگی چند کلیک در پلتفرم‌های آنلاین به نظر می‌رسد، اما در عمل، واردات کالا از چین به ایران زمانی سودآور است که روی اقلام دارای اولویت ارزی و تقاضای دائمی بازار داخل مانند مواد اولیه تولید، قطعات یدکی، لوازم جانبی دیجیتال و ماشین‌آلات صنعتی که بیشترین واردات از چین به ایران را تشکیل می‌دهند، متمرکز شوید.</description>
-    </item>
-    <item>
-      <title>صنایع دستی همدان؛ از برندهای جهانی لالجین و ملایر تا نقش کلیدی تشکل‌ها در توسعه صادرات</title>
-      <link>https://www.yjc.ir/fa/news/9155908/صنایع-دستی-همدان-از-برندهای-جهانی-لالجین-و-ملایر-تا-نقش-کلیدی-تشکل‌ها-در-توسعه-صادرات</link>
-      <guid isPermaLink="false">https://www.yjc.ir/fa/news/9155908/صنایع-دستی-همدان-از-برندهای-جهانی-لالجین-و-ملایر-تا-نقش-کلیدی-تشکل‌ها-در-توسعه-صادرات</guid>
-      <pubDate>Sun, 06 Dec 2026 07:45:14 +0000</pubDate>
-      <category>باشگاه خبرنگاران جوان</category>
-      <description>معاون صنایع‌دستی استان همدان گفت: ۵۰ هزار هنرمند و ۳۲ هزار کارگاه در حوزه صنایع دستی فعال‌اند و صادرات استان همدان در شرایط باثبات اقتصادی به ۵۰ میلیون دلار می‌رسد.</description>
-    </item>
-    <item>
-      <title>مجوز ترخیص خودروهای وارداتی ایرانیان خارج از کشور به گمرکات ابلاغ شد</title>
-      <link>https://www.mehrnews.com/news/7033910/%D9%85%D8%AC%D9%88%D8%B2-%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D9%86-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D8%B2-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D9%87-%DA%AF%D9%85%D8%B1%DA%A9%D8%A7%D8%AA-%D8%A7%D8%A8%D9%84%D8%A7%D8%BA</link>
-      <guid isPermaLink="false">https://www.mehrnews.com/news/7033910/%D9%85%D8%AC%D9%88%D8%B2-%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D9%86-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D8%B2-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D9%87-%DA%AF%D9%85%D8%B1%DA%A9%D8%A7%D8%AA-%D8%A7%D8%A8%D9%84%D8%A7%D8%BA</guid>
-      <pubDate>Sun, 06 Dec 2026 07:37:02 +0000</pubDate>
+      <title>عربستان قیمت نفت صادراتی به آسیا را کاهش داد</title>
+      <link>https://www.mehrnews.com/news/7034595/%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%86%D9%81%D8%AA-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA%DB%8C-%D8%A8%D9%87-%D8%A2%D8%B3%DB%8C%D8%A7-%D8%B1%D8%A7-%DA%A9%D8%A7%D9%87%D8%B4-%D8%AF%D8%A7%D8%AF</link>
+      <guid isPermaLink="false">https://www.mehrnews.com/news/7034595/%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D9%82%DB%8C%D9%85%D8%AA-%D9%86%D9%81%D8%AA-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA%DB%8C-%D8%A8%D9%87-%D8%A2%D8%B3%DB%8C%D8%A7-%D8%B1%D8%A7-%DA%A9%D8%A7%D9%87%D8%B4-%D8%AF%D8%A7%D8%AF</guid>
+      <pubDate>Sun, 06 Dec 2026 16:56:14 +0000</pubDate>
       <category>مهر - اقتصاد</category>
-      <description>گمرک ایران، مجوز ترخیص خودروهای وارداتی ایرانیان مقیم خارج از کشور را ابلاغ کرد.</description>
+      <description>عربستان قیمت رسمی فروش نفت خام را برای عرضه به مشتریان آسیایی در ژانویه برای سومین ماه پیاپی کاهش داد.</description>
     </item>
     <item>
-      <title>عضو هیات رئیسه مجلس: سقوط جنگنده آمریکایی مخاطرات حضور نظامی آمریکا در منطقه را برجسته‌تر کرد/ جغرافیا قابل تحریم نیست</title>
-      <link>https://www.khabaronline.ir/news/2311162/%D8%B9%D8%B6%D9%88-%D9%87%DB%8C%D8%A7%D8%AA-%D8%B1%D8%A6%DB%8C%D8%B3%D9%87-%D9%85%D8%AC%D9%84%D8%B3-%D8%B3%D9%82%D9%88%D8%B7-%D8%AC%D9%86%DA%AF%D9%86%D8%AF%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1%D8%A7%D8%AA-%D8%AD%D8%B6%D9%88%D8%B1-%D9%86%D8%B8%D8%A7%D9%85%DB%8C</link>
-      <guid isPermaLink="false">https://www.khabaronline.ir/news/2311162/%D8%B9%D8%B6%D9%88-%D9%87%DB%8C%D8%A7%D8%AA-%D8%B1%D8%A6%DB%8C%D8%B3%D9%87-%D9%85%D8%AC%D9%84%D8%B3-%D8%B3%D9%82%D9%88%D8%B7-%D8%AC%D9%86%DA%AF%D9%86%D8%AF%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1%D8%A7%D8%AA-%D8%AD%D8%B6%D9%88%D8%B1-%D9%86%D8%B8%D8%A7%D9%85%DB%8C</guid>
-      <pubDate>Sun, 06 Dec 2026 07:19:32 +0000</pubDate>
+      <title>حضور فعال فرش همدان در نمایشگاه‌های کشور با حمایت بخش خصوصی و دستگاه‌های اجرایی</title>
+      <link>https://www.isna.ir/news/1405091510701/%D8%AD%D8%B6%D9%88%D8%B1-%D9%81%D8%B9%D8%A7%D9%84-%D9%81%D8%B1%D8%B4-%D9%87%D9%85%D8%AF%D8%A7%D9%86-%D8%AF%D8%B1-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D8%A7-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A8%D8%AE%D8%B4-%D8%AE%D8%B5%D9%88%D8%B5%DB%8C-%D9%88</link>
+      <guid isPermaLink="false">https://www.isna.ir/news/1405091510701/%D8%AD%D8%B6%D9%88%D8%B1-%D9%81%D8%B9%D8%A7%D9%84-%D9%81%D8%B1%D8%B4-%D9%87%D9%85%D8%AF%D8%A7%D9%86-%D8%AF%D8%B1-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D8%A7-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A8%D8%AE%D8%B4-%D8%AE%D8%B5%D9%88%D8%B5%DB%8C-%D9%88</guid>
+      <pubDate>Sun, 06 Dec 2026 15:51:38 +0000</pubDate>
+      <category>ایسنا</category>
+      <description>مدیرکل صنعت، معدن و تجارت استان همدان از برنامه‌ریزی برای حمایت از حضور فعال تولیدکنندگان و فعالان فرش دستباف استان در نمایشگاه‌های ملی خبر داد و گفت: با همکاری شرکت شهرک‌های صنعتی، اتاق بازرگانی و تشکل‌های بخش خصوصی، زمینه حضور و معرفی ظرفیت‌های فرش همدان در نمایشگاه‌های مختلف کشور فراهم می‌شود.</description>
+    </item>
+    <item>
+      <title>راز افزایش هزینه رجیستری موبایل/ پای نرخ ارز آزاد در میان است</title>
+      <link>https://www.khabaronline.ir/news/2311357/%D8%B1%D8%A7%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%B1%D8%AC%DB%8C%D8%B3%D8%AA%D8%B1%DB%8C-%D9%85%D9%88%D8%A8%D8%A7%DB%8C%D9%84-%D9%BE%D8%A7%DB%8C-%D9%86%D8%B1%D8%AE-%D8%A7%D8%B1%D8%B2-%D8%A2%D8%B2%D8%A7%D8%AF-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA</link>
+      <guid isPermaLink="false">https://www.khabaronline.ir/news/2311357/%D8%B1%D8%A7%D8%B2-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%B1%D8%AC%DB%8C%D8%B3%D8%AA%D8%B1%DB%8C-%D9%85%D9%88%D8%A8%D8%A7%DB%8C%D9%84-%D9%BE%D8%A7%DB%8C-%D9%86%D8%B1%D8%AE-%D8%A7%D8%B1%D8%B2-%D8%A2%D8%B2%D8%A7%D8%AF-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA</guid>
+      <pubDate>Sun, 06 Dec 2026 15:44:00 +0000</pubDate>
       <category>خبرآنلاین</category>
-      <description>احمد نادری با بیان اینکه نمی‌توان تأثیر واقعی تحریم‌ها بر صادرات نفت، ارزش پول ملی و معیشت مردم را نادیده گرفت، اظهار کرد: در واقع جغرافیا را نمی‌توان تحریم کرد، اما بهره‌برداری اقتصادی از آن نیازمند زیرساخت، سرمایه‌گذاری و دیپلماسی فعال است.</description>
-    </item>
-    <item>
-      <title>پشت‌پرده افزایش هزینه رجیستری؛ موبایل مسافری با ارز آزاد محاسبه می‌شود</title>
-      <link>https://www.tasnimnews.ir/fa/news/1405/09/15/3766221/%D9%BE%D8%B4%D8%AA-%D9%BE%D8%B1%D8%AF%D9%87-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%B1%D8%AC%DB%8C%D8%B3%D8%AA%D8%B1%DB%8C-%D9%85%D9%88%D8%A8%D8%A7%DB%8C%D9%84-%D9%85%D8%B3%D8%A7%D9%81%D8%B1%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B1%D8%B2-%D8%A2%D8%B2%D8%A7%D8%AF-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF</link>
-      <guid isPermaLink="false">https://tasnimnews.ir/3766221</guid>
-      <pubDate>Sun, 06 Dec 2026 06:59:03 +0000</pubDate>
-      <category>تسنیم - مهم‌ترین اخبار</category>
       <description>افزایش مداوم هزینه رجیستری تلفن همراه در رویه مسافری درحالی ادامه دارد که نرخ ارز محاسباتی گمرک برای واردات تجاری تغییر نکرده است.</description>
     </item>
     <item>
-      <title>رشد تولید گندم در افغانستان؛ کسری 2 میلیون تُنی همچنان پابرجاست</title>
-      <link>https://www.asriran.com/fa/news/1211486/رشد-تولید-گندم-در-افغانستان-کسری-2-میلیون-تنی-همچنان-پابرجاست</link>
-      <guid isPermaLink="false">https://www.asriran.com/fa/news/1211486/رشد-تولید-گندم-در-افغانستان-کسری-2-میلیون-تنی-همچنان-پابرجاست</guid>
-      <pubDate>Sun, 06 Dec 2026 06:58:27 +0000</pubDate>
-      <category>عصر ایران</category>
-      <description>تولید گندم در افغانستان با رشد 13.4 درصدی به 5.15 میلیون تن رسید، اما این کشور همچنان به واردات نزدیک به 2 میلیون تن نیاز دارد.</description>
-    </item>
-    <item>
-      <title>ابلاغ مجوز ترخیص خودروهای وارداتی ایرانیان خارج از کشور به گمرکات</title>
-      <link>https://www.asriran.com/fa/news/1211483/ابلاغ-مجوز-ترخیص-خودروهای-وارداتی-ایرانیان-خارج-از-کشور-به-گمرکات</link>
-      <guid isPermaLink="false">https://www.asriran.com/fa/news/1211483/ابلاغ-مجوز-ترخیص-خودروهای-وارداتی-ایرانیان-خارج-از-کشور-به-گمرکات</guid>
-      <pubDate>Sun, 06 Dec 2026 06:53:43 +0000</pubDate>
-      <category>عصر ایران</category>
-      <description>مدیرکل دفتر واردات گمرک، مجوز ترخیص خودروهای وارداتی ایرانیان مقیم خارج از کشور را ابلاغ کرد.</description>
-    </item>
-    <item>
-      <title>هشدار مقام قضایی به سودجویان کارت‌های بازرگانی اجاره‌ای/ ۳۲۰۰ پرونده ارز</title>
-      <link>https://www.irna.ir/news/86341911/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D9%85-%D9%82%D8%B6%D8%A7%DB%8C%DB%8C-%D8%A8%D9%87-%D8%B3%D9%88%D8%AF%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%DA%A9%D8%A7%D8%B1%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%D8%B1%DA%AF%D8%A7%D9%86%DB%8C-%D8%A7%D8%AC%D8%A7%D8%B1%D9%87-%D8%A7%DB%8C-%DB%B3%DB%B2%DB%B0%DB%B0</link>
-      <guid isPermaLink="false">https://www.irna.ir/news/86341911/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D9%85-%D9%82%D8%B6%D8%A7%DB%8C%DB%8C-%D8%A8%D9%87-%D8%B3%D9%88%D8%AF%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%DA%A9%D8%A7%D8%B1%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%D8%B1%DA%AF%D8%A7%D9%86%DB%8C-%D8%A7%D8%AC%D8%A7%D8%B1%D9%87-%D8%A7%DB%8C-%DB%B3%DB%B2%DB%B0%DB%B0</guid>
-      <pubDate>Sun, 06 Dec 2026 06:50:41 +0000</pubDate>
+      <title>سه محور کلیدی برای تعمیق روابط اقتصادی ایران و ترکیه</title>
+      <link>https://www.irna.ir/news/86342655/%D8%B3%D9%87-%D9%85%D8%AD%D9%88%D8%B1-%DA%A9%D9%84%DB%8C%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B9%D9%85%DB%8C%D9%82-%D8%B1%D9%88%D8%A7%D8%A8%D8%B7-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87</link>
+      <guid isPermaLink="false">https://www.irna.ir/news/86342655/%D8%B3%D9%87-%D9%85%D8%AD%D9%88%D8%B1-%DA%A9%D9%84%DB%8C%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B9%D9%85%DB%8C%D9%82-%D8%B1%D9%88%D8%A7%D8%A8%D8%B7-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87</guid>
+      <pubDate>Sun, 06 Dec 2026 15:21:26 +0000</pubDate>
       <category>ایرنا - اقتصاد</category>
-      <description>تهران- ایرنا- رئیس کل دادگستری استان تهران نسبت به سوءاستفاده از هویت افراد آسیب‌پذیر، از جمله افراد دارای اعتیاد و کارتن‌خواب‌ها، در فرآیند دریافت و اجاره کارت‌های بازرگانی، هشدار داد و بر شناسایی و برخورد قانونی با عوامل اصلی این تخلفات تأکید کرد.</description>
+      <description>تهران- ایرنا- رئیس اتاق بازرگانی ایران «تسهیل تجارت و رفع موانع و بهبود مناسبات»، «توسعه همکاری صنعتی، سرمایه‌گذاری و مشارکت در زنجیره ارزش» و «تقویت همکاری نهادی و تعامل بین بخش‌های خصوصی دو کشور» را سه محور راهبردی برای تعمیق روابط اقتصادی ایران و ترکیه اعلام کرد.</description>
     </item>
     <item>
-      <title>مجوز جدید برای خودروهای وارداتی صادر شد</title>
-      <link>https://tabnak.ir/fa/news/4206513/%D9%85%D8%AC%D9%88%D8%B2-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%B4%D8%AF</link>
-      <guid isPermaLink="false">https://tabnak.ir/fa/news/4206513/%D9%85%D8%AC%D9%88%D8%B2-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%B4%D8%AF</guid>
-      <pubDate>Sun, 06 Dec 2026 06:48:57 +0000</pubDate>
-      <category>تابناک</category>
-      <description>گمرک ایران مجوز هیئت وزیران نسبت به امکان ترخیص خودروهای وارداتی ایرانیان مقیم خارج از کشور را که تا ۳۰ آذر قبض انبار شده باشند، ابلاغ کرد.</description>
+      <title>ابلاغ تصویب‌نامه ترخیص خودروهای موضوع بند «ر» قانون بودجه ۱۴۰۴</title>
+      <link>https://www.irna.ir/news/86342483/%D8%A7%D8%A8%D9%84%D8%A7%D8%BA-%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D9%86%D8%A7%D9%85%D9%87-%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%B6%D9%88%D8%B9-%D8%A8%D9%86%D8%AF-%D8%B1-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%DB%B1%DB%B4%DB%B0%DB%B4</link>
+      <guid isPermaLink="false">https://www.irna.ir/news/86342483/%D8%A7%D8%A8%D9%84%D8%A7%D8%BA-%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D9%86%D8%A7%D9%85%D9%87-%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%B6%D9%88%D8%B9-%D8%A8%D9%86%D8%AF-%D8%B1-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%DB%B1%DB%B4%DB%B0%DB%B4</guid>
+      <pubDate>Sun, 06 Dec 2026 12:39:38 +0000</pubDate>
+      <category>ایرنا - اقتصاد</category>
+      <description>تهران- ایرنا- تصویب‌نامه ترخیص خودروهای موضوع بند «ر» قانون بودجه ۱۴۰۴ از سوی دفتر مقررات صادرات و واردات سازمان توسعه تجارت ایران به گمرکات اجرایی ابلاغ شد.</description>
+    </item>
+    <item>
+      <title>مهلت ۴۵ روزه دستگاه قضا به صادرکنندگان خراسان رضوی برای بازگشت ارز حاصل از صادرات در پنجاه‌ودومین نشست از سلسله جلسات «یکشنبه‌های اقتصادی استاندار خراسان رضوی»، با پیگیری...</title>
+      <link>https://t.me/Onlinebusinessinformationkhr/36138</link>
+      <guid isPermaLink="false">https://t.me/Onlinebusinessinformationkhr/36138</guid>
+      <pubDate>Sun, 06 Dec 2026 12:39:26 +0000</pubDate>
+      <category>تلگرام - اطلاعات کسب‌وکار آنلاین</category>
+      <description>مهلت ۴۵ روزه دستگاه قضا به صادرکنندگان خراسان رضوی برای بازگشت ارز حاصل از صادرات در پنجاه‌ودومین نشست از سلسله جلسات «یکشنبه‌های اقتصادی استاندار خراسان رضوی»، با پیگیری مستقیم استاندار و برقراری تماس تلفنی با دادستان عمومی و انقلاب استان، دو تصمیم مهم در راستای حمایت از فعالان اقتصادی و تسهیل فعالیت‌های تجاری اتخاذ شد. بر اساس این پیگیری، نخست بر ممنوعیت انسداد حساب‌های بانکی فعالان اقتصادی تأکید شد. همچنین مقرر شد صادرکنندگان استان به‌منظور ایفای تعهدات ارزی خود، از مهلت ۴۵ روزه برخوردار شوند تا بدون انسداد حساب‌های بانکی و تشکیل پرونده قضایی در این بازه زمانی، فرصت لازم برای بازگرداندن ارز حاصل از صادرات به خزانه دولت را داشته باشند. این تصمیم‌ها با هدف حمایت از تولیدکنندگان و صادرکنندگان، جلوگیری از ایجاد اختلال در فعالیت‌های اقتصادی و فراهم‌کردن فرصت کافی برای ایفای تعهدات ارزی اتخاذ شد و با استقبال حاضران در این نشست همراه بود. https://t.me/Onlinebusinessinformationkhr</description>
+    </item>
+    <item>
+      <title>انسداد حساب صادرکنندگان به دلیل بدهکاری ارزی ممنوع است غلامحسین مظفری، استاندار خراسان رضوی در پنجاه و دومین نشست از سلسله جلسات «یکشنبه‌های اقتصادی استاندار خراسان رضوی»: در...</title>
+      <link>https://t.me/Onlinebusinessinformationkhr/36137</link>
+      <guid isPermaLink="false">https://t.me/Onlinebusinessinformationkhr/36137</guid>
+      <pubDate>Sun, 06 Dec 2026 12:38:20 +0000</pubDate>
+      <category>تلگرام - اطلاعات کسب‌وکار آنلاین</category>
+      <description>انسداد حساب صادرکنندگان به دلیل بدهکاری ارزی ممنوع است غلامحسین مظفری، استاندار خراسان رضوی در پنجاه و دومین نشست از سلسله جلسات «یکشنبه‌های اقتصادی استاندار خراسان رضوی»: در تابستان سال جاری، فهرستی متشکل از حدود پنج هزار صادرکننده و واردکننده خراسان رضوی به ما تحویل شد که این‌ها هرکدام به نوعی گرفتار یک جور مانع تراشی سازمانی بودند. از بحث رفع تعهد گرفته تا سخت گیری پلیس امنیت اقتصادی، هرکدام پرونده فعالی داشتند و از ادامه تجارتشان جلوگیری شده بود. خوشبختانه توانستیم با هماهنگی، مشکل حدود نیمی از این فهرست را برطرف کنیم، اما همچنان پذیرفتنی نیست بیش از دوهزار تاجر استان با مشکلات حقوقی و مالی دست به گریبان باشند. انسداد حساب صادرکنندگان به دلیل بدهکاری باید ممنوع شود. من خودم قبلاً این موضوع را از رئیس قوه قضاییه رسیدگی کرده بودم و وی تصریح داشت که هرگز نباید حساب صادرکنندگان مسدود شود. https://t.me/Onlinebusinessinformationkhr</description>
+    </item>
+    <item>
+      <title>نرخ حمل بار به روسیه در دو هفته ۳۰ درصد افزایش یافت</title>
+      <link>https://www.mehrnews.com/news/7034412/%D9%86%D8%B1%D8%AE-%D8%AD%D9%85%D9%84-%D8%A8%D8%A7%D8%B1-%D8%A8%D9%87-%D8%B1%D9%88%D8%B3%DB%8C%D9%87-%D8%AF%D8%B1-%D8%AF%D9%88-%D9%87%D9%81%D8%AA%D9%87-%DB%B3%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA</link>
+      <guid isPermaLink="false">https://www.mehrnews.com/news/7034412/%D9%86%D8%B1%D8%AE-%D8%AD%D9%85%D9%84-%D8%A8%D8%A7%D8%B1-%D8%A8%D9%87-%D8%B1%D9%88%D8%B3%DB%8C%D9%87-%D8%AF%D8%B1-%D8%AF%D9%88-%D9%87%D9%81%D8%AA%D9%87-%DB%B3%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA</guid>
+      <pubDate>Sun, 06 Dec 2026 12:15:29 +0000</pubDate>
+      <category>مهر - اقتصاد</category>
+      <description>یک مقام صنفی گفت: نرخ حمل بار به روسیه طی دو هفته گذشته ۳۰ درصد افزایش یافته، و در مقابل خواب طولانی ناوگان در مرزها، با افزایش هزینه‌های حمل‌ونقل، قدرت رقابت صادراتی ایران را کاهش داده است.</description>
+    </item>
+    <item>
+      <title>هشدار درباره شکل‌گیری ساختارهای موازی در مدیریت اصناف</title>
+      <link>https://www.mehrnews.com/news/7034294/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%B4%DA%A9%D9%84-%DA%AF%DB%8C%D8%B1%DB%8C-%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%A7%D8%B2%DB%8C-%D8%AF%D8%B1-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A7%D8%B5%D9%86%D8%A7%D9%81</link>
+      <guid isPermaLink="false">https://www.mehrnews.com/news/7034294/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%B4%DA%A9%D9%84-%DA%AF%DB%8C%D8%B1%DB%8C-%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%A7%D8%B2%DB%8C-%D8%AF%D8%B1-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A7%D8%B5%D9%86%D8%A7%D9%81</guid>
+      <pubDate>Sun, 06 Dec 2026 11:03:05 +0000</pubDate>
+      <category>مهر - اقتصاد</category>
+      <description>رئیس سازمان توسعه تجارت با انتقاد از ایجاد ساختارهای موازی در حوزه مدیریت اصناف، گفت: مداخلات دستگاه‌های مختلف، اقتدار و اختیارات اتحادیه‌های صنفی را تضعیف می‌کند.</description>
+    </item>
+    <item>
+      <title>تشکیل کمیته مشترک اتاق‌ بازرگانی و دستگاه قضایی برای بررسی مشکلات فعالان اقتصادی</title>
+      <link>https://www.irna.ir/news/86342282/%D8%AA%D8%B4%DA%A9%DB%8C%D9%84-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D8%A7%D8%AA%D8%A7%D9%82-%D8%A8%D8%A7%D8%B2%D8%B1%DA%AF%D8%A7%D9%86%DB%8C-%D9%88-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%82%D8%B6%D8%A7%DB%8C%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D9%85%D8%B4%DA%A9%D9%84%D8%A7%D8%AA</link>
+      <guid isPermaLink="false">https://www.irna.ir/news/86342282/%D8%AA%D8%B4%DA%A9%DB%8C%D9%84-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D8%A7%D8%AA%D8%A7%D9%82-%D8%A8%D8%A7%D8%B2%D8%B1%DA%AF%D8%A7%D9%86%DB%8C-%D9%88-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%82%D8%B6%D8%A7%DB%8C%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D9%85%D8%B4%DA%A9%D9%84%D8%A7%D8%AA</guid>
+      <pubDate>Sun, 06 Dec 2026 10:49:38 +0000</pubDate>
+      <category>ایرنا - اقتصاد</category>
+      <description>تهران- ایرنا- رئیس اتاق بازرگانی، صنایع، معادن و کشاورزی تهران و دبیر شورای گفت‌وگوی استان به ضرورت تفکیک مشکلات فعالان اقتصادی از تخلفات احتمالی اشاره کرد و گفت: از آنجا که برخی موضوعات به بخش خصوصی مربوط است، پیشنهاد می‌شود با حضور دستگاه قضایی و سازمان تعزیرات حکومتی، کمیته‌ای مشترک تشکیل شود.</description>
+    </item>
+    <item>
+      <title>معرفی توانمندی صادراتی شرکت‌های ایرانی در عشق آباد ترکمنستان</title>
+      <link>https://www.mehrnews.com/news/7034227/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%D9%85%D9%86%D8%AF%DB%8C-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA%DB%8C-%D8%B4%D8%B1%DA%A9%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%B9%D8%B4%D9%82-%D8%A2%D8%A8%D8%A7%D8%AF-%D8%AA%D8%B1%DA%A9%D9%85%D9%86%D8%B3%D8%AA%D8%A7%D9%86</link>
+      <guid isPermaLink="false">https://www.mehrnews.com/news/7034227/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%D9%85%D9%86%D8%AF%DB%8C-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA%DB%8C-%D8%B4%D8%B1%DA%A9%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%B9%D8%B4%D9%82-%D8%A2%D8%A8%D8%A7%D8%AF-%D8%AA%D8%B1%DA%A9%D9%85%D9%86%D8%B3%D8%AA%D8%A7%D9%86</guid>
+      <pubDate>Sun, 06 Dec 2026 10:28:04 +0000</pubDate>
+      <category>مهر - اقتصاد</category>
+      <description>مدیرکل دفتر ترویج تجارت سازمان توسعه تجارت، از برگزاری شانزدهمین نمایشگاه تخصصی ایران‌پروژه با هدف معرفی توانمندی صادراتی شرکت‌های ایرانی در عشق‌آباد ترکمنستان، خبر داد.</description>
+    </item>
+    <item>
+      <title>ضرورت دریافت مجوز ترانزیت مواد ناریه پیش از ورود به کشور</title>
+      <link>https://www.irna.ir/news/86342333/%D8%B6%D8%B1%D9%88%D8%B1%D8%AA-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA-%D9%85%D8%AC%D9%88%D8%B2-%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%DB%8C%D8%AA-%D9%85%D9%88%D8%A7%D8%AF-%D9%86%D8%A7%D8%B1%DB%8C%D9%87-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D9%87-%DA%A9%D8%B4%D9%88%D8%B1</link>
+      <guid isPermaLink="false">https://www.irna.ir/news/86342333/%D8%B6%D8%B1%D9%88%D8%B1%D8%AA-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA-%D9%85%D8%AC%D9%88%D8%B2-%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%DB%8C%D8%AA-%D9%85%D9%88%D8%A7%D8%AF-%D9%86%D8%A7%D8%B1%DB%8C%D9%87-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D9%87-%DA%A9%D8%B4%D9%88%D8%B1</guid>
+      <pubDate>Sun, 06 Dec 2026 10:25:02 +0000</pubDate>
+      <category>ایرنا - اقتصاد</category>
+      <description>تهران- ایرنا- گمرک جمهوری اسلامی ایران در نامه‌ای اعلام کرد: شرکت‌های حمل‌ونقل بین‌المللی برای ترانزیت محموله‌های مشمول دستورالعمل اجرایی مواد ناریه از مسیر ایران، باید پیش از ورود محموله به کشور مجوز وزارت دفاع و پشتیبانی نیروهای مسلح را دریافت کنند.</description>
+    </item>
+    <item>
+      <title>کشورهای حاشیه خزر مقاصد جدید صادرات سیمان</title>
+      <link>https://www.irna.ir/news/86342113/%DA%A9%D8%B4%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D8%AD%D8%A7%D8%B4%DB%8C%D9%87-%D8%AE%D8%B2%D8%B1-%D9%85%D9%82%D8%A7%D8%B5%D8%AF-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%B3%DB%8C%D9%85%D8%A7%D9%86</link>
+      <guid isPermaLink="false">https://www.irna.ir/news/86342113/%DA%A9%D8%B4%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D8%AD%D8%A7%D8%B4%DB%8C%D9%87-%D8%AE%D8%B2%D8%B1-%D9%85%D9%82%D8%A7%D8%B5%D8%AF-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%B3%DB%8C%D9%85%D8%A7%D9%86</guid>
+      <pubDate>Sun, 06 Dec 2026 10:05:54 +0000</pubDate>
+      <category>ایرنا - اقتصاد</category>
+      <description>تهران- ایرنا- عضو هیأت مدیره انجمن صنفی صنعت سیمان از کشورهای روسیه، قزاقستان، ترکمنستان، افغانستان و پاکستان به عنوان مقاصد عمده صادراتی سیمان نام برد و گفت: صادرات سیمان به کشورهای حاشیه جنوبی خلیج فارس کاهش یافته است.</description>
+    </item>
+    <item>
+      <title>معرفی توانمندی صادراتی شرکت‌های ایرانی در عشق آباد ترکمنستان</title>
+      <link>https://www.irna.ir/news/86342246/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%D9%85%D9%86%D8%AF%DB%8C-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA%DB%8C-%D8%B4%D8%B1%DA%A9%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%B9%D8%B4%D9%82-%D8%A2%D8%A8%D8%A7%D8%AF-%D8%AA%D8%B1%DA%A9%D9%85%D9%86%D8%B3%D8%AA%D8%A7%D9%86</link>
+      <guid isPermaLink="false">https://www.irna.ir/news/86342246/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%D9%85%D9%86%D8%AF%DB%8C-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA%DB%8C-%D8%B4%D8%B1%DA%A9%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%B9%D8%B4%D9%82-%D8%A2%D8%A8%D8%A7%D8%AF-%D8%AA%D8%B1%DA%A9%D9%85%D9%86%D8%B3%D8%AA%D8%A7%D9%86</guid>
+      <pubDate>Sun, 06 Dec 2026 09:46:55 +0000</pubDate>
+      <category>ایرنا - اقتصاد</category>
+      <description>تهران- ایرنا- مدیرکل دفتر ترویج تجارت سازمان توسعه تجارت ایران، ضمن اشاره به اهمیت رویدادهای بین‌المللی در تقویت دیپلماسی تجاری، از برگزاری شانزدهمین نمایشگاه تخصصی ایران‌پروژه با هدف معرفی توانمندی صادراتی شرکت‌های ایرانی در عشق‌آباد ترکمنستان، خبر داد.</description>
     </item>
     <item>
       <title>ابلاغیه؛ کیل مصرف و ضایعات کنسانتره مس و خاک مس با عیارهای مختلف وارداتی بصورت ورود موقت برای پردازش و بکار رفته در تولید هر تن شمش مس https://t.me/Onlinebusinessinformationkhr</title>
@@ -94,14 +126,6 @@
       <pubDate>Sun, 06 Dec 2026 06:41:29 +0000</pubDate>
       <category>تلگرام - اطلاعات کسب‌وکار آنلاین</category>
       <description>ابلاغیه؛ کیل مصرف و ضایعات کنسانتره مس و خاک مس با عیارهای مختلف وارداتی بصورت ورود موقت برای پردازش و بکار رفته در تولید هر تن شمش مس https://t.me/Onlinebusinessinformationkhr</description>
-    </item>
-    <item>
-      <title>ابلاغ مجوز ترخیص خودروهای وارداتی ایرانیان خارج از کشور به گمرکات</title>
-      <link>https://www.tasnimnews.ir/fa/news/1405/09/15/3766198/%D8%A7%D8%A8%D9%84%D8%A7%D8%BA-%D9%85%D8%AC%D9%88%D8%B2-%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D9%86-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D8%B2-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D9%87-%DA%AF%D9%85%D8%B1%DA%A9%D8%A7%D8%AA</link>
-      <guid isPermaLink="false">https://tasnimnews.ir/3766198</guid>
-      <pubDate>Sun, 06 Dec 2026 06:40:04 +0000</pubDate>
-      <category>تسنیم - مهم‌ترین اخبار</category>
-      <description>مدیرکل دفتر واردات گمرک، مجوز ترخیص خودروهای وارداتی ایرانیان مقیم خارج از کشور را ابلاغ کرد.</description>
     </item>
     <item>
       <title>ابلاغ مجوز ترخیص خودروهای وارداتی ایرانیان خارج از کشور گمرک ایران مجوز هیئت وزیران نسبت به امکان ترخیص خودروهای وارداتی ایرانیان مقیم خارج از کشور را که تا ۳۰ آذر قبض انبار...</title>
@@ -126,54 +150,6 @@
       <pubDate>Sun, 06 Dec 2026 06:31:28 +0000</pubDate>
       <category>تلگرام - اطلاعات کسب‌وکار آنلاین</category>
       <description>آیا صادرات برای واردکننده (بدون داشتن تخصیص ارز) می تواند حقوق مکتسبه ایجاد کند؟ صادرات بدون طی مراحل ثبت سفارش و تخصیص ارز، به‌تنهایی برای صادرکنندگان حق مکتسبه واردات ایجاد نمی‌کند. به گزارش خبرنگار اقتصادی خبرگزاری تسنیم، ده‌ها شرکت بازرگانی با هدف واردات کالا از محل صادرات خود، اقدام به صادرات کرده‌اند؛ با این حال، این شرکت‌ها پیش از انجام صادرات، ثبت سفارش ویا تخصیص ارز وارداتی را دریافت نکرده بودند و اکنون با تغییر ضوابط و محدودیت‌های اعمال‌شده در اولویت‌های ارزی، امکان استفاده از مسیری را که برای رفع تعهدات صادراتی خود در نظر گرفته بودند، ندارند. این وضعیت در حالی مطرح است که بخشی از این فعالان اقتصادی انتظار دارند صادرات انجام‌شده، برای آنها حقی جهت واردات ایجاد کند؛ موضوعی که از منظر تقدم مراحل تجارت خارجی و ضرورت حفظ انضباط سیاست‌های ارزی قابل بررسی است. ۱/ صادرات پیش‌دستانه؛ آیا انتظار واردات، حق مکتسبه ایجاد می‌کند؟ یکی از پرسش‌های اساسی درباره این پرونده، نسبت میان انجام عملیات صادراتی و ایجاد حق برای واردات در آینده است. آیا صرف اینکه یک فعال اقتصادی کالایی را صادر کرده، باید برای او حقی نسبت به واردات کالای دیگری ایجاد کند؛ حتی اگر پیش از صادرات، ثبت سفارش و مراحل دریافت تخصیص ارز را طی نکرده باشد؟ از منظر سیاست‌گذاری تجاری و ارزی، نمی‌توان صرف انجام صادرات را به معن</description>
-    </item>
-    <item>
-      <title>اختصاصی|کارنامه 8 ماهه درآمدهای دولت؛ گمرک جلوتر از مالیات و اوراق</title>
-      <link>https://www.tasnimnews.ir/fa/news/1405/09/15/3765778/%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C-%DA%A9%D8%A7%D8%B1%D9%86%D8%A7%D9%85%D9%87-8-%D9%85%D8%A7%D9%87%D9%87-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF%D9%87%D8%A7%DB%8C-%D8%AF%D9%88%D9%84%D8%AA-%DA%AF%D9%85%D8%B1%DA%A9-%D8%AC%D9%84%D9%88%D8%AA%D8%B1-%D8%A7%D8%B2-%D9%85%D8%A7%D9%84%DB%8C%D8%A7%D8%AA-%D9%88-%D8%A7%D9%88%D8%B1%D8%A7%D9%82</link>
-      <guid isPermaLink="false">https://tasnimnews.ir/3765778</guid>
-      <pubDate>Sun, 06 Dec 2026 06:18:21 +0000</pubDate>
-      <category>تسنیم - مهم‌ترین اخبار</category>
-      <description>عملکرد منابع درآمدی دولت در هشت‌ماهه امسال حاکی از تحقق قابل سهم گمرک و مالیات و همچنین فروش اوراق مالی است.</description>
-    </item>
-    <item>
-      <title>ثبت سفارش موز، تخمه آفتابگردان، بادام زمینی، دانه کنجد و قهوه آغاز شد</title>
-      <link>https://www.mehrnews.com/news/7033310/%D8%AB%D8%A8%D8%AA-%D8%B3%D9%81%D8%A7%D8%B1%D8%B4-%D9%85%D9%88%D8%B2-%D8%AA%D8%AE%D9%85%D9%87-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%A8%D8%A7%D8%AF%D8%A7%D9%85-%D8%B2%D9%85%DB%8C%D9%86%DB%8C-%D8%AF%D8%A7%D9%86%D9%87-%DA%A9%D9%86%D8%AC%D8%AF-%D9%88-%D9%82%D9%87%D9%88%D9%87</link>
-      <guid isPermaLink="false">https://www.mehrnews.com/news/7033310/%D8%AB%D8%A8%D8%AA-%D8%B3%D9%81%D8%A7%D8%B1%D8%B4-%D9%85%D9%88%D8%B2-%D8%AA%D8%AE%D9%85%D9%87-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%A8%D8%A7%D8%AF%D8%A7%D9%85-%D8%B2%D9%85%DB%8C%D9%86%DB%8C-%D8%AF%D8%A7%D9%86%D9%87-%DA%A9%D9%86%D8%AC%D8%AF-%D9%88-%D9%82%D9%87%D9%88%D9%87</guid>
-      <pubDate>Sun, 06 Dec 2026 05:49:43 +0000</pubDate>
-      <category>مهر - اقتصاد</category>
-      <description>امروز ۱۵ آذر ۱۴۰۵ ثبت سفارش موز، تخمه آفتابگردان، بادام زمینی، دانه کنجد، دانه قهوه، ذرت انسانی و دانه کاکائو آغاز شد.</description>
-    </item>
-    <item>
-      <title>رایزنی با بانک مرکزی برای انعطاف در بازگشت ارز</title>
-      <link>https://www.mehrnews.com/news/7032670/%D8%B1%D8%A7%DB%8C%D8%B2%D9%86%DB%8C-%D8%A8%D8%A7-%D8%A8%D8%A7%D9%86%DA%A9-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D9%86%D8%B9%D8%B7%D8%A7%D9%81-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%A7%D8%B1%D8%B2</link>
-      <guid isPermaLink="false">https://www.mehrnews.com/news/7032670/%D8%B1%D8%A7%DB%8C%D8%B2%D9%86%DB%8C-%D8%A8%D8%A7-%D8%A8%D8%A7%D9%86%DA%A9-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D9%86%D8%B9%D8%B7%D8%A7%D9%81-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%A7%D8%B1%D8%B2</guid>
-      <pubDate>Sun, 06 Dec 2026 05:47:34 +0000</pubDate>
-      <category>مهر - اقتصاد</category>
-      <description>دستیار رئیس کل سازمان توسعه تجارت از بررسی طرح‌های جدید برای انعطاف در زمان و شیوه بازگشت ارز صادراتی خبر داد و گفت: محدودیت‌های بانکی نباید به جریمه و محرومیت صادرکنندگان منجر شود.</description>
-    </item>
-    <item>
-      <title>مجوز ترخیص خودروهای وارداتی ایرانیان خارج از کشور، ابلاغ شد</title>
-      <link>https://www.irna.ir/news/86341797/%D9%85%D8%AC%D9%88%D8%B2-%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D9%86-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D8%B2-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A7%D8%A8%D9%84%D8%A7%D8%BA-%D8%B4%D8%AF</link>
-      <guid isPermaLink="false">https://www.irna.ir/news/86341797/%D9%85%D8%AC%D9%88%D8%B2-%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D9%86-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D8%B2-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A7%D8%A8%D9%84%D8%A7%D8%BA-%D8%B4%D8%AF</guid>
-      <pubDate>Sun, 06 Dec 2026 05:44:36 +0000</pubDate>
-      <category>ایرنا - اقتصاد</category>
-      <description>تهران- ایرنا- گمرک ایران مجوز هیئت وزیران نسبت به امکان ترخیص خودروهای وارداتی ایرانیان مقیم خارج از کشور را که تا ۳۰ آذر قبض انبار شده باشند، ابلاغ کرد.</description>
-    </item>
-    <item>
-      <title>ترخیص کالا - سامانه مدیریت کالا و خدمات پس از ترخیص</title>
-      <link>https://news.google.com/rss/articles/CBMiOEFVX3lxTE1BandfYjd0MDV5TWU5UV95NGxtcndmWnJQREFVSkxPV2pxTjRlV1FfNHhwM0NWYnVl?oc=5</link>
-      <guid isPermaLink="false">CBMiOEFVX3lxTE1BandfYjd0MDV5TWU5UV95NGxtcndmWnJQREFVSkxPV2pxTjRlV1FfNHhwM0NWYnVl</guid>
-      <pubDate>Sun, 06 Dec 2026 00:42:39 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>ترخیص کالا سامانه مدیریت کالا و خدمات پس از ترخیص</description>
-    </item>
-    <item>
-      <title>بهره‌برداری از ۵ طرح بزرگ با سرمایه‌گذاری ۳۵۰ میلیون دلاری/صادرات نفت ادامه می یابد</title>
-      <link>https://www.irna.ir/news/86341657/%D8%A8%D9%87%D8%B1%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B2-%DB%B5-%D8%B7%D8%B1%D8%AD-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%A8%D8%A7-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DB%B3%DB%B5%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1</link>
-      <guid isPermaLink="false">https://www.irna.ir/news/86341657/%D8%A8%D9%87%D8%B1%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B2-%DB%B5-%D8%B7%D8%B1%D8%AD-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%A8%D8%A7-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DB%B3%DB%B5%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1</guid>
-      <pubDate>Sat, 05 Dec 2026 18:45:44 +0000</pubDate>
-      <category>ایرنا - اقتصاد</category>
-      <description>تهران- ایرنا- سرپرست وزارت نفت فصل زمستان با اشاره به بهره‌برداری از پنج طرح بزرگ نفت و گاز با سرمایه‌گذاری ۳۵۰ میلیون دلاری برای حفظ و افزایش تولید، جلوگیری از اتلاف انرژی و جمع‌آوری گازهای مشعل، به مردم اطمینان داد که صادرات نفت با روش‌های متنوع ادامه می‌یابد.</description>
     </item>
     <item>
       <title>🎥 چرا پزشک‌ها بهترین فروشنده‌های دنیا هستند؟! 🌐 @import_export</title>
@@ -232,30 +208,6 @@
       <description>هلدینگ مارلیک با ۱۵ سال حضور فعال در روسیه جهت تجارت امن و حرفه‌ای با کشور روسیه، کسب اطلاعات و راهنمایی با ما تماس بگیرید. تماس: واتساپ I تلگرام صفحه اختصاصی مجموعه در وبسایت مجله واردات و صادرات 👇 Marlik.import-export.ir</description>
     </item>
     <item>
-      <title>پیشنهادمعتمدیان برای تشکیل شورای حل اختلاف تخصصی دراتاق بازرگانی تهران</title>
-      <link>https://www.mehrnews.com/news/7033457/%D9%BE%DB%8C%D8%B4%D9%86%D9%87%D8%A7%D8%AF%D9%85%D8%B9%D8%AA%D9%85%D8%AF%DB%8C%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B4%DA%A9%DB%8C%D9%84-%D8%B4%D9%88%D8%B1%D8%A7%DB%8C-%D8%AD%D9%84-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81-%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C-%D8%AF%D8%B1%D8%A7%D8%AA%D8%A7%D9%82-%D8%A8%D8%A7%D8%B2%D8%B1%DA%AF%D8%A7%D9%86%DB%8C</link>
-      <guid isPermaLink="false">https://www.mehrnews.com/news/7033457/%D9%BE%DB%8C%D8%B4%D9%86%D9%87%D8%A7%D8%AF%D9%85%D8%B9%D8%AA%D9%85%D8%AF%DB%8C%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B4%DA%A9%DB%8C%D9%84-%D8%B4%D9%88%D8%B1%D8%A7%DB%8C-%D8%AD%D9%84-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81-%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C-%D8%AF%D8%B1%D8%A7%D8%AA%D8%A7%D9%82-%D8%A8%D8%A7%D8%B2%D8%B1%DA%AF%D8%A7%D9%86%DB%8C</guid>
-      <pubDate>Sat, 05 Dec 2026 16:59:59 +0000</pubDate>
-      <category>مهر - اقتصاد</category>
-      <description>تهران- استاندار تهران پیشنهاد تشکیل شورای حل اختلاف تخصصی و کارگروه مشترک دولت، دستگاه قضایی و بخش خصوصی را با هدف رفع موانع فعالیت‌های اقتصادی پیش از ورود به فرآیند قضایی مطرح کرد.</description>
-    </item>
-    <item>
-      <title>مجوز مشروط ورود مواد ناریه به کشور</title>
-      <link>https://www.mehrnews.com/news/7033432/%D9%85%D8%AC%D9%88%D8%B2-%D9%85%D8%B4%D8%B1%D9%88%D8%B7-%D9%88%D8%B1%D9%88%D8%AF-%D9%85%D9%88%D8%A7%D8%AF-%D9%86%D8%A7%D8%B1%DB%8C%D9%87-%D8%A8%D9%87-%DA%A9%D8%B4%D9%88%D8%B1</link>
-      <guid isPermaLink="false">https://www.mehrnews.com/news/7033432/%D9%85%D8%AC%D9%88%D8%B2-%D9%85%D8%B4%D8%B1%D9%88%D8%B7-%D9%88%D8%B1%D9%88%D8%AF-%D9%85%D9%88%D8%A7%D8%AF-%D9%86%D8%A7%D8%B1%DB%8C%D9%87-%D8%A8%D9%87-%DA%A9%D8%B4%D9%88%D8%B1</guid>
-      <pubDate>Sat, 05 Dec 2026 16:29:30 +0000</pubDate>
-      <category>مهر - اقتصاد</category>
-      <description>گمرک با صدور بخشنامه‌ای اعلام کرد: اخذ مجوز پیش از ورود، شرط لازم برای ترانزیت مواد ناریه به کشور شد.</description>
-    </item>
-    <item>
-      <title>تاکید قالیباف بر حفاظت از سفره مردم و تنظیم‌گری بازار خودرو</title>
-      <link>https://www.irna.ir/news/86341561/%D8%AA%D8%A7%DA%A9%DB%8C%D8%AF-%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81-%D8%A8%D8%B1-%D8%AD%D9%81%D8%A7%D8%B8%D8%AA-%D8%A7%D8%B2-%D8%B3%D9%81%D8%B1%D9%87-%D9%85%D8%B1%D8%AF%D9%85-%D9%88-%D8%AA%D9%86%D8%B8%DB%8C%D9%85-%DA%AF%D8%B1%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88</link>
-      <guid isPermaLink="false">https://www.irna.ir/news/86341561/%D8%AA%D8%A7%DA%A9%DB%8C%D8%AF-%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81-%D8%A8%D8%B1-%D8%AD%D9%81%D8%A7%D8%B8%D8%AA-%D8%A7%D8%B2-%D8%B3%D9%81%D8%B1%D9%87-%D9%85%D8%B1%D8%AF%D9%85-%D9%88-%D8%AA%D9%86%D8%B8%DB%8C%D9%85-%DA%AF%D8%B1%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88</guid>
-      <pubDate>Sat, 05 Dec 2026 16:11:08 +0000</pubDate>
-      <category>ایرنا - اقتصاد</category>
-      <description>تهران - ایرنا - رئیس مجلس شورای اسلامی با تأکید بر مهار نوسانات قیمتی، جلوگیری از فشار واردات خودرو بر بازار ارز و مقابله با رانت و انحصار، سه ملاحظه اصلی برای تدوین آیین‌نامه تعرفه واردات خودرو را تشریح کرد و خواستار نظارت قاطع بر بازار شد.</description>
-    </item>
-    <item>
       <title>🔘 ترخیص 60 هزار خودرو از گمرکات در8 ماه؛ واردات نیم میلیارد دلار موبایل 🔻 بررسی آخرین آمارهای واردات خودرو و تلفن همراه نشان می‌دهد روند ترخیص این دو کالای مصرفی در سال جاری...</title>
       <link>https://t.me/Rahkar_tejarat/17995</link>
       <guid isPermaLink="false">https://t.me/Rahkar_tejarat/17995</guid>
@@ -278,14 +230,6 @@
       <pubDate>Sat, 05 Dec 2026 13:12:40 +0000</pubDate>
       <category>تلگرام - اطلاعات کسب‌وکار آنلاین</category>
       <description>✍ بخشنامه گمرک ایران شرایط پرداخت ضمانت نامه های بانکی گمرکی در دوران جنگ های تحمیلی ،آتش بس و شرایط اضطرار https://t.me/Onlinebusinessinformationkhr</description>
-    </item>
-    <item>
-      <title>تعرفه هر مترمکعب گاز، از ۳۰۰ تومان تا ۳۰ هزار تومان</title>
-      <link>https://www.mehrnews.com/news/7033110/%D8%AA%D8%B9%D8%B1%D9%81%D9%87-%D9%87%D8%B1-%D9%85%D8%AA%D8%B1%D9%85%DA%A9%D8%B9%D8%A8-%DA%AF%D8%A7%D8%B2-%D8%A7%D8%B2-%DB%B3%DB%B0%DB%B0-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%DB%B3%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86</link>
-      <guid isPermaLink="false">https://www.mehrnews.com/news/7033110/%D8%AA%D8%B9%D8%B1%D9%81%D9%87-%D9%87%D8%B1-%D9%85%D8%AA%D8%B1%D9%85%DA%A9%D8%B9%D8%A8-%DA%AF%D8%A7%D8%B2-%D8%A7%D8%B2-%DB%B3%DB%B0%DB%B0-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%DB%B3%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AA%D9%88%D9%85%D8%A7%D9%86</guid>
-      <pubDate>Sat, 05 Dec 2026 12:55:00 +0000</pubDate>
-      <category>مهر - اقتصاد</category>
-      <description>شجاع، مدیر بهره‌برداری شرکت گاز استان تهران گفت: تعرفه گاز در چهار پلکان از ۳۰۵ تومان تا ۳۰ هزار تومان است و مشترکان می‌توانند میزان مصرف و پلکان خود را از طریق لینک پیامک قبض مشاهده کنند.</description>
     </item>
     <item>
       <title>✳️ اصلاحیه مهلت اعتبار ثبت سفارش ❇️ به اطلاع واردکنندگان محترم کالاهای موز، دانه آفتابگردان، بادام زمینی، دانه کنجد، دانه سبز قهوه، ذرت انسانی و دانه کاکائو می‌رساند مهلت...</title>
@@ -334,14 +278,6 @@
       <pubDate>Sat, 05 Dec 2026 06:05:22 +0000</pubDate>
       <category>تلگرام - اطلاعات کسب‌وکار آنلاین</category>
       <description>ابلاغیه؛ کیل مصرف و ضایعات کنسانتره مس و خاک مس با عیارهای مختلف وارداتی بصورت ورود موقت برای تولید هر تن شمش مس https://t.me/Onlinebusinessinformationkhr</description>
-    </item>
-    <item>
-      <title>- سامانه مدیریت کالا و خدمات پس از ترخیص</title>
-      <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxPb0gyYmh5TVE0UUtkRUhWdnZJMWFDaXpoS3dTVTcxdmJ1YUx1Mmx3ZFhMUHR0dGdJN2ZLRzNzSnBiZkUySWR3QXlvTzZra05OcGlHdmU3Um9ZRHB2X254ZDllb1F2RkxpVlgyMk9lZDBSRDRnTmJTUGRzLTNsVGo0S3pidFRoRGJnd1Y2THQ2bzQxMDBIQkxSR0hPWTZVNUd1YVJmOVZqNmp6RXpf?oc=5</link>
-      <guid isPermaLink="false">CBMirAFBVV95cUxPb0gyYmh5TVE0UUtkRUhWdnZJMWFDaXpoS3dTVTcxdmJ1YUx1Mmx3ZFhMUHR0dGdJN2ZLRzNzSnBiZkUySWR3QXlvTzZra05OcGlHdmU3Um9ZRHB2X254ZDllb1F2RkxpVlgyMk9lZDBSRDRnTmJTUGRzLTNsVGo0S3pidFRoRGJnd1Y2THQ2bzQxMDBIQkxSR0hPWTZVNUd1YVJmOVZqNmp6RXpf</guid>
-      <pubDate>Fri, 04 Dec 2026 23:49:19 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>سامانه مدیریت کالا و خدمات پس از ترخیص</description>
     </item>
     <item>
       <title>فهرست بخشنامه‌ها و ابلاغیه‌های گمرکی و تجارت خارجی بازه بررسی: ۱ فروردین تا ۱۲ آذر ۱۴۰۵ تعداد: ۲۴۱ عنوان مرتبط با گمرک، صادرات، واردات و ثبت سفارش برای هر عنوان، تاریخ انتشار و...</title>
@@ -440,36 +376,12 @@
       <description>تمدید ترخیص درصدی کلیه کالاهای مشمول تا آخر سال</description>
     </item>
     <item>
-      <title>بدون آمار دقیق تولید و مصرف، نمی‌توان برای واردات برنج تصمیم گرفت علیرضا عباسی، نایب رئیس کمیسیون کشاورزی مجلس: برای تنظیم واردات برنج باید آمار دقیقی از سرانه مصرف، تولید...</title>
-      <link>https://t.me/Onlinebusinessinformationkhr/36119</link>
-      <guid isPermaLink="false">https://t.me/Onlinebusinessinformationkhr/36119</guid>
-      <pubDate>Thu, 03 Dec 2026 16:44:42 +0000</pubDate>
-      <category>تلگرام - اطلاعات کسب‌وکار آنلاین</category>
-      <description>بدون آمار دقیق تولید و مصرف، نمی‌توان برای واردات برنج تصمیم گرفت علیرضا عباسی، نایب رئیس کمیسیون کشاورزی مجلس: برای تنظیم واردات برنج باید آمار دقیقی از سرانه مصرف، تولید داخلی و نیاز واقعی کشور داشته باشیم. اگر سرانه مصرف را ۳۰ کیلوگرم در نظر بگیریم، نیاز کشور حدود ۲.۷ میلیون تن و با سرانه ۳۵ کیلوگرم، نزدیک به ۳.۲ میلیون تن خواهد بود. از سوی دیگر، برآورد تولید در پنج استان مهم برنج‌خیز کشور بین ۱.۷ تا ۲.۴ میلیون تن متفاوت است؛ بنابراین بدون آمار دقیق نمی‌توان درباره میزان واردات تصمیم گرفت. اگر تولید را ۲.۴ میلیون تن در نظر بگیریم، واردات ۳۰۰ تا ۴۰۰ هزار تن می‌تواند نیاز بازار را تأمین کند؛ اما واردات بیش از یک میلیون تن، برنج تولیدکنندگان داخلی را روی دستشان می‌گذارد. در مقابل، واردات محدود نیز می‌تواند مصرف‌کننده را با کمبود و افزایش شدید قیمت مواجه کند. سامانه‌های اطلاعاتی وزارت اقتصاد می‌توانند بخشی از خلأ آماری بخش کشاورزی را برطرف کنند و مبنای تصمیم‌گیری دقیق‌تر برای تنظیم بازار قرار بگیرند. https://t.me/Onlinebusinessinformationkhr</description>
-    </item>
-    <item>
-      <title>تأمین ارز واردات بدون وقفه ادامه دارد عبدالناصر همتی رئیس کل بانک مرکزی اعلام کرد به‌رغم ادعاهای وزیر خزانه‌داری آمریکا در خصوص محدود کردن جریان مبادلات ارزی کشور، روند مبادله...</title>
-      <link>https://t.me/Onlinebusinessinformationkhr/36118</link>
-      <guid isPermaLink="false">https://t.me/Onlinebusinessinformationkhr/36118</guid>
-      <pubDate>Thu, 03 Dec 2026 16:39:41 +0000</pubDate>
-      <category>تلگرام - اطلاعات کسب‌وکار آنلاین</category>
-      <description>تأمین ارز واردات بدون وقفه ادامه دارد عبدالناصر همتی رئیس کل بانک مرکزی اعلام کرد به‌رغم ادعاهای وزیر خزانه‌داری آمریکا در خصوص محدود کردن جریان مبادلات ارزی کشور، روند مبادله ارز در مرکز مبادلات ارزی به روال گذشته ادامه دارد. با وجود تعطیلی چهارشنبه تهران، طی روزهای کاری هفته منتهی به امروز، میزان ۵۳۶ میلیون دلار برای واردات مواد اولیه واحدهای تولیدی، کالاهای اساسی و دارو ارز تأمین شده است. رئیس کل بانک مرکزی وعده وزیر خزانه‌داری امریکا مبنی بر برخورد با بانک‌های ایرانی را به عنوان یک اقدام غیرقانونی و از پیش مشخص دانست و گفت: احتمالاً دو هفته دیگر اعمال محدودیت بر بانک‌های ایران در اروپا که یک دهه است به خاطر تحریم هیچ‌گونه فعالیت انتقال مالی ندارند را به عنوان دستاورد جدید اعلام می‌کند. https://t.me/Onlinebusinessinformationkhr</description>
-    </item>
-    <item>
       <title>🎥 غرق شدن یک کشتی تجاری ایرانی در لنگرگاه بندرانزلی به دلیل طوفان 🌐 @import_export</title>
       <link>https://t.me/import_export/77146</link>
       <guid isPermaLink="false">https://t.me/import_export/77146</guid>
       <pubDate>Thu, 03 Dec 2026 14:07:20 +0000</pubDate>
       <category>تلگرام - مجله واردات و صادرات</category>
       <description>🎥 غرق شدن یک کشتی تجاری ایرانی در لنگرگاه بندرانزلی به دلیل طوفان 🌐 @import_export</description>
-    </item>
-    <item>
-      <title>مرز مهران محور مبادله‌های اقتصادی میان ایران و عراق است مدیرکل سیاسی معاونت راهبردی نهاد ریاست‌جمهوری: مرز مهران محور توسعه بازرگانی و مبادله‌های اقتصادی میان ایران و عراق است...</title>
-      <link>https://t.me/Onlinebusinessinformationkhr/36117</link>
-      <guid isPermaLink="false">https://t.me/Onlinebusinessinformationkhr/36117</guid>
-      <pubDate>Thu, 03 Dec 2026 12:07:21 +0000</pubDate>
-      <category>تلگرام - اطلاعات کسب‌وکار آنلاین</category>
-      <description>مرز مهران محور مبادله‌های اقتصادی میان ایران و عراق است مدیرکل سیاسی معاونت راهبردی نهاد ریاست‌جمهوری: مرز مهران محور توسعه بازرگانی و مبادله‌های اقتصادی میان ایران و عراق است و شناسایی موانع و بررسی راهکارهای رفع مشکلات زیرساختی این گذرگاه برای تسهیل تردد و ارتقای خدمات آن ضروری است. عراق با ایجاد منطقه آزاد در همسایگی مهران موافقت کرد مدیرعامل منطقه آزاد تجاری‌صنعتی مهران از موافقت عراق با راه‌اندازی منطقه آزاد دوهزار هکتاری «زرباطیه» در همسایگی مرز مهران خبر داد و گفت که این طرح در مرحله تصویب دولت این کشور قرار دارد و اجرای آن می‌تواند به گسترش مبادله‌ها و تسهیل کارهای بازرگانی میان دو کشور شتاب ببخشد. https://t.me/Onlinebusinessinformationkhr</description>
     </item>
     <item>
       <title>✅ ساختار گمرک ایران تغییر کرد 📌 مهم‌ترین تغییر ساختاری، ایجاد معاونت جدید برای راهبری فناوری اطلاعات گمرک است؛ حوزه‌ای که پیش از این در سطح یک دفتر زیرمجموعه رئیس کل گمرک...</title>
@@ -536,28 +448,12 @@
       <description>✅ ۲.۵ برابر شدن معاملات ماهانه ارز در مرکز مبادله ایران 📌 اصغر بالسینی؛ سخنگوی مرکز مبادله ایران:این روزها بازار ارز تجاری در «مرکز مبادله ارز و طلای ایران» به‌عنوان اصلی‌ترین و محوری‌ترین بستر معاملات ارزی کشور، شاهد حجم قابل توجهی از معاملات تجار و فعالان اقتصادی است. 🔹 در فروردین‌ماه سال ۱۴۰۵، هم‌زمان با روزهای آغازین تهاجم ظالمانه دشمن خبیث علیه مردم شریف ایران، حجم ماهانه معاملات ارزی با افت مواجه شد و به ۷۶۱ میلیون دلار رسید. با این حال، با مدیریت بازار، این روند به سرعت به مسیر طبیعی و تعادلی خود بازگشت؛ تا جایی که در آبان‌ماه ۱۴۰۵، حجم معاملات بازار ارز تجاری در مرکز مبادله ایران از مرز ۱.۸ میلیارد دلار گذشت که نشان‌دهنده رشد بیش از ۲.۵ برابری معاملات در این بستر رسمی است. 🔸 بر اساس آمارها، تعداد صادرکنندگان فعال در این بازار از ۱,۱۶۰ بازرگان به بیش از ۵,۰۰۰ بازرگان رسیده است؛ شاخصی که حکایت از اهتمام ویژه و تلاش گسترده صادرکنندگان محترم در جهت ارزآوری برای چرخه اقتصاد کشور دارد. 🔹 در فروردین‌ماه ۱۴۰۴، شاهد بیش از ۳ میلیارد دلار تعهدات ارزی ایفا‌نشده بودیم؛ به این معنا که در آن مقطع زمانی، بیش از ۳ میلیارد دلار از ارزی که قرار بود از سوی صادرکننده به واردکننده اختصاص یابد تا واردات به‌موقع انجام شود، با تاخیر مواجه می‌شد. خوشبختانه این آمار هم‌اکنون در آذرماه به کمتر از ۱۰۰</description>
     </item>
     <item>
-      <title>✅ طی احکامی از سوی رئیس اتاق ایران؛ نمایندگان اتاق ایران در انجمن نظارت بر انتخابات سراسری دوره یازدهم اتاق‌های بازرگانی منصوب شدند* 📌 صمد حسن‌زاده رئیس اتاق ایران در احکامی...</title>
-      <link>https://t.me/iranexpconfederation/43975</link>
-      <guid isPermaLink="false">https://t.me/iranexpconfederation/43975</guid>
-      <pubDate>Tue, 01 Dec 2026 10:31:53 +0000</pubDate>
-      <category>تلگرام - کنفدراسیون صادرات ایران</category>
-      <description>✅ طی احکامی از سوی رئیس اتاق ایران؛ نمایندگان اتاق ایران در انجمن نظارت بر انتخابات سراسری دوره یازدهم اتاق‌های بازرگانی منصوب شدند* 📌 صمد حسن‌زاده رئیس اتاق ایران در احکامی ابراهیم جمیلی، احمد پورفلاح، سید حسین نقیبی و ابوالفضل روغنی گلپایگانی را به عنوان عضو انجمن نظارت بر انتخابات سراسری دوره یازدهم هیأت نمایندگان اتاق ایران و اتاق‌های شهرستان‌ها منصوب کرد. 🔹 احکام نمایندگان اتاق ایران در انجمن نظارت بر انتخابات سراسری دوره یازدهم، روز سه‌شنبه 10 آذر ماه 1405 از سوی رئیس اتاق ایران به ایشان اعطا شد. 🔸 حسن‌زاده در نشست اعطای این احکام، ابراز امیدواری کرد که انتخابات دوره یازدهم هیات نمایندگان اتاق‌های بازرگانی با شفافیت، سلامت و حفظ حقوق همه ذی‌نفعان و با زمینه‌سازی برای مشارکت حداکثری فعالین اقتصادی عضو اتاق‌ها برگزار شود و در این مسیر برای اعضای انجمن نظارت بر این انتخابات آرزوی موفقیت کرد. https://otaghiranonline.ir/news/N-2026-20025154 @iranexpconfederation</description>
-    </item>
-    <item>
       <title>🔴 تعویق زمان گشایش ثبت سفارش سامانه ای واردات کالاهای کشاورزی به گزارش روابط عمومي معاونت توسعه بازرگانی ( https://aic.maj.ir ) ثبت سفارش واردات سهمیه فصل زمستان کالاهای موز...</title>
       <link>https://t.me/YaldaRegisterServices/803</link>
       <guid isPermaLink="false">https://t.me/YaldaRegisterServices/803</guid>
       <pubDate>Tue, 01 Dec 2026 07:20:11 +0000</pubDate>
       <category>تلگرام - آخرین بخشنامه‌های بازرگانی و گمرکی</category>
       <description>🔴 تعویق زمان گشایش ثبت سفارش سامانه ای واردات کالاهای کشاورزی به گزارش روابط عمومي معاونت توسعه بازرگانی ( https://aic.maj.ir ) ثبت سفارش واردات سهمیه فصل زمستان کالاهای موز سبز، دانه سبز قهوه، دانه آفتابگردان، دانه کاکائو، دانه کنجد، ذرت پاپکرن، بادام زمینی و ماهی تون که قرار بود از ۱۱ آذر ماه شروع شود، به تاریخ ۱۵ آذر موکول‌ شده است. شایان ذکر است مهلت اعتبار ثبت سفارش برای کالاهای مذکور ۱۸۰ روز تعیین شده است. بنا به گزارش فوق این تغییر در تاریخ گشایش ثبت سفارش به درخواست انجمن های مربوطه می‌باشد @YaldaRegisterServices</description>
-    </item>
-    <item>
-      <title>✅ الزامات مشارکت بخش خصوصی در ساماندهی بنگاه‌های زیان‌ده دولتی؛ ساماندهی بنگاه‌های زیان‌ده، مستلزم بازتعریف نقش دولت در اقتصاد است 📌 محمود نجفی‌عرب، رئیس اتاق بازرگانی،...</title>
-      <link>https://t.me/iranexpconfederation/43974</link>
-      <guid isPermaLink="false">https://t.me/iranexpconfederation/43974</guid>
-      <pubDate>Tue, 01 Dec 2026 06:58:50 +0000</pubDate>
-      <category>تلگرام - کنفدراسیون صادرات ایران</category>
-      <description>✅ الزامات مشارکت بخش خصوصی در ساماندهی بنگاه‌های زیان‌ده دولتی؛ ساماندهی بنگاه‌های زیان‌ده، مستلزم بازتعریف نقش دولت در اقتصاد است 📌 محمود نجفی‌عرب، رئیس اتاق بازرگانی، صنایع،معادن و کشاورزی تهران با اشاره به تاکید رئیس‌جمهور بر ضرورت ساماندهی شرکت‌های دولتی زیان‌ده و استفاده از توان مدیریتی بخش خصوصی در اداره این بنگاه‌ها، کاهش تصدی‌گری دولت و فراهم‌کردن زمینه نقش‌آفرینی بیشتر فعالان اقتصادی در اقتصاد کشور را از مطالبات دیرینه اتاق‌های بازرگانی عنوان کرد و گفت: عبور از وضعیت موجود مستلزم اصلاح شیوه حکمرانی اقتصادی، ایجاد فضای رقابتی و باور به بهره‌گیری از تجربه و توان مدیریتی بخش خصوصی است. https://news.tccim.ir/?81353 @iranexpconfederation</description>
     </item>
     <item>
       <title>❇️ تخصیص ارز تایر 📢 قابل توجه کاربران محترم سامانه جامع تجارت ؛ ✅ طبق اعلام وزارت صمت، با توجه به ضرورت تامین نیاز انواع تایر های سنگین کشور و به منظور تسهیل در فرآیند واردات...</title>
@@ -1062,102 +958,6 @@
       <pubDate>Sun, 10 Jan 2021 07:31:11 +0000</pubDate>
       <category>سازمان توسعه تجارت - اخبار</category>
       <description>سازمان توسعه تجارت ایران Tpo.ir</description>
-    </item>
-    <item>
-      <title>نرخ ارز گمرکی - گمرک جمهوری اسلامی ایران - Irica</title>
-      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmw0ZTFGUm9ZZExKbTNjMkJrYUxYRzV0Z19jS0o1Qmpna3oyZloybDhETjhDZ1hJRUN0SUlURHdOZXl1SVJhejlURExpX3pyVnBaM2JzQmxYTkUyN3hCQm1RVnU1N183dlVmVFA2VWxWNE9ONU9jV0c1RjdnUG9QaDRhRktsdw?oc=5</link>
-      <guid isPermaLink="false">CBMihgFBVV95cUxQdmw0ZTFGUm9ZZExKbTNjMkJrYUxYRzV0Z19jS0o1Qmpna3oyZloybDhETjhDZ1hJRUN0SUlURHdOZXl1SVJhejlURExpX3pyVnBaM2JzQmxYTkUyN3hCQm1RVnU1N183dlVmVFA2VWxWNE9ONU9jV0c1RjdnUG9QaDRhRktsdw</guid>
-      <pubDate>Sat, 20 Apr 2019 13:49:46 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>نرخ ارز گمرکی - گمرک جمهوری اسلامی ایران Irica</description>
-    </item>
-    <item>
-      <title>D - گمرک جمهوری اسلامی ایران - Irica</title>
-      <link>https://news.google.com/rss/articles/CBMiekFVX3lxTFBRMm90b1VyU1Zfd09YNWFiNkJBbE5lczBxYm1XeWtZTGpTVHBIblJrbFBnQS1ZYjRQRlAyREgxV0JwUFhqTWhINGpYRTAxdWU3MnViNWkteG1iVElyS2ZBQlFFdEFyYVZRQmVxTkl0SFhRZDZ6aDd5bWFn?oc=5</link>
-      <guid isPermaLink="false">CBMiekFVX3lxTFBRMm90b1VyU1Zfd09YNWFiNkJBbE5lczBxYm1XeWtZTGpTVHBIblJrbFBnQS1ZYjRQRlAyREgxV0JwUFhqTWhINGpYRTAxdWU3MnViNWkteG1iVElyS2ZBQlFFdEFyYVZRQmVxTkl0SFhRZDZ6aDd5bWFn</guid>
-      <pubDate>Sat, 20 Apr 2019 04:54:04 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>D - گمرک جمهوری اسلامی ایران Irica</description>
-    </item>
-    <item>
-      <title>The Islamic Republic of Iran Customs Administration (IRICA) - گمرک جمهوری اسلامی ایران - Irica</title>
-      <link>https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fRjRCcnFxdmlIc29ENnNuVzRiUVNhd1hHVzMyc1c2dG9YcElyVVVPd3JiT0VYYkNQc25IUTdJSUdZOFdOd1Q1Q0F6SVVndXRBVGtIRg?oc=5</link>
-      <guid isPermaLink="false">CBMiVEFVX3lxTE5fRjRCcnFxdmlIc29ENnNuVzRiUVNhd1hHVzMyc1c2dG9YcElyVVVPd3JiT0VYYkNQc25IUTdJSUdZOFdOd1Q1Q0F6SVVndXRBVGtIRg</guid>
-      <pubDate>Fri, 19 Apr 2019 20:20:22 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>The Islamic Republic of Iran Customs Administration (IRICA) - گمرک جمهوری اسلامی ایران Irica</description>
-    </item>
-    <item>
-      <title>گمرک جمهوری اسلامی ایران - Irica</title>
-      <link>https://news.google.com/rss/articles/CBMiM0FVX3lxTFBBXzdYNmdxbnZsVlp5TDdpTGZ2aU9pZVZwN2Z4cS1kb2owdVd5b0I0bVNnSQ?oc=5</link>
-      <guid isPermaLink="false">CBMiM0FVX3lxTFBBXzdYNmdxbnZsVlp5TDdpTGZ2aU9pZVZwN2Z4cS1kb2owdVd5b0I0bVNnSQ</guid>
-      <pubDate>Wed, 17 Apr 2019 20:24:57 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>گمرک جمهوری اسلامی ایران Irica</description>
-    </item>
-    <item>
-      <title>EPL - سامانه EPL - گمرک جمهوری اسلامی ایران - سامانه EPL</title>
-      <link>https://news.google.com/rss/articles/CBMiQkFVX3lxTFBZOHhGbDlMcWw2aERJNU1QNUw2a2k0YW44VEFDTDRlYVotazItOERUUkdNMEthSURySUZrMGJicDN2Zw?oc=5</link>
-      <guid isPermaLink="false">CBMiQkFVX3lxTFBZOHhGbDlMcWw2aERJNU1QNUw2a2k0YW44VEFDTDRlYVotazItOERUUkdNMEthSURySUZrMGJicDN2Zw</guid>
-      <pubDate>Mon, 24 Sep 2018 06:47:31 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>EPL - سامانه EPL - گمرک جمهوری اسلامی ایران سامانه EPL</description>
-    </item>
-    <item>
-      <title>TSC Panel - سامانه EPL - گمرک جمهوری اسلامی ایران - سامانه EPL</title>
-      <link>https://news.google.com/rss/articles/CBMiSkFVX3lxTE1NbE90aGh3LXFWQUZGVkpOWUFkRk1jM1AyeWt4d2VOdW92cjVMUmxzOHRXcV9ZMU44LUNXS2c1ak5iNWZKa2pTV2FR?oc=5</link>
-      <guid isPermaLink="false">CBMiSkFVX3lxTE1NbE90aGh3LXFWQUZGVkpOWUFkRk1jM1AyeWt4d2VOdW92cjVMUmxzOHRXcV9ZMU44LUNXS2c1ak5iNWZKa2pTV2FR</guid>
-      <pubDate>Mon, 18 Jun 2018 06:13:55 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>TSC Panel - سامانه EPL - گمرک جمهوری اسلامی ایران سامانه EPL</description>
-    </item>
-    <item>
-      <title>گمرکی - سامانه EPL - گمرک جمهوری اسلامی ایران - سامانه EPL</title>
-      <link>https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KUU5CbXRmdUtfMjcweUlMM1MxenVySDBvbUx6RmFyYmJmRHBRazRxdk9BREE0dDNPNzVudHRUTGN2Wko5allWQw?oc=5</link>
-      <guid isPermaLink="false">CBMiSEFVX3lxTE1KUU5CbXRmdUtfMjcweUlMM1MxenVySDBvbUx6RmFyYmJmRHBRazRxdk9BREE0dDNPNzVudHRUTGN2Wko5allWQw</guid>
-      <pubDate>Wed, 13 Jun 2018 14:51:40 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>گمرکی - سامانه EPL - گمرک جمهوری اسلامی ایران سامانه EPL</description>
-    </item>
-    <item>
-      <title>پنجره فرامرزی - سامانه EPL - گمرک جمهوری اسلامی ایران - سامانه EPL</title>
-      <link>https://news.google.com/rss/articles/CBMiQkFVX3lxTFBYRElzX0J2OEp2dUtuNmNFQVI1dkE3cWZQTW1oVEJxRVhyWldvMHZUMWVYZGNtdkhEdUx2Y0ZwLXFLdw?oc=5</link>
-      <guid isPermaLink="false">CBMiQkFVX3lxTFBYRElzX0J2OEp2dUtuNmNFQVI1dkE3cWZQTW1oVEJxRVhyWldvMHZUMWVYZGNtdkhEdUx2Y0ZwLXFLdw</guid>
-      <pubDate>Sun, 10 Jun 2018 11:51:40 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>پنجره فرامرزی - سامانه EPL - گمرک جمهوری اسلامی ایران سامانه EPL</description>
-    </item>
-    <item>
-      <title>ثبت اظهارنامه گمرکی - سامانه EPL - سامانه EPL</title>
-      <link>https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QdmVLdDh2bGpHbk16eGpEX3JyRGpoTV92eURBdUgwbVZ0MU1WN0VKUHdlbDFNX3h0a19VNFZRTS1XOVBiQ2dhS3B6bw?oc=5</link>
-      <guid isPermaLink="false">CBMiS0FVX3lxTE1QdmVLdDh2bGpHbk16eGpEX3JyRGpoTV92eURBdUgwbVZ0MU1WN0VKUHdlbDFNX3h0a19VNFZRTS1XOVBiQ2dhS3B6bw</guid>
-      <pubDate>Wed, 10 May 2017 13:41:38 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>ثبت اظهارنامه گمرکی - سامانه EPL سامانه EPL</description>
-    </item>
-    <item>
-      <title>پرداخت عوارض گمرکی - Irica</title>
-      <link>https://news.google.com/rss/articles/CBMiPkFVX3lxTE1vaXNnTWxLWFQ5RlZnWHlJOVFqQnRldV9oVEp3blMzZG85QmpZTmNQSWNCVURuR2hCcEdNaTlR?oc=5</link>
-      <guid isPermaLink="false">CBMiPkFVX3lxTE1vaXNnTWxLWFQ5RlZnWHlJOVFqQnRldV9oVEp3blMzZG85QmpZTmNQSWNCVURuR2hCcEdNaTlR</guid>
-      <pubDate>Fri, 08 Apr 2016 13:11:09 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>پرداخت عوارض گمرکی Irica</description>
-    </item>
-    <item>
-      <title>استعلام پروانه الکترونیکی - سامانه EPL - گمرک جمهوری اسلامی ایران - سامانه EPL</title>
-      <link>https://news.google.com/rss/articles/CBMiP0FVX3lxTFBNbkxzZUpQVlJ2ZW5sYzJ4anZJVEIzR0NXeTBIcjg3NjcxaWRVQmpvZExWR0cxSDJMZkl2UVlNSQ?oc=5</link>
-      <guid isPermaLink="false">CBMiP0FVX3lxTFBNbkxzZUpQVlJ2ZW5sYzJ4anZJVEIzR0NXeTBIcjg3NjcxaWRVQmpvZExWR0cxSDJMZkl2UVlNSQ</guid>
-      <pubDate>Sat, 08 Aug 2015 21:34:53 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>استعلام پروانه الکترونیکی - سامانه EPL - گمرک جمهوری اسلامی ایران سامانه EPL</description>
-    </item>
-    <item>
-      <title>صدور پروانه گمرکی - سامانه EPL - سامانه EPL</title>
-      <link>https://news.google.com/rss/articles/CBMiPEFVX3lxTE8zaF9oWHlUTnpEZWU3UmpFXzZRR1RNX1UwZjFsV1JtWHZfd0szNVhYX25Fc3ZUZll1Wk9GVA?oc=5</link>
-      <guid isPermaLink="false">CBMiPEFVX3lxTE8zaF9oWHlUTnpEZWU3UmpFXzZRR1RNX1UwZjFsV1JtWHZfd0szNVhYX25Fc3ZUZll1Wk9GVA</guid>
-      <pubDate>Mon, 03 Aug 2015 20:23:57 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>صدور پروانه گمرکی - سامانه EPL سامانه EPL</description>
     </item>
   </channel>
 </rss>
