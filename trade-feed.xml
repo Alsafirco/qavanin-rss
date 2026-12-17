@@ -5,8 +5,24 @@
     <link>https://github.com/Alsafirco/qavanin-rss</link>
     <description>تجمیع اخبار مرتبط با گمرک، بخشنامه‌ها، صادرات، واردات، تعرفه‌ها، ترخیص، تجارت خارجی و لجستیک ایران</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:34:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:46:54 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Alsafirco/qavanin-rss/main/trade-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>سنا طرح ممنوعیت فعالیت خودروسازان چینی در آمریکا را تا سال ۲۰۴۲ تصویب کرد</title>
+      <link>https://www.isna.ir/news/1405092617927/%D8%B3%D9%86%D8%A7-%D8%B7%D8%B1%D8%AD-%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D8%B3%D8%A7%D8%B2%D8%A7%D9%86-%DA%86%DB%8C%D9%86%DB%8C-%D8%AF%D8%B1-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%B1%D8%A7-%D8%AA%D8%A7-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B4%DB%B2</link>
+      <guid isPermaLink="false">https://www.isna.ir/news/1405092617927/%D8%B3%D9%86%D8%A7-%D8%B7%D8%B1%D8%AD-%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%D8%B3%D8%A7%D8%B2%D8%A7%D9%86-%DA%86%DB%8C%D9%86%DB%8C-%D8%AF%D8%B1-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%B1%D8%A7-%D8%AA%D8%A7-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B4%DB%B2</guid>
+      <pubDate>Thu, 17 Dec 2026 01:50:44 +0000</pubDate>
+      <category>ایسنا</category>
+      <description>سنای آمریکا شامگاه چهارشنبه طرحی را تصویب کرد که بر اساس آن واردات، فروش و تولید خودروهای چینی در ایالات متحده تا دست‌کم سال ۲۰۴۲ ممنوع خواهد شد.</description>
+    </item>
+    <item>
+      <title>کلمبیا به توافق تجاری با آمریکا دست یافت</title>
+      <link>https://www.isna.ir/news/1405092617923/%DA%A9%D9%84%D9%85%D8%A8%DB%8C%D8%A7-%D8%A8%D9%87-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D8%A8%D8%A7-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B3%D8%AA-%DB%8C%D8%A7%D9%81%D8%AA</link>
+      <guid isPermaLink="false">https://www.isna.ir/news/1405092617923/%DA%A9%D9%84%D9%85%D8%A8%DB%8C%D8%A7-%D8%A8%D9%87-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D8%A8%D8%A7-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B3%D8%AA-%DB%8C%D8%A7%D9%81%D8%AA</guid>
+      <pubDate>Wed, 16 Dec 2026 23:38:50 +0000</pubDate>
+      <category>ایسنا</category>
+      <description>«آبلاردو د لا اسپریلا» - رئیس‌جمهور کلمبیا - روز چهارشنبه اعلام کرد که دولت این کشور مذاکرات برای دستیابی به توافق تجاری با آمریکا را به پایان رسانده و موفق شده است معافیت تعرفه‌ای را برای طیفی از کالاهای صادراتی کلمبیا به دست آورد.</description>
+    </item>
     <item>
       <title>سامانه مدیریت کالا پس از ترخیص (PCM) - سامانه مدیریت کالا و خدمات پس از ترخیص</title>
       <link>https://news.google.com/rss/articles/CBMiOEFVX3lxTE1BandfYjd0MDV5TWU5UV95NGxtcndmWnJQREFVSkxPV2pxTjRlV1FfNHhwM0NWYnVl?oc=5</link>
@@ -969,17 +985,25 @@
     </item>
     <item>
       <title>- سازمان توسعه تجارت ایران (TPO)</title>
-      <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxOMV9UdVRJcndRd2JrbXJBa0dsdHdXVnlMeDdzV3RmT1E5YnYxMWNLdlZLbGVhWGlnOXVXcDIteVV2VjE0OFRRYzVhNG85N0c5VHJYR1RYZ3E3bW5Hbk8zNnZDeGd5MTlOV1JvbUJQSDVDQzNmUE44Q1NEcmlqWnpJTDB0UHVUQUZJMzRYQlZ4SnpiUQ?oc=5</link>
-      <guid isPermaLink="false">CBMikgFBVV95cUxOMV9UdVRJcndRd2JrbXJBa0dsdHdXVnlMeDdzV3RmT1E5YnYxMWNLdlZLbGVhWGlnOXVXcDIteVV2VjE0OFRRYzVhNG85N0c5VHJYR1RYZ3E3bW5Hbk8zNnZDeGd5MTlOV1JvbUJQSDVDQzNmUE44Q1NEcmlqWnpJTDB0UHVUQUZJMzRYQlZ4SnpiUQ</guid>
-      <pubDate>Sat, 11 Oct 2025 09:43:14 +0000</pubDate>
+      <link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxOalFpWkxZdlMwSE1UUkxCSkdCR011eHhmV2ZwUU8zMElJUmk4bmpxQ0FvU2hCUUVWRVZjbl9PV2tMenlwaXpTeXJBYW1LQTdLUEd2SWZPYlVaNDVxei1xZUV4MGVXajBrS1h3VHNsUDhYMXZUSEQxN3NnTWc3WnZkaW55RTRjLW9DRkhRa1VKVEZyS05EVXJnRUdpRlo2MldoeGQ3RFV4THgyeHdraVRjbmdxeE5URW43bWFvaWFINENSYjA?oc=5</link>
+      <guid isPermaLink="false">CBMiwwFBVV95cUxOalFpWkxZdlMwSE1UUkxCSkdCR011eHhmV2ZwUU8zMElJUmk4bmpxQ0FvU2hCUUVWRVZjbl9PV2tMenlwaXpTeXJBYW1LQTdLUEd2SWZPYlVaNDVxei1xZUV4MGVXajBrS1h3VHNsUDhYMXZUSEQxN3NnTWc3WnZkaW55RTRjLW9DRkhRa1VKVEZyS05EVXJnRUdpRlo2MldoeGQ3RFV4THgyeHdraVRjbmdxeE5URW43bWFvaWFINENSYjA</guid>
+      <pubDate>Sat, 11 Oct 2025 10:38:46 +0000</pubDate>
       <category>سازمان توسعه تجارت - اخبار</category>
       <description>سازمان توسعه تجارت ایران (TPO)</description>
     </item>
     <item>
       <title>- سازمان توسعه تجارت ایران (TPO)</title>
-      <link>https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSG9PeURLMEViREtlNzBaVVZ6X2xyWVZIVk56QjhIZFYycWhFR3FobEYtQWQyTXZCMnhPU3YxOVpVQzRTclhVVWxFTEw2S2FlWW9wZG0yZUlWRnhHRW50UXBQTXFsSmVLWUF5Zms5NVlLN1pkR29HcjZ0Nk5yOHh6aElSYUdUclJkMm5LZmRXRFVJcWJZNG1QbHNfY3FNWUFQRU9zQjBoWnpXd1k4RXJNX2VORm1UTS1fa21YQ01LNU1mY2Q0eWlvdmdXU01BRmZUWWowZEZ1X0VxNkNsSjhuSlpnNDFvQ2RNdVNKb3ZJZmg1WDIydkZIOGZVVy1VVU9MeW9JUTVMREtub1RtNWlzU3QxdnhHZmNIR1Z6dnluN1JyRThUY1kzdEFPWDE5X0d1TFJCYlZWT0tEcld4X1l3OGhIMV9DQVFVMnZ2Yl8wUjZLMmNpTFo3TmV1dDRFN040UHI5QWpETDBkTWxrUkh2QjNEWTRLeGNz?oc=5</link>
-      <guid isPermaLink="false">CBMi-AJBVV95cUxQSG9PeURLMEViREtlNzBaVVZ6X2xyWVZIVk56QjhIZFYycWhFR3FobEYtQWQyTXZCMnhPU3YxOVpVQzRTclhVVWxFTEw2S2FlWW9wZG0yZUlWRnhHRW50UXBQTXFsSmVLWUF5Zms5NVlLN1pkR29HcjZ0Nk5yOHh6aElSYUdUclJkMm5LZmRXRFVJcWJZNG1QbHNfY3FNWUFQRU9zQjBoWnpXd1k4RXJNX2VORm1UTS1fa21YQ01LNU1mY2Q0eWlvdmdXU01BRmZUWWowZEZ1X0VxNkNsSjhuSlpnNDFvQ2RNdVNKb3ZJZmg1WDIydkZIOGZVVy1VVU9MeW9JUTVMREtub1RtNWlzU3QxdnhHZmNIR1Z6dnluN1JyRThUY1kzdEFPWDE5X0d1TFJCYlZWT0tEcld4X1l3OGhIMV9DQVFVMnZ2Yl8wUjZLMmNpTFo3TmV1dDRFN040UHI5QWpETDBkTWxrUkh2QjNEWTRLeGNz</guid>
-      <pubDate>Sat, 11 Oct 2025 09:18:22 +0000</pubDate>
+      <link>https://news.google.com/rss/articles/CBMirwJBVV95cUxPZHVEVlFHR1BTbFZQY09BNGY2dkE4blByYlJuQzRjLWJPSTN0S25TaGFZVlpsUzVubTVySEFNaUEtY2RCMFR5eFVudG1kbGNfSWxTWHFrdmZiOTBDbHdXUkhJM3BQYWtsbHN2WWkzT25lUGsyRUQtcW9KOF9yZV9kR3BobER6eEQ3MkY0RFM3dk4xdUVUNGlYNTE2eXFpR1ZqNlFoUklWeEY2ZWNYOFJzR1F1eVdUMm9HNGhPTHNvM2JlSkYteElGcWFLV1VNWWUxUmt3c2VqUFJJcnMwZkJWeDdkbkNldS1ZX1VRUzlDT2h2Q25ZcnBuYUw5NHFqZFpTRTFsNVpMUmZLMTMxcXVUaWxvOFhzNlZPSExueHYxZnppNkc0b1VWQWliX0hZdzg?oc=5</link>
+      <guid isPermaLink="false">CBMirwJBVV95cUxPZHVEVlFHR1BTbFZQY09BNGY2dkE4blByYlJuQzRjLWJPSTN0S25TaGFZVlpsUzVubTVySEFNaUEtY2RCMFR5eFVudG1kbGNfSWxTWHFrdmZiOTBDbHdXUkhJM3BQYWtsbHN2WWkzT25lUGsyRUQtcW9KOF9yZV9kR3BobER6eEQ3MkY0RFM3dk4xdUVUNGlYNTE2eXFpR1ZqNlFoUklWeEY2ZWNYOFJzR1F1eVdUMm9HNGhPTHNvM2JlSkYteElGcWFLV1VNWWUxUmt3c2VqUFJJcnMwZkJWeDdkbkNldS1ZX1VRUzlDT2h2Q25ZcnBuYUw5NHFqZFpTRTFsNVpMUmZLMTMxcXVUaWxvOFhzNlZPSExueHYxZnppNkc0b1VWQWliX0hZdzg</guid>
+      <pubDate>Sat, 11 Oct 2025 09:53:10 +0000</pubDate>
+      <category>سازمان توسعه تجارت - اخبار</category>
+      <description>سازمان توسعه تجارت ایران (TPO)</description>
+    </item>
+    <item>
+      <title>- سازمان توسعه تجارت ایران (TPO)</title>
+      <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxOMV9UdVRJcndRd2JrbXJBa0dsdHdXVnlMeDdzV3RmT1E5YnYxMWNLdlZLbGVhWGlnOXVXcDIteVV2VjE0OFRRYzVhNG85N0c5VHJYR1RYZ3E3bW5Hbk8zNnZDeGd5MTlOV1JvbUJQSDVDQzNmUE44Q1NEcmlqWnpJTDB0UHVUQUZJMzRYQlZ4SnpiUQ?oc=5</link>
+      <guid isPermaLink="false">CBMikgFBVV95cUxOMV9UdVRJcndRd2JrbXJBa0dsdHdXVnlMeDdzV3RmT1E5YnYxMWNLdlZLbGVhWGlnOXVXcDIteVV2VjE0OFRRYzVhNG85N0c5VHJYR1RYZ3E3bW5Hbk8zNnZDeGd5MTlOV1JvbUJQSDVDQzNmUE44Q1NEcmlqWnpJTDB0UHVUQUZJMzRYQlZ4SnpiUQ</guid>
+      <pubDate>Sat, 11 Oct 2025 09:43:14 +0000</pubDate>
       <category>سازمان توسعه تجارت - اخبار</category>
       <description>سازمان توسعه تجارت ایران (TPO)</description>
     </item>
@@ -1025,6 +1049,22 @@
     </item>
     <item>
       <title>- سازمان توسعه تجارت ایران (TPO)</title>
+      <link>https://news.google.com/rss/articles/CBMikgNBVV95cUxOSkxsV3RGWjhXVDBoTjFoenBjTDVRNmdwVi03d1I0ams4SktKWThTek9VUkRMbEZ4bnVKVmYzVTlubDJOSy1YMDZsX2dhTGtSZ1RtdVVYck1YZkg3Uld3QlBhMjZORE93UDF6Z1cwWDVxcGFMU0cyWndWQThIcVg1NmMyOUo3OW1QaVFYZi1WakZOZ1hJSmFrNUh5T3V1WktDU2hzMnJVLTM3cEJRSmdiTzBpT0tXVlk2Ui1IQU5OWlJqQ2FKY3NTTEZieDZsbkFPNFJ0N2ZpNWthc3pFS05sZ1doLXF2RTBKNHQ3eXh6SGNxRmRfdVNBMzVIYVBzQWdJT2tzaThnS3kzVTlWR01zVXNtOURwRlZqRzdISzBmY3ZiVEE1WktoOFJ5Nm1EMF9DclVrcFNuRjZFOTg0UXJST0cyOTB5NWpJeFNPZzhtN1E2MU0xYUhic1lORHZoMzdoZUpUVGdyb3ZFbF9aTlJBWU5wZ0tTcFU4dUh4RXhaVGl4RlhXLTB5WmFMQlpJeUM4aWc?oc=5</link>
+      <guid isPermaLink="false">CBMikgNBVV95cUxOSkxsV3RGWjhXVDBoTjFoenBjTDVRNmdwVi03d1I0ams4SktKWThTek9VUkRMbEZ4bnVKVmYzVTlubDJOSy1YMDZsX2dhTGtSZ1RtdVVYck1YZkg3Uld3QlBhMjZORE93UDF6Z1cwWDVxcGFMU0cyWndWQThIcVg1NmMyOUo3OW1QaVFYZi1WakZOZ1hJSmFrNUh5T3V1WktDU2hzMnJVLTM3cEJRSmdiTzBpT0tXVlk2Ui1IQU5OWlJqQ2FKY3NTTEZieDZsbkFPNFJ0N2ZpNWthc3pFS05sZ1doLXF2RTBKNHQ3eXh6SGNxRmRfdVNBMzVIYVBzQWdJT2tzaThnS3kzVTlWR01zVXNtOURwRlZqRzdISzBmY3ZiVEE1WktoOFJ5Nm1EMF9DclVrcFNuRjZFOTg0UXJST0cyOTB5NWpJeFNPZzhtN1E2MU0xYUhic1lORHZoMzdoZUpUVGdyb3ZFbF9aTlJBWU5wZ0tTcFU4dUh4RXhaVGl4RlhXLTB5WmFMQlpJeUM4aWc</guid>
+      <pubDate>Sat, 09 Jul 2022 09:53:32 +0000</pubDate>
+      <category>سازمان توسعه تجارت - اخبار</category>
+      <description>سازمان توسعه تجارت ایران (TPO)</description>
+    </item>
+    <item>
+      <title>- سازمان توسعه تجارت ایران (TPO)</title>
+      <link>https://news.google.com/rss/articles/CBMipwJBVV95cUxNY01CNlMzRk44bHkxVWtTRlYxd3BLM3ZyUzh2SFI3ZWg4VUxqSDI3YkJzOHZmY0ZNc0ZWbnpzUEFHd3Z2RnhWWEFFcDlvQjQ5aEs4ZXJWT2lJbjNaUUxEeGx5R1ZnWlVYRXhyZjFQUERIWnBvX3VfaVJkM2o2YXpfUmN2azFacFNfeklyZTlQY21nS3h6V20tRzZLLWRwRW5DdkFhQXlKdXJiZmpQbFFwMl81cHhLakJXTjBEcHMxYjRnc2U4TFZ3ZzhibVNKVWQ1QS1RSVlmRDhGZGp0Mm1PN1dUR0xFd2lpVk9BQVh0SFV5TlNuRkpHdnltNS05QzUzYTloTHVMWWJVdUJPRGlNNkFaSkp1Mnk0RFNBWFhUMG01Q3ZGazZV?oc=5</link>
+      <guid isPermaLink="false">CBMipwJBVV95cUxNY01CNlMzRk44bHkxVWtTRlYxd3BLM3ZyUzh2SFI3ZWg4VUxqSDI3YkJzOHZmY0ZNc0ZWbnpzUEFHd3Z2RnhWWEFFcDlvQjQ5aEs4ZXJWT2lJbjNaUUxEeGx5R1ZnWlVYRXhyZjFQUERIWnBvX3VfaVJkM2o2YXpfUmN2azFacFNfeklyZTlQY21nS3h6V20tRzZLLWRwRW5DdkFhQXlKdXJiZmpQbFFwMl81cHhLakJXTjBEcHMxYjRnc2U4TFZ3ZzhibVNKVWQ1QS1RSVlmRDhGZGp0Mm1PN1dUR0xFd2lpVk9BQVh0SFV5TlNuRkpHdnltNS05QzUzYTloTHVMWWJVdUJPRGlNNkFaSkp1Mnk0RFNBWFhUMG01Q3ZGazZV</guid>
+      <pubDate>Tue, 21 Jun 2022 18:58:55 +0000</pubDate>
+      <category>سازمان توسعه تجارت - اخبار</category>
+      <description>سازمان توسعه تجارت ایران (TPO)</description>
+    </item>
+    <item>
+      <title>- سازمان توسعه تجارت ایران (TPO)</title>
       <link>https://news.google.com/rss/articles/CBMiPEFVX3lxTE9nbFQ4bE1xVkJ4TTFoVGgzRUVVQXNpN3Q3d1o5Q0ZzcndJcnNsU0xzdVRkTEtFdGt2dW5lVQ?oc=5</link>
       <guid isPermaLink="false">CBMiPEFVX3lxTE9nbFQ4bE1xVkJ4TTFoVGgzRUVVQXNpN3Q3d1o5Q0ZzcndJcnNsU0xzdVRkTEtFdGt2dW5lVQ</guid>
       <pubDate>Mon, 20 Jun 2022 09:05:49 +0000</pubDate>
@@ -1041,6 +1081,14 @@
     </item>
     <item>
       <title>- سازمان توسعه تجارت ایران (TPO)</title>
+      <link>https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUjlQNzZkV1M1MTUwWXlmeE1NZGdrcEJlZTBHOVUzTk55MHczLXZYSks3Q3JKOVEydG50V1BzYmdjeDNLa3N4Y2M5ZzJrbXJsa0NtN3laUmZJUnQtblJhdXJJT2hoMGlSRkJ3NWo0SDB0c1BXbkhRcGEyZWtpZ1BMY0hXTVNoMnRMV05iZmRQNTh4bW83VHdBUFlaTlotUUxqQm5kbFdfdzJ4ek0zYkpMZlBndThwbUhubXNEbXB6Q2xjYnFQczJfV1lvWk9BeTNuVHZlNQ?oc=5</link>
+      <guid isPermaLink="false">CBMi1AFBVV95cUxOUjlQNzZkV1M1MTUwWXlmeE1NZGdrcEJlZTBHOVUzTk55MHczLXZYSks3Q3JKOVEydG50V1BzYmdjeDNLa3N4Y2M5ZzJrbXJsa0NtN3laUmZJUnQtblJhdXJJT2hoMGlSRkJ3NWo0SDB0c1BXbkhRcGEyZWtpZ1BMY0hXTVNoMnRMV05iZmRQNTh4bW83VHdBUFlaTlotUUxqQm5kbFdfdzJ4ek0zYkpMZlBndThwbUhubXNEbXB6Q2xjYnFQczJfV1lvWk9BeTNuVHZlNQ</guid>
+      <pubDate>Sat, 11 Dec 2021 19:15:54 +0000</pubDate>
+      <category>سازمان توسعه تجارت - اخبار</category>
+      <description>سازمان توسعه تجارت ایران (TPO)</description>
+    </item>
+    <item>
+      <title>- سازمان توسعه تجارت ایران (TPO)</title>
       <link>https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWnVuSjdzZEFNRGZHdnBDSHZBakQtZFZHSUhLMmhhMjUwSkJLU1kzZU9ZOTNmVXR1ekZSRUFVWjVfc0JYY0hPY0pwWGV2LU5QVmltd0ZndDN5N2Jud250bXpDSHZ2U0tnM1ZTa196VHZqc19rZHNiUl9pSFZBbnlzNXcybGdWb2pJNUdVZ1VpRzlqNGItLUZjalBmRFE4VGU1RXc2Q0p6VUxKVXFKTlJlbDQzTHFzWWtGZXE0MUhrVEFQdF95c2xLb2JYOUxkbTdWZGdrWDBB?oc=5</link>
       <guid isPermaLink="false">CBMi1gFBVV95cUxNWnVuSjdzZEFNRGZHdnBDSHZBakQtZFZHSUhLMmhhMjUwSkJLU1kzZU9ZOTNmVXR1ekZSRUFVWjVfc0JYY0hPY0pwWGV2LU5QVmltd0ZndDN5N2Jud250bXpDSHZ2U0tnM1ZTa196VHZqc19rZHNiUl9pSFZBbnlzNXcybGdWb2pJNUdVZ1VpRzlqNGItLUZjalBmRFE4VGU1RXc2Q0p6VUxKVXFKTlJlbDQzTHFzWWtGZXE0MUhrVEFQdF95c2xLb2JYOUxkbTdWZGdrWDBB</guid>
       <pubDate>Tue, 07 Dec 2021 09:03:08 +0000</pubDate>
@@ -1049,25 +1097,17 @@
     </item>
     <item>
       <title>- سازمان توسعه تجارت ایران (TPO)</title>
-      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxQMDdpQWViaU44OVhuTjdyUkg2SDZlSXVmU0g4QUx2ckpWSVB0M1FRVWIyNUx5ZXR3R2NTX21HZWZTMTNCcE9HNTZCNllpcTloUHhUOGhoeWJweFlXbVZ6V3FiQnF0YTJ0VDVEQ2lILU5sZmZjeDhyWXItNHNIVndSZjNzU3hQdFlXT09jY1JFcDJTMW9NVUZyV3FvV3ZLRnBLUUJHa0l2MDNwZmtnVVVUMFJ3SQ?oc=5</link>
-      <guid isPermaLink="false">CBMiswFBVV95cUxQMDdpQWViaU44OVhuTjdyUkg2SDZlSXVmU0g4QUx2ckpWSVB0M1FRVWIyNUx5ZXR3R2NTX21HZWZTMTNCcE9HNTZCNllpcTloUHhUOGhoeWJweFlXbVZ6V3FiQnF0YTJ0VDVEQ2lILU5sZmZjeDhyWXItNHNIVndSZjNzU3hQdFlXT09jY1JFcDJTMW9NVUZyV3FvV3ZLRnBLUUJHa0l2MDNwZmtnVVVUMFJ3SQ</guid>
-      <pubDate>Thu, 23 Sep 2021 08:40:59 +0000</pubDate>
+      <link>https://news.google.com/rss/articles/CBMiO0FVX3lxTE9zX2treEszQ0g2YnRZdGZ3dzF1RF9icGJkLXQxR3hkTnpzQlQzcGQ3T1UwTVRzTEU1cVJz?oc=5</link>
+      <guid isPermaLink="false">CBMiO0FVX3lxTE9zX2treEszQ0g2YnRZdGZ3dzF1RF9icGJkLXQxR3hkTnpzQlQzcGQ3T1UwTVRzTEU1cVJz</guid>
+      <pubDate>Sun, 18 Jul 2021 08:25:38 +0000</pubDate>
       <category>سازمان توسعه تجارت - اخبار</category>
       <description>سازمان توسعه تجارت ایران (TPO)</description>
     </item>
     <item>
       <title>- سازمان توسعه تجارت ایران (TPO)</title>
-      <link>https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcVo3cEt2cWY1T1ZpRUx3akFSc0s0ZGhuMl9MOVVjbUNFa0FOOU5CTlZxc1hHdlVfeDlMcWwwekFsTk5uUGZuYVJIZmNsdlRiaTVrSDlXRnIxTVpIVTBlY3NjcXFteVEzTkY4d2RSdFk2MFdDenFreGhNYlVzenZ4cVQ5Qzg4cWR2N3BMR1c5TFNReXlwanFjc2M5NXh1R2F5OUtlaHdOS1hIUkYxS2lyMGlXOXBMQ1ZCZUxaODFhYmR2QkZvYXRWYXFHdGxFTGItTVhVaw?oc=5</link>
-      <guid isPermaLink="false">CBMi1AFBVV95cUxOcVo3cEt2cWY1T1ZpRUx3akFSc0s0ZGhuMl9MOVVjbUNFa0FOOU5CTlZxc1hHdlVfeDlMcWwwekFsTk5uUGZuYVJIZmNsdlRiaTVrSDlXRnIxTVpIVTBlY3NjcXFteVEzTkY4d2RSdFk2MFdDenFreGhNYlVzenZ4cVQ5Qzg4cWR2N3BMR1c5TFNReXlwanFjc2M5NXh1R2F5OUtlaHdOS1hIUkYxS2lyMGlXOXBMQ1ZCZUxaODFhYmR2QkZvYXRWYXFHdGxFTGItTVhVaw</guid>
-      <pubDate>Sun, 27 Jun 2021 20:12:42 +0000</pubDate>
-      <category>سازمان توسعه تجارت - اخبار</category>
-      <description>سازمان توسعه تجارت ایران (TPO)</description>
-    </item>
-    <item>
-      <title>- سازمان توسعه تجارت ایران (TPO)</title>
-      <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxPUUh1NURNR1JuMVBiVU0yNVpXUDkzbDBiazc5QS13ZUVNT2o1QldiNkZ5YkQ1STBISWVvYTEyYkdPRngxd05fVFA0U3BYdnJSY1plZTRQSE1GelV5QmtCaUdFenpLcll4U3Z0b2R4SUNlMmFSNVZNZTdVcXBtaWJCaEVKLXFYSkVuSUlZTUNvVF80ZHB6dFlaYTl5dksyRGx3RjdIQQ?oc=5</link>
-      <guid isPermaLink="false">CBMipAFBVV95cUxPUUh1NURNR1JuMVBiVU0yNVpXUDkzbDBiazc5QS13ZUVNT2o1QldiNkZ5YkQ1STBISWVvYTEyYkdPRngxd05fVFA0U3BYdnJSY1plZTRQSE1GelV5QmtCaUdFenpLcll4U3Z0b2R4SUNlMmFSNVZNZTdVcXBtaWJCaEVKLXFYSkVuSUlZTUNvVF80ZHB6dFlaYTl5dksyRGx3RjdIQQ</guid>
-      <pubDate>Sat, 12 Jun 2021 23:59:43 +0000</pubDate>
+      <link>https://news.google.com/rss/articles/CBMiwAJBVV95cUxPM3VvRlBTM194TC1kUGRCZ3lQU2duNElacmZfTjlEYnlRb0hSWm9acEdzakt2ZndUTFhpSEhES00wNFBDY3J1REc4b3NuMDBKQ2tMT2RXeDhERXVjYUZrTFowRFpOeDhmSzZvRS1keERlVU15c0dzeE1TUUhtbE1Qam9aU3RRZGZ5NHlkZ3QwNVJZQ0hjdk1CNi04YUdqOFlGXy1xUHp2am5RVGpRVUdLR29yaHdRY1BLYk8xRTN2SjgxRUdpeXFaa052SnRaTmV4X0VURS1QcndLYWs3d0ZqZ05fTGJxa1B0M3Fsc1dkWW9mdkNOY0lIaFUxeXU2UmM0NHpOLVNmbTdCMF9WdElpMzhBX1hHZHU5akU3cloxNjJLWmFnQ0xKcG9GMVF0UFVSQkZrRUhrdGl5TkFYZHNLeA?oc=5</link>
+      <guid isPermaLink="false">CBMiwAJBVV95cUxPM3VvRlBTM194TC1kUGRCZ3lQU2duNElacmZfTjlEYnlRb0hSWm9acEdzakt2ZndUTFhpSEhES00wNFBDY3J1REc4b3NuMDBKQ2tMT2RXeDhERXVjYUZrTFowRFpOeDhmSzZvRS1keERlVU15c0dzeE1TUUhtbE1Qam9aU3RRZGZ5NHlkZ3QwNVJZQ0hjdk1CNi04YUdqOFlGXy1xUHp2am5RVGpRVUdLR29yaHdRY1BLYk8xRTN2SjgxRUdpeXFaa052SnRaTmV4X0VURS1QcndLYWs3d0ZqZ05fTGJxa1B0M3Fsc1dkWW9mdkNOY0lIaFUxeXU2UmM0NHpOLVNmbTdCMF9WdElpMzhBX1hHZHU5akU3cloxNjJLWmFnQ0xKcG9GMVF0UFVSQkZrRUhrdGl5TkFYZHNLeA</guid>
+      <pubDate>Thu, 15 Jul 2021 09:44:48 +0000</pubDate>
       <category>سازمان توسعه تجارت - اخبار</category>
       <description>سازمان توسعه تجارت ایران (TPO)</description>
     </item>
@@ -1104,20 +1144,20 @@
       <description>کتاب مقررات صادرات و واردات - سازمان توسعه تجارت سازمان توسعه تجارت ایران (TPO)</description>
     </item>
     <item>
-      <title>بانک مجریان نمایشگاهی - سازمان توسعه تجارت - سازمان توسعه تجارت ایران (TPO)</title>
+      <title>بانک مجریان نمایشگاهی - سازمان توسعه تجارت - TPO.ir</title>
       <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxOVVp5Qmc4TW5IVWVaOERhRkpqN1dkQ1R1c3dVakp5UVUydkxPV2VKX3pNUUxrWnR2OHRyRVFDUTQ4MkdLMG5qTGtVMk9zQ1FjLUZzTnBNa19udWk3a3NwUFNwUGRnNUZkSWxjejNCTHEySFBPVFNUZXZqTkthMGVxZjN2TDRNbkhQN205d3N3dFRDUWFXSlB3bFJYZm15OHN2bGcxTmZSZDZOTGxpc1A1Z01XcFB6RWN3NDR6ZWxycEFtcW9EY3VwQlNDMDY?oc=5</link>
       <guid isPermaLink="false">CBMizAFBVV95cUxOVVp5Qmc4TW5IVWVaOERhRkpqN1dkQ1R1c3dVakp5UVUydkxPV2VKX3pNUUxrWnR2OHRyRVFDUTQ4MkdLMG5qTGtVMk9zQ1FjLUZzTnBNa19udWk3a3NwUFNwUGRnNUZkSWxjejNCTHEySFBPVFNUZXZqTkthMGVxZjN2TDRNbkhQN205d3N3dFRDUWFXSlB3bFJYZm15OHN2bGcxTmZSZDZOTGxpc1A1Z01XcFB6RWN3NDR6ZWxycEFtcW9EY3VwQlNDMDY</guid>
       <pubDate>Wed, 03 Feb 2021 13:16:09 +0000</pubDate>
       <category>سازمان توسعه تجارت - اخبار</category>
-      <description>بانک مجریان نمایشگاهی - سازمان توسعه تجارت سازمان توسعه تجارت ایران (TPO)</description>
+      <description>بانک مجریان نمایشگاهی - سازمان توسعه تجارت TPO.ir</description>
     </item>
     <item>
-      <title>b1 - سازمان توسعه تجارت - سازمان توسعه تجارت ایران (TPO)</title>
+      <title>b1 - سازمان توسعه تجارت - TPO.ir</title>
       <link>https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUnIxR3pvekR1dzFaQktlUFprbG9VTUpEQjJvc0VnYVNHZGNNTlR5UGt3V0FrS0k5VzRVUkVSWUcwdnVXT0phRnFHVC0xYnRZT3IxX3BTdDloX190TjM3MUNwRlEwUEliRlVsNUlqYS1uMUxZTmpUZ2laUFBaQUNIVjRBTUF2MW1NMXpIUGhZdUZYeWI3TWljYXZFZVBiTWEzalJZb25RdHhxY3Y0czk5YTMtVUlGX00yNUYxdTdFczNzM0NfMUZPX25PdlhhV2NHU21tQTR2U0VYR1hrUExnc21CazVjZFVIOXFhcDdEdktHTXdzV3djblBqRkdmZw?oc=5</link>
       <guid isPermaLink="false">CBMi_gFBVV95cUxPUnIxR3pvekR1dzFaQktlUFprbG9VTUpEQjJvc0VnYVNHZGNNTlR5UGt3V0FrS0k5VzRVUkVSWUcwdnVXT0phRnFHVC0xYnRZT3IxX3BTdDloX190TjM3MUNwRlEwUEliRlVsNUlqYS1uMUxZTmpUZ2laUFBaQUNIVjRBTUF2MW1NMXpIUGhZdUZYeWI3TWljYXZFZVBiTWEzalJZb25RdHhxY3Y0czk5YTMtVUlGX00yNUYxdTdFczNzM0NfMUZPX25PdlhhV2NHU21tQTR2U0VYR1hrUExnc21CazVjZFVIOXFhcDdEdktHTXdzV3djblBqRkdmZw</guid>
       <pubDate>Sun, 31 Jan 2021 07:55:44 +0000</pubDate>
       <category>سازمان توسعه تجارت - اخبار</category>
-      <description>b1 - سازمان توسعه تجارت سازمان توسعه تجارت ایران (TPO)</description>
+      <description>b1 - سازمان توسعه تجارت TPO.ir</description>
     </item>
     <item>
       <title>- سازمان توسعه تجارت ایران (TPO)</title>
@@ -1164,46 +1204,6 @@
       <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxORVZ2UmY5THVLaFp5TUdLYVBxdEc1UzR3Nkx2eTJqVndiWHNMSFhsVUJucS02cnVmQkRTeFphSEd2enVzd3VUNHkyZEZmZGFhWVpvbkdZdFJ2VnJ3REp0Ymc3YXVjcjItWV9FSGpCZ3ZScXhnWHZyWlZEU2MwYUw3Y2h0cUN5RnZWdE9aWWhEWktsUjZoTUhfNWZtN09FY0pGWEEzRVl6RUQ3R1RKWFRYOHlDdC1IUGhDLVlHOA?oc=5</link>
       <guid isPermaLink="false">CBMivAFBVV95cUxORVZ2UmY5THVLaFp5TUdLYVBxdEc1UzR3Nkx2eTJqVndiWHNMSFhsVUJucS02cnVmQkRTeFphSEd2enVzd3VUNHkyZEZmZGFhWVpvbkdZdFJ2VnJ3REp0Ymc3YXVjcjItWV9FSGpCZ3ZScXhnWHZyWlZEU2MwYUw3Y2h0cUN5RnZWdE9aWWhEWktsUjZoTUhfNWZtN09FY0pGWEEzRVl6RUQ3R1RKWFRYOHlDdC1IUGhDLVlHOA</guid>
       <pubDate>Wed, 20 Jan 2021 03:47:19 +0000</pubDate>
-      <category>سازمان توسعه تجارت - اخبار</category>
-      <description>سازمان توسعه تجارت ایران (TPO)</description>
-    </item>
-    <item>
-      <title>- سازمان توسعه تجارت ایران (TPO)</title>
-      <link>https://news.google.com/rss/articles/CBMiPEFVX3lxTE5HcDNBT2c4TzFFdk5YN25PUUJ4WWwzY2IxdHhTUWdLQzVjVl9LOVpXX2JKUlN1UnV1TTgxbw?oc=5</link>
-      <guid isPermaLink="false">CBMiPEFVX3lxTE5HcDNBT2c4TzFFdk5YN25PUUJ4WWwzY2IxdHhTUWdLQzVjVl9LOVpXX2JKUlN1UnV1TTgxbw</guid>
-      <pubDate>Sun, 17 Jan 2021 06:58:14 +0000</pubDate>
-      <category>سازمان توسعه تجارت - اخبار</category>
-      <description>سازمان توسعه تجارت ایران (TPO)</description>
-    </item>
-    <item>
-      <title>صادرات غیرنفتی ایران - سازمان توسعه تجارت - سازمان توسعه تجارت ایران (TPO)</title>
-      <link>https://news.google.com/rss/articles/CBMiugJBVV95cUxONkdrcERzUUxGdjNBOTdybnB5Tmt2NVppZlRaY1hrQkVCMjdweGkxamR1S2dyTUU2dkhpZ0QtSmdHZlFyY185MldxX3ptT2VqREw2cHJCR0tJVzcxamg3NDNIZy1XbjZGdXZDX2xMXzJkM1JrN0FScTZfNFVHY29IZDZwa2k0RWVVSmstdjZNakxraThyRExlMkpDak1Wa2pTcnZ1SnpFSE5jM1hfSVQzV2M2QmNUeHlIQzkzMVJZOXFZUm5VOVU3by00WFFTZHVCZ21TV0J4MUluLUxTY1A0UlZscE9RcExyWXI3bjRaTEJDZXJ4dC1rWnFEQjB4cmZSd1BUaFJick10clpLSURZaUVBRjFodlNlTHhIS1Z5YnE0UmloZWpHYmxNZTh4dWxZYmxOYVBkSFM5dw?oc=5</link>
-      <guid isPermaLink="false">CBMiugJBVV95cUxONkdrcERzUUxGdjNBOTdybnB5Tmt2NVppZlRaY1hrQkVCMjdweGkxamR1S2dyTUU2dkhpZ0QtSmdHZlFyY185MldxX3ptT2VqREw2cHJCR0tJVzcxamg3NDNIZy1XbjZGdXZDX2xMXzJkM1JrN0FScTZfNFVHY29IZDZwa2k0RWVVSmstdjZNakxraThyRExlMkpDak1Wa2pTcnZ1SnpFSE5jM1hfSVQzV2M2QmNUeHlIQzkzMVJZOXFZUm5VOVU3by00WFFTZHVCZ21TV0J4MUluLUxTY1A0UlZscE9RcExyWXI3bjRaTEJDZXJ4dC1rWnFEQjB4cmZSd1BUaFJick10clpLSURZaUVBRjFodlNlTHhIS1Z5YnE0UmloZWpHYmxNZTh4dWxZYmxOYVBkSFM5dw</guid>
-      <pubDate>Sun, 10 Jan 2021 10:40:20 +0000</pubDate>
-      <category>سازمان توسعه تجارت - اخبار</category>
-      <description>صادرات غیرنفتی ایران - سازمان توسعه تجارت سازمان توسعه تجارت ایران (TPO)</description>
-    </item>
-    <item>
-      <title>- سازمان توسعه تجارت ایران (TPO)</title>
-      <link>https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRHQzMURJUU5UM0ZET2JGSjk0anJabkV4N3A1bVp5R0VoQVYwdXpuRGI4MERzSi1fdVRMX2thbUdGYlM3UVB5Q2VpT1A0cHU2eGZWblVvMi1mMHVTMTdvVGhucUhBRmt6Snk0Rm9zRll0NEdjMnQ0SzJ0b0FReGFYOHBJNlhWUmFsQm5RQkJ3a3V4RFplYlR1WjdtRG9ZbF81OE9KakRWb19RSjl3M2JyYll0YUItSUZGMXBlblNvNTZUYnRHR19EUWtNazFBVFQzSEVqQ0NWaHdKcEpnbUF5c3lac1Zaa1VIZ0k0LTNpUHNNNE02VzFB?oc=5</link>
-      <guid isPermaLink="false">CBMi9wFBVV95cUxPRHQzMURJUU5UM0ZET2JGSjk0anJabkV4N3A1bVp5R0VoQVYwdXpuRGI4MERzSi1fdVRMX2thbUdGYlM3UVB5Q2VpT1A0cHU2eGZWblVvMi1mMHVTMTdvVGhucUhBRmt6Snk0Rm9zRll0NEdjMnQ0SzJ0b0FReGFYOHBJNlhWUmFsQm5RQkJ3a3V4RFplYlR1WjdtRG9ZbF81OE9KakRWb19RSjl3M2JyYll0YUItSUZGMXBlblNvNTZUYnRHR19EUWtNazFBVFQzSEVqQ0NWaHdKcEpnbUF5c3lac1Zaa1VIZ0k0LTNpUHNNNE02VzFB</guid>
-      <pubDate>Sun, 10 Jan 2021 10:38:53 +0000</pubDate>
-      <category>سازمان توسعه تجارت - اخبار</category>
-      <description>سازمان توسعه تجارت ایران (TPO)</description>
-    </item>
-    <item>
-      <title>- سازمان توسعه تجارت ایران (TPO)</title>
-      <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxNN1VxNTBwUTJxVTRndGp6WE1mcE4ybUhGWkFVdXhsNGwzbEdwQ0FhR2F3VVpZXzc3T20wZzFlOEZHX2REMF83bFU5VzZaR0VyVkVIRHJOaWJLa1NJTU9yRHB1OFZVbmR5bFZvOXh0WGV0V0drMW1rWEZJbmQ1djBSaFFpTmR0OVF0cTRYS3VfUm8tLU1KUm5sOW5nMDV4OUpnUGx0S3ozODhEemNmT0VzdzJfM08wQWZyQ3Q5VTBteUtxY0QxNG1GQS1BeG8?oc=5</link>
-      <guid isPermaLink="false">CBMizAFBVV95cUxNN1VxNTBwUTJxVTRndGp6WE1mcE4ybUhGWkFVdXhsNGwzbEdwQ0FhR2F3VVpZXzc3T20wZzFlOEZHX2REMF83bFU5VzZaR0VyVkVIRHJOaWJLa1NJTU9yRHB1OFZVbmR5bFZvOXh0WGV0V0drMW1rWEZJbmQ1djBSaFFpTmR0OVF0cTRYS3VfUm8tLU1KUm5sOW5nMDV4OUpnUGx0S3ozODhEemNmT0VzdzJfM08wQWZyQ3Q5VTBteUtxY0QxNG1GQS1BeG8</guid>
-      <pubDate>Sun, 10 Jan 2021 10:36:19 +0000</pubDate>
-      <category>سازمان توسعه تجارت - اخبار</category>
-      <description>سازمان توسعه تجارت ایران (TPO)</description>
-    </item>
-    <item>
-      <title>- سازمان توسعه تجارت ایران (TPO)</title>
-      <link>https://news.google.com/rss/articles/CBMiN0FVX3lxTE1kd21KaVcyOFZma2I5NjFVUkhDSkktVzdRMUVYX04xUEl3N09pYUVpQXpPZmprMzA?oc=5</link>
-      <guid isPermaLink="false">CBMiN0FVX3lxTE1kd21KaVcyOFZma2I5NjFVUkhDSkktVzdRMUVYX04xUEl3N09pYUVpQXpPZmprMzA</guid>
-      <pubDate>Sun, 10 Jan 2021 10:28:19 +0000</pubDate>
       <category>سازمان توسعه تجارت - اخبار</category>
       <description>سازمان توسعه تجارت ایران (TPO)</description>
     </item>
