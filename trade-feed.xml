@@ -5,7 +5,7 @@
     <link>https://github.com/Alsafirco/qavanin-rss</link>
     <description>تجمیع اخبار مرتبط با گمرک، بخشنامه‌ها، صادرات، واردات، تعرفه‌ها، ترخیص، تجارت خارجی و لجستیک ایران</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:31:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:34:33 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Alsafirco/qavanin-rss/main/trade-feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>پشت پرده ممنوعیت ناگهانی واردات خودرو ؛ آماده‌ی موج جدید گرانی باشید!</title>
@@ -14,6 +14,14 @@
       <pubDate>Fri, 18 Dec 2026 21:30:06 +0000</pubDate>
       <category>تابناک</category>
       <description>بدون هیچ سند مکتوبی و تنها با یک دستور شفاهی ، آینده‌ بازار خودرو در هاله‌ی ابهام قرار گرفت!</description>
+    </item>
+    <item>
+      <title>سامانه جامع مدیریت کالا و خدمات پس از ترخیص (PCM) - سامانه مدیریت کالا و خدمات پس از ترخیص</title>
+      <link>https://news.google.com/rss/articles/CBMiOEFVX3lxTE1BandfYjd0MDV5TWU5UV95NGxtcndmWnJQREFVSkxPV2pxTjRlV1FfNHhwM0NWYnVl?oc=5</link>
+      <guid isPermaLink="false">CBMiOEFVX3lxTE1BandfYjd0MDV5TWU5UV95NGxtcndmWnJQREFVSkxPV2pxTjRlV1FfNHhwM0NWYnVl</guid>
+      <pubDate>Fri, 18 Dec 2026 21:10:47 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>سامانه جامع مدیریت کالا و خدمات پس از ترخیص (PCM) سامانه مدیریت کالا و خدمات پس از ترخیص</description>
     </item>
     <item>
       <title>عبور ایران از محاصره با واردات سنگین طلا</title>
@@ -198,6 +206,14 @@
       <pubDate>Fri, 18 Dec 2026 05:10:21 +0000</pubDate>
       <category>تلگرام - مجله واردات و صادرات</category>
       <description>🎥 مهلت دوماهه بازگشت ارز صادراتی در دستور کار قرار گرفت 🌐 @import_export</description>
+    </item>
+    <item>
+      <title>- سامانه مدیریت کالا و خدمات پس از ترخیص</title>
+      <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxPb0gyYmh5TVE0UUtkRUhWdnZJMWFDaXpoS3dTVTcxdmJ1YUx1Mmx3ZFhMUHR0dGdJN2ZLRzNzSnBiZkUySWR3QXlvTzZra05OcGlHdmU3Um9ZRHB2X254ZDllb1F2RkxpVlgyMk9lZDBSRDRnTmJTUGRzLTNsVGo0S3pidFRoRGJnd1Y2THQ2bzQxMDBIQkxSR0hPWTZVNUd1YVJmOVZqNmp6RXpf?oc=5</link>
+      <guid isPermaLink="false">CBMirAFBVV95cUxPb0gyYmh5TVE0UUtkRUhWdnZJMWFDaXpoS3dTVTcxdmJ1YUx1Mmx3ZFhMUHR0dGdJN2ZLRzNzSnBiZkUySWR3QXlvTzZra05OcGlHdmU3Um9ZRHB2X254ZDllb1F2RkxpVlgyMk9lZDBSRDRnTmJTUGRzLTNsVGo0S3pidFRoRGJnd1Y2THQ2bzQxMDBIQkxSR0hPWTZVNUd1YVJmOVZqNmp6RXpf</guid>
+      <pubDate>Fri, 18 Dec 2026 03:55:06 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>سامانه مدیریت کالا و خدمات پس از ترخیص</description>
     </item>
     <item>
       <title>تکذیب خبر ممنوعیت واردات خودرو از مناطق آزاد 🌐 @import_export</title>
@@ -1190,22 +1206,6 @@
       <pubDate>Thu, 04 Feb 2021 08:17:57 +0000</pubDate>
       <category>سازمان توسعه تجارت - اخبار</category>
       <description>کتاب مقررات صادرات و واردات - سازمان توسعه تجارت TPO.ir</description>
-    </item>
-    <item>
-      <title>بانک مجریان نمایشگاهی - سازمان توسعه تجارت - TPO.ir</title>
-      <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxOVVp5Qmc4TW5IVWVaOERhRkpqN1dkQ1R1c3dVakp5UVUydkxPV2VKX3pNUUxrWnR2OHRyRVFDUTQ4MkdLMG5qTGtVMk9zQ1FjLUZzTnBNa19udWk3a3NwUFNwUGRnNUZkSWxjejNCTHEySFBPVFNUZXZqTkthMGVxZjN2TDRNbkhQN205d3N3dFRDUWFXSlB3bFJYZm15OHN2bGcxTmZSZDZOTGxpc1A1Z01XcFB6RWN3NDR6ZWxycEFtcW9EY3VwQlNDMDY?oc=5</link>
-      <guid isPermaLink="false">CBMizAFBVV95cUxOVVp5Qmc4TW5IVWVaOERhRkpqN1dkQ1R1c3dVakp5UVUydkxPV2VKX3pNUUxrWnR2OHRyRVFDUTQ4MkdLMG5qTGtVMk9zQ1FjLUZzTnBNa19udWk3a3NwUFNwUGRnNUZkSWxjejNCTHEySFBPVFNUZXZqTkthMGVxZjN2TDRNbkhQN205d3N3dFRDUWFXSlB3bFJYZm15OHN2bGcxTmZSZDZOTGxpc1A1Z01XcFB6RWN3NDR6ZWxycEFtcW9EY3VwQlNDMDY</guid>
-      <pubDate>Wed, 03 Feb 2021 13:16:09 +0000</pubDate>
-      <category>سازمان توسعه تجارت - اخبار</category>
-      <description>بانک مجریان نمایشگاهی - سازمان توسعه تجارت TPO.ir</description>
-    </item>
-    <item>
-      <title>b1 - سازمان توسعه تجارت - TPO.ir</title>
-      <link>https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUnIxR3pvekR1dzFaQktlUFprbG9VTUpEQjJvc0VnYVNHZGNNTlR5UGt3V0FrS0k5VzRVUkVSWUcwdnVXT0phRnFHVC0xYnRZT3IxX3BTdDloX190TjM3MUNwRlEwUEliRlVsNUlqYS1uMUxZTmpUZ2laUFBaQUNIVjRBTUF2MW1NMXpIUGhZdUZYeWI3TWljYXZFZVBiTWEzalJZb25RdHhxY3Y0czk5YTMtVUlGX00yNUYxdTdFczNzM0NfMUZPX25PdlhhV2NHU21tQTR2U0VYR1hrUExnc21CazVjZFVIOXFhcDdEdktHTXdzV3djblBqRkdmZw?oc=5</link>
-      <guid isPermaLink="false">CBMi_gFBVV95cUxPUnIxR3pvekR1dzFaQktlUFprbG9VTUpEQjJvc0VnYVNHZGNNTlR5UGt3V0FrS0k5VzRVUkVSWUcwdnVXT0phRnFHVC0xYnRZT3IxX3BTdDloX190TjM3MUNwRlEwUEliRlVsNUlqYS1uMUxZTmpUZ2laUFBaQUNIVjRBTUF2MW1NMXpIUGhZdUZYeWI3TWljYXZFZVBiTWEzalJZb25RdHhxY3Y0czk5YTMtVUlGX00yNUYxdTdFczNzM0NfMUZPX25PdlhhV2NHU21tQTR2U0VYR1hrUExnc21CazVjZFVIOXFhcDdEdktHTXdzV3djblBqRkdmZw</guid>
-      <pubDate>Sun, 31 Jan 2021 07:55:44 +0000</pubDate>
-      <category>سازمان توسعه تجارت - اخبار</category>
-      <description>b1 - سازمان توسعه تجارت TPO.ir</description>
     </item>
   </channel>
 </rss>
