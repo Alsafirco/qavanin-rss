@@ -5,8 +5,24 @@
     <link>https://github.com/Alsafirco/qavanin-rss</link>
     <description>تجمیع اخبار مرتبط با گمرک، بخشنامه‌ها، صادرات، واردات، تعرفه‌ها، ترخیص، تجارت خارجی و لجستیک ایران</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:58:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:21:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Alsafirco/qavanin-rss/main/trade-feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>سامانه جامع مدیریت کالا و خدمات پس از ترخیص (PCM) - سامانه مدیریت کالا و خدمات پس از ترخیص</title>
+      <link>https://news.google.com/rss/articles/CBMiOEFVX3lxTE1BandfYjd0MDV5TWU5UV95NGxtcndmWnJQREFVSkxPV2pxTjRlV1FfNHhwM0NWYnVl?oc=5</link>
+      <guid isPermaLink="false">CBMiOEFVX3lxTE1BandfYjd0MDV5TWU5UV95NGxtcndmWnJQREFVSkxPV2pxTjRlV1FfNHhwM0NWYnVl</guid>
+      <pubDate>Thu, 31 Dec 2026 01:29:10 +0000</pubDate>
+      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
+      <description>سامانه جامع مدیریت کالا و خدمات پس از ترخیص (PCM) سامانه مدیریت کالا و خدمات پس از ترخیص</description>
+    </item>
+    <item>
+      <title>ترکیب مناسب «محصولات کشاورزی کم‌آب‌بر» برای پایداری بهتر</title>
+      <link>https://www.isna.ir/news/1405100905606/%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C-%DA%A9%D9%85-%D8%A2%D8%A8-%D8%A8%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A8%D9%87%D8%AA%D8%B1</link>
+      <guid isPermaLink="false">https://www.isna.ir/news/1405100905606/%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C-%DA%A9%D9%85-%D8%A2%D8%A8-%D8%A8%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A8%D9%87%D8%AA%D8%B1</guid>
+      <pubDate>Wed, 30 Dec 2026 23:40:00 +0000</pubDate>
+      <category>ایسنا</category>
+      <description>محققان در مطالعه‌ای درباره تجارت کشاورزی ایران، پیوند میان صادرات، آب مصرف‌شده برای تولید محصولات و ثبات بازارهای خارجی را بررسی کرده‌اند؛ موضوعی که با فشار بر منابع آبی و اهمیت درآمد صادراتی کشور ارتباط مستقیم دارد.</description>
+    </item>
     <item>
       <title>برای اطلاع یافتن از درخواستهای خرید یا ارتباط مستقیم با واردکنندگان محصولات در خارج از کشور باید برای عضویت کانال اختصاصی سریعا اقدام نمایید. تا روز جمعه همه عضویتهای جدید برای...</title>
       <link>https://t.me/import_export/77454</link>
@@ -190,14 +206,6 @@
       <pubDate>Wed, 30 Dec 2026 13:10:50 +0000</pubDate>
       <category>ایرنا - اقتصاد</category>
       <description>تهران - ایرنا - معاون توسعه بازرگانی وزارت جهاد کشاورزی با بیان اینکه ثبت سفارش و واردات شکر برای همه فعالان توانمند اقتصادی بدون محدودیت آزاد است، از ورود ۲۶۶ هزارتن شکر به بنادر و حرکت ۶ فروند کشتی دیگر به کشور خبر داد.</description>
-    </item>
-    <item>
-      <title>سامانه جامع مدیریت کالا و خدمات پس از ترخیص (PCM) - سامانه مدیریت کالا و خدمات پس از ترخیص</title>
-      <link>https://news.google.com/rss/articles/CBMiOEFVX3lxTE1BandfYjd0MDV5TWU5UV95NGxtcndmWnJQREFVSkxPV2pxTjRlV1FfNHhwM0NWYnVl?oc=5</link>
-      <guid isPermaLink="false">CBMiOEFVX3lxTE1BandfYjd0MDV5TWU5UV95NGxtcndmWnJQREFVSkxPV2pxTjRlV1FfNHhwM0NWYnVl</guid>
-      <pubDate>Wed, 30 Dec 2026 12:54:10 +0000</pubDate>
-      <category>اخبار گمرک - جست‌وجوی منابع رسمی</category>
-      <description>سامانه جامع مدیریت کالا و خدمات پس از ترخیص (PCM) سامانه مدیریت کالا و خدمات پس از ترخیص</description>
     </item>
     <item>
       <title>معاون وزیر صمت: پیگیر مشکلات فعالان صنفی و تقویت نظارت بر بازار هستیم</title>
@@ -1198,14 +1206,6 @@
       <pubDate>Wed, 29 Oct 2025 18:09:27 +0000</pubDate>
       <category>تلگرام - بخشنامه‌های جدید بازرگانی و گمرکی</category>
       <description>عناوین ⚪️ ⚪️ هفته نامه شماره 1421 ⚪️ ⚪️ به شرح زیر می باشد : 👇🏻 👇🏼 👇🏽 👇🏾 ۱- بخشنامه گمرک ایران در خصوص بند (ل) تبصره (١) ماده واحده قانون بودجه سال ١٤٠٤ کل کشور ۲- بخشنامه گمرک ایران در خصوص ابلاغ لغو رفع ممنوعیت واردات برنج در فصل برداشت ۳- تصویب‌نامه هیات…</description>
-    </item>
-    <item>
-      <title>✨ بخشنامه های جدید بازرگانی و گمرکی ✨ pinned « عناوین ⚪️ ⚪️ هفته نامه شماره 1421 ⚪️ ⚪️ به شرح زیر می باشد : 👇🏻 👇🏼 👇🏽 👇🏾 ۱- بخشنامه گمرک ایران در خصوص بند (ل) تبصره (١) ماده...</title>
-      <link>https://t.me/nashreghanoon/5159</link>
-      <guid isPermaLink="false">https://t.me/nashreghanoon/5159</guid>
-      <pubDate>Sat, 18 Oct 2025 09:01:49 +0000</pubDate>
-      <category>تلگرام - بخشنامه‌های جدید بازرگانی و گمرکی</category>
-      <description>✨ بخشنامه های جدید بازرگانی و گمرکی ✨ pinned « عناوین ⚪️ ⚪️ هفته نامه شماره 1421 ⚪️ ⚪️ به شرح زیر می باشد : 👇🏻 👇🏼 👇🏽 👇🏾 ۱- بخشنامه گمرک ایران در خصوص بند (ل) تبصره (١) ماده واحده قانون بودجه سال ١٤٠٤ کل کشور ۲- بخشنامه گمرک ایران در خصوص ابلاغ لغو رفع ممنوعیت واردات برنج در فصل برداشت ۳- تصویب‌نامه هیات… »</description>
     </item>
   </channel>
 </rss>
